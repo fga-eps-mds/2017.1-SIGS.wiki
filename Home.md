@@ -2,7 +2,7 @@ Bem vindo à Wiki do Projeto XXX!
 
 ## Equipe 
 
-| Nome |  Disciplina  |  Github  |  
+| Nome |  Disciplina  |  E-mail  |   Github  |  
 |---|:---:|---|--- |
 |Caio Felipe Dias Nunes|GPP|caiofelipe147@gmail.com|[@CaioNunes](https://github.com/CaioNunes)|  
 |Gesiel dos Santos Freitas|GPP|gesiel.was.f@gmail.com|[@GesielFreitas](https://github.com/GesielFreitas)|  
