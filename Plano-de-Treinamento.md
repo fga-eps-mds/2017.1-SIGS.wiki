@@ -3,7 +3,7 @@
 | Data       | Responsável          |Versão   | Mudança realizada                                  |  
 |------------|----------------------|---|--------------------------------------------------- |
 |**14/03/17**|  Gesiel Freitas    | 1.0  | Criação do Plano de Treinamento                  |   
-
+|**14/03/17**|  Caio Nunes        | 1.1  | Inserção dos tópicos "Justificativa" e "Responsáveis" |
 
 ### 1 - Sumário
 <ul>
