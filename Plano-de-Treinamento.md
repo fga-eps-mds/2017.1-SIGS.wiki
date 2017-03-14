@@ -37,14 +37,14 @@ Os responsáveis por ministrar os treinamentos serão os membros da disciplina d
 
 | Nº Trein. | Data   |  horário         |conteúdo       |Responsável | 
 |---------|----------|------------------|---------------|-------------------|
-|**1** | 14/03/2017  |18:00 até 20:00   | documentação 1| vinícius Carvalho |
+|**1** | 14/03/2017  |18:00 até 20:00   | Documentação 1| Vinícius Carvalho |
 |**2** | 16/03/2017  |18:00 até 20:00   | Git - Github  | Vinícius Carvalho |
 |**3** | 16/03/2017  |13:00 até 14:00   | Prototipação 1| Vinicius Pinheiro |
 |**4** | 18/03/2017  |14:00 até 18:00   | Front-End     | Gesiel Freitas    |
-|**5** | 21/03/2017  |12:30 até 14:00   | Banco de dados| Vinicius Pinheiro |
+|**5** | 21/03/2017  |12:30 até 14:00   | Banco de Dados| Vinicius Pinheiro |
 |**6** | 21/03/2017  |18:00 até 20:00   | Back End      | Caio Nunes        |
-|**7** | 23/03/2017  |18:00 até 20:00   | Testes        | João Paulo Busche |
-|**8** | 25/03/2017  |14:00 até 16:00   | Documentação 2| João Paulo Busche |
+|**7** | 23/03/2017  |18:00 até 20:00   | Documentação 2| João Paulo Busche |
+|**8** | 25/03/2017  |14:00 até 16:00   | Testes        | João Paulo Busche |
 |**9** | 25/03/2017  |16:00 até 18:00   | Prototipação 2| Gesiel Freitas    |
 
 
@@ -76,7 +76,7 @@ Os responsáveis por ministrar os treinamentos serão os membros da disciplina d
            <li>Padronização de commits</li>
          </ul>
        </li>
-       <li>funcionalidades Github
+       <li>Funcionalidades Github
          <ul>
            <li>Issues</li>
            <li>Pulll Request</li>
@@ -181,19 +181,18 @@ Os responsáveis por ministrar os treinamentos serão os membros da disciplina d
       <li>Facilidades do framework</li>
     </ul>
   </li>
+  <li>Documentação 2
+    <ul>
+      <li>Diagrama de Classe</li>
+      <li>Diagrama de seguência</li>
+      <li>Ajustes documentação 1</li>
+    </ul>
+  </li>
   <li>Testes
     <ul>
       <li>Testes de aceitação (cucumber)</li>
       <li>Testes unitários</li>
       <li>Especificação de Casos de Testes</li>
-    </ul>
-  </li>
-  
-  <li>documentação 2
-    <ul>
-      <li>Diagrama de Classe</li>
-      <li>Diagrama de seguência</li>
-      <li>Ajustes documentação 1</li>
     </ul>
   </li>
   <li>Protótipação 2
