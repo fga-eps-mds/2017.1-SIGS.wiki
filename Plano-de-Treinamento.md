@@ -10,7 +10,6 @@
   <li><a href="#int">Introdução</a></li>
   <li><a href="#justificativa">Justificativa dos treinamentos</a></li>
   <li><a href="#responsaveis">Responsáveis</a></li>
-  <li><a href="#como">Como será feito?</a></li>
   <li><a href="#further">Cronograma de treinamentos</a></li>
   <li><a href="#detals">Detalhamento dos tópicos dos treinamentos</a></li>
 </ul>
@@ -25,11 +24,17 @@ Para que a equipe possa trabalhar conjuntamente e proporcionar um produto final 
  
 ### <h2><a id="responsaveis">4 - Responsáveis</a></h2>
 
+Os responsáveis por ministrar os treinamentos serão os membros da disciplina de Gestão de Projeto e Portfólio (GPP), tendo um membro responsável por cada treinamento, e os outros membros como auxiliares.
 
-### <h2><a id="como">5 - Como será feito?</a></h2>
+| Alunos          |  
+|-----------------|
+| Caio Felipe Dias Nunes  |
+| Gesiel dos Santos Freitas  |
+| João Paulo Busche da Cruz  |
+| Vinícius da Silva Carvalho |
+| Vinicius Pinheiro da Silva Correia  |   
 
-
-### <h2><a id="further">6 - Cronograma de treinamentos</a></h2>
+### <h2><a id="further">5 - Cronograma de treinamentos</a></h2>
 
 | Nº Trein. | Data   |  horário         |conteúdo       |Responsável | 
 |---------|----------|------------------|---------------|-------------------|
