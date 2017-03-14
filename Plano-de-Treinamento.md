@@ -12,23 +12,23 @@
   <li><a href="#responsaveis">Responsáveis</a></li>
   <li><a href="#como">Como será feito?</a></li>
   <li><a href="#further">Cronograma de treinamentos</a></li>
-  <li><a href="#detals"><Detalhamento dos tópicos dos treinamentos</a></li>
+  <li><a href="#detals">Detalhamento dos tópicos dos treinamentos</a></li>
 </ul>
 
-### <a id="int">2 - Introdução</a></h2>  
+### <h2><a id="int">2 - Introdução</a></h2>  
 O plano de treinamento realizado pela equipe de Gestão de Portifólios e Projetos de Software (GPP), tem por objetivo planejar os treinamentos que serão oferecidos ao grupo de Métodos de Desenvolvimento de Software (MDS). Os tópicos que se seguem irão tratar a respeito dos treinamentos, o que será feito, quem irá fazer, quando irá fazer, por que será feito, como será feito e o cronograma criado para a organização dos instrutores e dos interessados no treinamento.  
 
 
-### <a id="justificativa">3 - O que será feito?</a></h2>
+### <h2><a id="justificativa">3 - Justificativa dos treinamentos</a></h2>
 Será feito um planejamento para dar treinamentos para os alunos de MDS. Serão dados treinamentos gerais, que são os treinamentos que todos os alunos de MDS precisam, como por exemplo Github, MVC, Testes e UML.Também serão dados treinamentos específicos para o time, que é treinamento da tecnologia de banco de dados que será utilizada e a tecnologia que será utilizada para desenvolver o software do colégio Centro de Ensino Médio 1 do Gama.    
  
-### <a id="responsaveis">4 - Quem irá fazer?</a></h2>
+### <h2><a id="responsaveis">4 - Responsáveis</a></h2>
 Os treinamentos serão dados por pessoas capacitadas para ensinar determinada ferramenta ou tecnologia, sendo elas, os gerentes do projeto e outros alunos da faculdade que tenham o domínio do conhecimento. No tópico 8 (Cronograma de treinamentos) especifica cada treinamento e o respectivo instrutor.  
 
-### <a id="como">5 - Como será feito?</a></h2>
+### <h2><a id="como">5 - Como será feito?</a></h2>
  Será ministrada em uma sala de aula disponível, ou em um ambiente apto para o mesmo, por um instrutor capacitado e com duração aproximada de 1h30. 
 
-### <a id="further">6 - Cronograma de treinamentos</a></h2>
+### <h2><a id="further">6 - Cronograma de treinamentos</a></h2>
 
 | Assunto    | Objetivo                   | Instrutor         |Data       | Expectativa de Duração |
 |------------|-------------------         |-------------------|-----------|------------------------| 
@@ -39,3 +39,4 @@ Os treinamentos serão dados por pessoas capacitadas para ensinar determinada fe
 |**UML**     | Demonstrar à equipe de MDS a linguagem de modelagem usada durante o desenvolvimento da primeira etapa do projeto.                            | Matheus Figueiredo|  A designar        |1hr                      |
 
 
+### <h2><a id="further">6 - Detalhamento dos tópicos dos treinamentos</a></h2>
