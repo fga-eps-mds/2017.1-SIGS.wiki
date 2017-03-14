@@ -30,8 +30,8 @@ Os treinamentos serão dados por pessoas capacitadas para ensinar determinada fe
 
 ### <h2><a id="further">6 - Cronograma de treinamentos</a></h2>
 
-| Nº Trein. | Data   |  horário       |conteúdo       |Responsável | Justificativa                  |
-|---------|----------|----------------|---------------|-------------------|-------------------------| 
+| Nº Trein. | Data   |  horário         |conteúdo       |Responsável | Justificativa                  |
+|---------|----------|------------------|---------------|-------------------|-------------------------| 
 |**1** | 14/03/2017  |18:00 até 20:00 | documentação 1| vinícius Carvalho |Capacitar a equipe de MDS a utilizar Todo o Poder do HTML5 Semântico Somando a Avançados e modernos frameworks javaScripts para melhorar a usabilidade e interação do software |
 |**2** | 16/03/2017  |18:00 até 20:00 | Git - Github  | Vinícius Carvalho | |
 |**3** | 16/03/2017  |13:00 até 14:00 | Prototipação 1| Vinicius Pinheiro | |
