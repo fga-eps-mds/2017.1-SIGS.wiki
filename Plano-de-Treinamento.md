@@ -162,9 +162,42 @@ Os responsáveis por ministrar os treinamentos serão os membros da disciplina d
       </li>
     </ul>
   </li>
-  <li>Introdução</li>
-  <li>Introdução</li>
-  <li>Introdução</li>
-  <li>Introdução</li>
-  <li>Introdução</li>
+<li>Banco de Dados
+    <ul>
+      <li>Modelagem de dados</li>
+      <li>DML e DDL</li>
+      <li>Normatização de banco</li>
+      <li>Integridade</li>
+    </ul>
+  </li>
+  <li>Ruby on Rails
+    <ul>
+      <li>Introdução ao ruby</li>
+      <li>O que são gems</li>
+      <li>Gerando controllers e models</li>
+      <li>Criando métodos na controller</li>
+      <li>Arquivos views (.html.erb)</li>
+      <li>Routes</li>
+      <li>Relacionamento entre models</li>
+      <li>Facilidades do framework</li>
+    </ul>
+  </li>
+  <li>Testes
+    <ul>
+      <li>Testes de aceitação (cucumber)</li>
+      <li>Testes unitários</li>
+      <li>Especificação de Casos de Testes</li>
+    </ul>
+  </li>
+  
+  <li>documentação 2
+    <ul>
+      <li>Diagrama de Classe</li>
+      <li>Diagrama de seguência</li>
+      <li>Ajustes documentação 1</li>
+    </ul>
+  </li>
+  <li>Protótipação 2
+    <ul><li>Criação de layouts com Photoshop e Illustrator</ul>
+  </li>
 </ul>
