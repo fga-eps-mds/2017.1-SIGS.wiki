@@ -55,7 +55,33 @@ Os treinamentos serão dados por pessoas capacitadas para ensinar determinada fe
        <li>Caso de Teste</li>
     </ul>
   </li>
-  <li>Introdução</li>
+  <li>Git - Github
+    <ul>
+       <li>Principais comandos
+         <ul>
+           <li>Init/add/Commit/Pull/Push</li>
+           <li>Status/Checkout</li>
+           <li>Log</li>
+           <li>Merge/Rebase</li>
+         </ul>
+       </li>
+       <li>Políticas e Instruções
+         <ul>
+           <li>Política de Branches</li>
+           <li>Padronização de commits</li>
+         </ul>
+       </li>
+       <li>funcionalidades Github
+         <ul>
+           <li>Issues</li>
+           <li>Pulll Request</li>
+           <li>Gráficos</li>
+         </ul>
+       </li>
+       <li>Wiki do Github</li>
+       <li>
+    </ul>
+  </li>
   <li>Introdução</li>
   <li>Introdução</li>
   <li>Introdução</li>
