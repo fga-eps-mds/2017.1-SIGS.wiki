@@ -6,23 +6,22 @@
 |**14/03/17**|  Caio Nunes        | 1.1  | Inserção dos tópicos "Justificativa" e "Responsáveis" |
 
 ### 1 - Sumário
-<ul>
-  <li><a href="#int">Introdução</a></li>
-  <li><a href="#justificativa">Justificativa dos treinamentos</a></li>
-  <li><a href="#responsaveis">Responsáveis</a></li>
-  <li><a href="#further">Cronograma de treinamentos</a></li>
-  <li><a href="#detals">Detalhamento dos tópicos dos treinamentos</a></li>
-</ul>
 
-### <h2><a id="int">2 - Introdução</a></h2>  
+*   [Introdução](https://github.com/fga-gpp-mds/Grupo---7-GPP-MDS/wiki/Plano-de-Treinamento/_edit#2---introdu%C3%A7%C3%A3o)   
+*   [Justificativa dos treinamentos](https://github.com/fga-gpp-mds/Grupo---7-GPP-MDS/wiki/Plano-de-Treinamento/_edit#3---justificativa-dos-treinamentos)   
+*   [Responsáveis](https://github.com/fga-gpp-mds/Grupo---7-GPP-MDS/wiki/Plano-de-Treinamento/_edit#4---respons%C3%A1veis)   
+*   [Cronograma de treinamentos](https://github.com/fga-gpp-mds/Grupo---7-GPP-MDS/wiki/Plano-de-Treinamento/_edit#5---cronograma-de-treinamentos)
+*   [Detalhamento dos tópicos dos treinamentos](https://github.com/fga-gpp-mds/Grupo---7-GPP-MDS/wiki/Plano-de-Treinamento/_edit#6---detalhamento-dos-t%C3%B3picos-dos-treinamentos)
+
+### 2 - Introdução  
 
 Este documento tem por objetivo registrar o planejamento dos treinamentos a serem ministrados para os alunos de MDS e GPP, a fim de melhor preparar a equipe para todo processo de desenvolvimento executado durante a disciplina.
 
-### <h2><a id="justificativa">3 - Justificativa dos treinamentos</a></h2>
+### 3 - Justificativa dos treinamentos
  
 Para que a equipe possa trabalhar conjuntamente e proporcionar um produto final de qualidade e adequado às necessidades do cliente, é preciso que treinamentos necessários sejam aplicados para alinhar os níveis de conhecimento de todos os membros. Com isso, o plano de treinamento registra as datas destes respectivos treinamentos, bem como os conteúdos abordados em cada um.
  
-### <h2><a id="responsaveis">4 - Responsáveis</a></h2>
+### 4 - Responsáveis
 
 Os responsáveis por ministrar os treinamentos serão os membros da disciplina de Gestão de Projeto e Portfólio (GPP), tendo um membro responsável por cada treinamento, e os outros membros como auxiliares.
 
@@ -34,7 +33,7 @@ Os responsáveis por ministrar os treinamentos serão os membros da disciplina d
 | Vinícius da Silva Carvalho |
 | Vinicius Pinheiro da Silva Correia  |   
 
-### <h2><a id="further">5 - Cronograma de treinamentos</a></h2>
+### 5 - Cronograma de treinamentos
 
 | Nº Trein. | Data   |  horário         |conteúdo       |Responsável | 
 |---------|----------|------------------|---------------|-------------------|
@@ -49,7 +48,7 @@ Os responsáveis por ministrar os treinamentos serão os membros da disciplina d
 |**9** | 25/03/2017  |16:00 até 18:00   | Prototipação 2| Gesiel Freitas    |
 
 
-### <h2><a id="further">6 - Detalhamento dos tópicos dos treinamentos</a></h2>
+### 6 - Detalhamento dos tópicos dos treinamentos
 
 <ul>
   <li>Documentação 1
