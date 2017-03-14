@@ -3,17 +3,16 @@
 | Data       | Responsável          |Versão   | Mudança realizada                                  |  
 |------------|----------------------|---|--------------------------------------------------- |
 |**14/03/17**|  Gesiel Freitas    | 1.0  | Criação do Plano de Treinamento                  |   
-|            |                      |   |                                                    |      
+
 
 ### 1 - Sumário
 <ul>
   <li><a href="#int">Introdução</a></li>
-  <li><a href="#feito">O que será feito?</a></li>
-  <li><a href="#ira">Quem irá fazer?</a></li>
-  <li><a href="#quando">Quando será feito?</a></li>
-  <li><a href="#sera">Por que será feito?</a></li>
+  <li><a href="#feito">Justificativa dos treinamentos</a></li>
+  <li><a href="#ira">Responsáveis</a></li>
   <li><a href="#como">Como será feito?</a></li>
   <li><a href="#further">Cronograma de treinamentos</a></li>
+  <li><a href="#detals"><Detalhamento dos tópicos dos treinamentos</a></li>
 </ul>
 
 ### <a id="int">2 - Introdução</a></h2>  
