@@ -17,9 +17,11 @@
 
 ### <h2><a id="int">2 - Introdução</a></h2>  
 
+Este documento tem por objetivo registrar o planejamento dos treinamentos a serem ministrados para os alunos de MDS e GPP, a fim de melhor preparar a equipe para todo processo de desenvolvimento executado durante a disciplina.
 
 ### <h2><a id="justificativa">3 - Justificativa dos treinamentos</a></h2>
  
+Para que a equipe possa trabalhar conjuntamente e proporcionar um produto final de qualidade e adequado às necessidades do cliente, é preciso que treinamentos necessários sejam aplicados para alinhar os níveis de conhecimento de todos os membros. Com isso, o plano de treinamento registra as datas destes respectivos treinamentos, bem como os conteúdos abordados em cada um.
  
 ### <h2><a id="responsaveis">4 - Responsáveis</a></h2>
 
