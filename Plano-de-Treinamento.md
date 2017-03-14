@@ -89,7 +89,74 @@ Para que a equipe possa trabalhar conjuntamente e proporcionar um produto final 
       <li>Questionário de IHC</li>
     </ul>
   </li>
-  <li>Front - End</li>
+  <li>Front - End
+    <ul>
+      <li>HTML5
+        <ul>
+          <li>Estrutura de um documento HTML5</li>
+          <li>Elementos em bloco e inline</li>
+           <li>Cabeçalhos</li>
+          <li>Novos elementos estruturais HTML5 (article, section, nav, header, aside, footer)</li>
+          <li>Formulários HTML5, Tabelas, Listas, Imagens e links</li>
+          <li>Html5 Semântico</li>
+          <li>Conquista HTML</li>
+        </ul>
+      </li>
+      <li>CSS3
+        <ul>
+          <li>CSS e CSS3 o que é</li>
+          <li>Fundamentos e conceitos básicos de CSS</li>
+          <li>precedência de operadores</li>
+          <li>fontes</li>
+          <li>classes e id</li>
+          <li>posicionamentos de elementos</li>
+          <li>Layouts (static, absolute, relative, fixed</li>
+          <li>mão a massa estilizar projeto pratico</li>
+        </ul>
+      </li>
+      <li>Bootstrap
+        <ul>
+          <li>Introdução e preparando ambiente</li>
+          <li>Grid</li>
+          <li>Texto, tabelas, listas, imagens</li>
+          <li>botões</li>
+          <li>form</li>
+        </ul>
+      </li>
+      <li>Javascript
+        <ul>
+          <li>O que é javascript</li>
+          <li>sintaxe da linguagem</li>
+          <li>variáveis</li>
+          <li>funções</li>
+          <li>estrutura de repetição e condicionais</li>
+          <li>BOM (Browser Object model) e DOM (Documento Object model)</li>
+          <li>Eventos</li>
+        </ul>
+      </li>
+      <li>JQuery
+        <ul>
+          <li>O que é JQuery</li>
+          <li>sintaxe</li>
+          <li>funções</li>
+          <li>Manipulação do DOM com JQuery</li>
+          <li>Eventos (Mouse, Teclado)</li>
+          <li>Manipulação de HTML</li>
+          <li>Aplicando CSS com JQuery</li>
+        </ul>
+      </li>
+      <li>Angular
+        <ul>
+          <li>Introdução ao angular JS</li>
+          <li>Models</li>
+          <li>Controllers</li>
+          <li>Filters</li>
+          <li>show, hide</li>
+          <li>validação</li>
+        </ul>
+      </li>
+    </ul>
+  </li>
   <li>Introdução</li>
   <li>Introdução</li>
   <li>Introdução</li>
