@@ -1,6 +1,6 @@
 Bem vindo à Wiki do Projeto XXX!
 
-## Equipe 
+## Equipe GPP
 
 | Nome |  Disciplina  |  E-mail  |   Github  |  
 |---|:---:|---|--- |
@@ -9,6 +9,8 @@ Bem vindo à Wiki do Projeto XXX!
 |João Paulo Busche da Cruz|GPP|joaopaulo.busche@gmail.com|[@jpbusche](https://github.com/jpbusche)| 
 |Vinícius da Silva Carvalho|GPP|vinisilvacar@gmail.com|[@vinisilvacar](https://github.com/vinisilvacar)|   
 |Vinicius Pinheiro da Silva Corrêa|GPP|viny-pinheiro@hotmail.com|[@vinypinheiro](https://github.com/vinypinheiro)|  
+
+## Equipe MDS
 
 | Nome |  Disciplina  |  E-mail  |   Github  |  
 |---|:---:|---|--- |
