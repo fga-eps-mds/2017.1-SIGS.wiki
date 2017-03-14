@@ -30,7 +30,7 @@ Os treinamentos serão dados por pessoas capacitadas para ensinar determinada fe
 
 ### <h2><a id="further">6 - Cronograma de treinamentos</a></h2>
 
-| Nº Trein.    | Data            |  horário       |conteúdo       |Responsável | Justificativa              |
+| Nº Trein.    | Data            |  horário       |conteúdo       |Responsável |
 |------------|-------------------|----------------|---------------|------------------------| 
 |**1**     | 14/03/2017          |18:00 até 20:00 | documentação 1 | vinicius Carvalho | |
 |**2**     |                       |    | |                    | |
