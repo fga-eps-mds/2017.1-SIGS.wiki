@@ -30,7 +30,7 @@ Os treinamentos serão dados por pessoas capacitadas para ensinar determinada fe
 
 ### <h2><a id="further">6 - Cronograma de treinamentos</a></h2>
 
-| Assunto    | Objetivo                   | Instrutor         |Data       | Expectativa de Duração |
+| Nº Trein.    | Data                  |  horário       |conteúdo       |Responsável |
 |------------|-------------------         |-------------------|-----------|------------------------| 
 |**GIT**     | Capacitar todos os integrantes de MDS a usarem o sistema de versionamento GIT durante o desenvolvimento do software.                         | Lucas Matiolli    |16/03/2017 |1hr                     | 
 |**MVC**     | Introduzir os conceitos básicos da arquitetura **Model - View - Controller** para a equipe de MDS.                            | Victor Hugo       |18/03/2017 |1h30                 |
