@@ -19,5 +19,6 @@ Bem vindo à Wiki do Projeto XXX!
 |Carlos Enrique Rodrigues Aragon|MDS|carlosaragon3@hotmail.com|[@carlosaragon](https://github.com/carlosaragon)| 
 |Daniel Marques Rangel|MDS|danielmarques7@hotmail.com|[@danielmarques28](https://github.com/danielmarques28)|   
 |Francisco Wallacy Coutinho Braz|MDS|z.wallacy@gmail.com|[@wallacybraz](https://github.com/wallacybraz)|
-|Iasmin Santos Mendes|MDS|mendesiasmin96@gmail.com|[@mendesiasmin](https://github.com/mendesiasmin)|   
+|Iasmin Santos Mendes|MDS|mendesiasmin96@gmail.com|[@mendesiasmin](https://github.com/mendesiasmin)|
+|Rodrigo Dadamos Lopes da Silva|MDS|rodrigodadamos@gmail.com|[@Rdadamos](https://github.com/Rdadamos)|     
 
