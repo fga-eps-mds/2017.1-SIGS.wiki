@@ -1,0 +1,77 @@
+## Histórico de Revisão
+
+| Data       | Responsável          |Versão   | Mudança realizada                            |  
+|------------|----------------------|---|--------------------------------------------------- |
+|**16/03/17**|  Vinícius Carvalho   | 0.1  | Criação do Documento de Configuração de Software| 
+
+## 1 Introdução
+O Plano de Gerência de Configuração do XXX apresenta todas as tarefas do Gerenciamento de Configuração e Mudanças no projeto, para garantir a sua integridade e o mantendo o domínio das mudanças ocorridas durante o desenvolvimento. Nesse documento detalha-se toda a infraestrutura utilizada nesse projeto.
+
+### 1.1 Definições, Acrônimos e Abreviações
+|Termo   |Significado                                                                             |
+|--------|----------------------------------------------------------------------------------------|  
+|Baseline|Conjunto de itens de configuração que conseguiram um estado comprovado de estabilidade. |                 
+|GC      |Gerência de Configuração                                                                |
+|CR      |Solicitação de Mudança (_Change Request_)                                               |  
+
+
+## 2 Organização
+
+### 2.1 Identificação dos documentos
+Todos os artefatos produzidos devem manter o nome seguindo o título do artefato sem abreviação.
+Ex:`Plano de Gerência de Configuração`.
+Os únicos artefatos que podem ter abreviação são os `Casos de Uso`. Neste caso, o nome do artefato deverá ser: `UC<Número> - <Nome do caso de uso>`.
+
+### 2.2 Localização dos Artefatos
+Todos os artefatos devem estar localizados nesta wiki e dentro de sua categoria. As categorias são:
+* 1 - a definir
+* 2 - a definir
+* 3 - a definir
+
+### 2.3 Versão dos Artefatos
+O versionamento dos artefatos será feito por tabela de Histórico de Versão no próprio documento e também pelo próprio Serviço de Web Hosting Compartilhado Github,onde cada alteração deve ser feita diretamente no artefato na wiki. 
+
+### 2.4 Baseline do Projeto
+
+A baseline será gerada a cada fim de iteração do projeto, tendo assim um incremento no numero da versão do sistema `1.0`, no caso de atualizações e correções de erros em versões passadas, deve-se utilizar o código da versão anterior sendo que o digito após o "ponto" deve ser acrescido um `1.1`.
+
+### 2.5 Branches
+Essa seção determina as políticas de branches utilizada no processo.
+
+* Só poderá ser criadas branches relacionadas a casos de usos à serem implementados ou para mudanças no sistema; * A decidir
+* O nome da branch deve seguir o modelo `uc<número do caso de uso em dois digitos>_<nome do caso de uso>` ou `cr<número da _milestone_>_<número da issue>_<nome da _issue_>`.
+Obs.: Se o nome do caso de uso/mudanças no sistema conter espaços, estes devem ser substituídos por `underline` e todas as letras devem ser minúsculas.
+ 
+
+## 3. Controle de Mudança
+
+### 3.1 Milestones
+As solicitações de mudanças devem ser criadas através de _issues_ disponibilizadas neste repositório. Deve ser criada uma _milestone_ com o título `<CRXX>`, a descrição deve conter a informação de quais casos de uso essa _milestone_ irá afetar e deve haver uma data limite para conclusão.
+
+### 3.2 Issues
+Após a criação da _milestone_, deve ser criado uma _issue_ para cada solicitação de alteração. Cada _issue_ deve ter um título simples que dite a mudança. Na descrição deve haver:
+* Data da Solicitação;
+* Data da Aprovação;
+* Quem aprovou a alteração;
+* Especificação da alteração. 
+
+A _issue_ deve ser ligada a sua _milestone_. O uso da _milestone_ é para agrupar algumas solicitações em um pacote de alterações com prazo de entrega.
+
+## 4. Commits
+
+### 4.1 Casos de uso
+Os nomes dos commits devem ser relevantes ao conteúdo inserido ou retirado do repositório. Devem ser inscritos em língua Inglesa e conteúdo significativo, suficiente para identificação do que e onde houve alteração de código.
+> Exemplo: ` git commit -m "Added first list of mailing lists in manage subscriptions"`
+
+### 4.2 Solicitação de Mudanças
+Deve seguir o tópico 4.1 e no conteúdo do _commit_ e deve haver o código da _issue_ gerado pelo Github.
+> Exemplo: ` git commit -m "issue #X Added first list of mailing lists in manage subscriptions"`
+
+## 5. Ferramentas
+A tabela abaixo descreve as ferramentas que serão utilizadas no desenvolvimento do DeManS.
+
+|Ferramenta   |Descrição                                                                             |
+|-------------|--------------------------------------------------------------------------------------|  
+|Travis CI    | Integração Contínua                                                                  |
+|WhatsApp     | Comunicação da Equipe                                                                |
+|Google Drive | Armazenamento do material de apoio à equipe                                          |
