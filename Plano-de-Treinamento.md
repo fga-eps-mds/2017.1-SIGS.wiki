@@ -6,6 +6,7 @@
 |**14/03/17**|  Caio Nunes        | 1.1  | Inserção dos tópicos "Introdução", "Justificativa" e "Responsáveis". |
 |**15/03/17**|  Caio Nunes, Vinicius Pinheiro, João Paulo Busche | 1.2 | Alteração de datas de treinamentos. |
 |**15/03/17**|  Vinicius Carvalho | 1.3 | Inserção do tópico "Recursos para os treinamentos". |
+|**16/03/17**| Caio Nunes, Vinicius Carvalho, Vinicius Pinheiro, Gesiel Freitas, João Paulo Busche | 1.4 |Alteração de datas e conteúdos de treinamentos. |
 
 ### 1 - Sumário
 
@@ -86,7 +87,7 @@ Os responsáveis por ministrar os treinamentos serão os membros da disciplina d
        <li>Wiki do Github</li>
     </ul>
   </li>
-  <li>Prototipação 1
+  <li>Prototipação
     <ul>
       <li>Protótipo de baixa fidelidade</li>
       <li>Protótipo de alta fidelidade</li>
