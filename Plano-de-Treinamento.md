@@ -2,9 +2,10 @@
   
 | Data       | Responsável          |Versão   | Mudança realizada                                  |  
 |------------|----------------------|---|--------------------------------------------------- |
-|**14/03/17**|  Gesiel Freitas    | 1.0  | Criação do Plano de Treinamento                  |   
-|**14/03/17**|  Caio Nunes        | 1.1  | Inserção dos tópicos "Introdução", "Justificativa" e "Responsáveis" |
-|**15/03/18**|  Caio Nunes, Vinicius Pinheiro, João Paulo Busche | 1.2 | Alteração de datas de treinamentos |
+|**14/03/17**|  Gesiel Freitas    | 1.0  | Criação do Plano de Treinamento.                  |   
+|**14/03/17**|  Caio Nunes        | 1.1  | Inserção dos tópicos "Introdução", "Justificativa" e "Responsáveis". |
+|**15/03/17**|  Caio Nunes, Vinicius Pinheiro, João Paulo Busche | 1.2 | Alteração de datas de treinamentos. |
+|**15/03/17**|  Vinicius Carvalho | 1.3 | Inserção do tópico "Recursos para os treinamentos". |
 
 ### 1 - Sumário
 
@@ -13,6 +14,7 @@
 *   [Responsáveis](https://github.com/fga-gpp-mds/Grupo---7-GPP-MDS/wiki/Plano-de-Treinamento/_edit#4---respons%C3%A1veis)   
 *   [Cronograma de treinamentos](https://github.com/fga-gpp-mds/Grupo---7-GPP-MDS/wiki/Plano-de-Treinamento/#5---cronograma-de-treinamentos)
 *   [Detalhamento dos tópicos dos treinamentos](https://github.com/fga-gpp-mds/Grupo---7-GPP-MDS/wiki/Plano-de-Treinamento/#6---detalhamento-dos-t%C3%B3picos-dos-treinamentos)
+*   [Recursos para os treinamentos](https://github.com/fga-gpp-mds/Grupo---7-GPP-MDS/wiki/Plano-de-Treinamento/#7---recursos-para-os-treinamentos)
 
 ### 2 - Introdução  
 
@@ -38,15 +40,16 @@ Os responsáveis por ministrar os treinamentos serão os membros da disciplina d
 
 | Nº Trein. | Data   |  Horário         |Conteúdo       |Responsável | 
 |---------|-------------------------|------------------|---------------|-------------------|
-|**1** | 14/03/2017 --- 20/03/2017  |18:00 até 20:00   | Documentação 1| Vinícius Carvalho |
+|**1** | 14/03/2017 - 20/03/2017    |18:00 até 20:00   | Documentação 1| Vinícius Carvalho |
 |**2** | 16/03/2017                 |18:00 até 20:00   | Prototipação 1| Vinícius Pinheiro |
-|**3** | 17/03/2017                 |18:00 até 20:00   | Git           | Vinícius Carvalho |
+|**3** | 17/03/2017                 |18:00 até 20:00   | Git - Github  | Vinícius Carvalho |
 |**4** | 18/03/2017                 |08:00 até 12:00   | Back-End      | Caio Nunes        |
 |**5** | 19/03/2017                 |08:00 até 18:00   | Front-End     | Gesiel Freitas    |
 |**6** | 21/03/2017                 |18:00 até 20:00   | Prototipação 2| Gesiel Freitas    |
 |**6** | 23/03/2017                 |18:00 até 20:00   | Documentação 2| João Paulo Busche |
 |**7** | 25/03/2017                 |08:00 até 12:00   | Testes        | João Paulo Busche |
-
+|**8** |                            |                  | Metodologia RUP|                  |
+|**9** |                            |                  | Metodologia Ágil|                  |
 
 ### 6 - Detalhamento dos tópicos dos treinamentos
 
@@ -191,3 +194,9 @@ Os responsáveis por ministrar os treinamentos serão os membros da disciplina d
     </ul>
   </li>
 </ul>
+
+### 7 - Recursos para os treinamentos
+Estes eventos são realizados em local pré-definido anteriormente, devidamente reservados, com o intuito de facilitar a presença de todos da equipe. 
+* Local: Sala I8 (FGA) na Universidade de Brasília, porém alguns treinamentos estão distribuídos em locais oferecidos pelos membros.
+* Presença de Coaches: Ocorre comunicação direta com os coaches do grupo e estão de acordo com os treinamentos ocorridos.
+* Os treinamentos são realizados com aplicação teórica e prática, fazendo uso de slides e internet, o que se faz necessário os recursos audiovisuais (Televisão ou projetor) e recursos de rede (internet) para realização dos mesmos.
