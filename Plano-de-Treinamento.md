@@ -11,7 +11,7 @@
 
 *   [Introdução](https://github.com/fga-gpp-mds/Grupo---7-GPP-MDS/wiki/Plano-de-Treinamento/#2---introdu%C3%A7%C3%A3o)   
 *   [Justificativa dos treinamentos](https://github.com/fga-gpp-mds/Grupo---7-GPP-MDS/wiki/Plano-de-Treinamento/#3---justificativa-dos-treinamentos)   
-*   [Responsáveis](https://github.com/fga-gpp-mds/Grupo---7-GPP-MDS/wiki/Plano-de-Treinamento/_edit#4---respons%C3%A1veis)   
+*   [Responsáveis](https://github.com/fga-gpp-mds/Grupo---7-GPP-MDS/wiki/Plano-de-Treinamento/#4---respons%C3%A1veis)   
 *   [Cronograma de treinamentos](https://github.com/fga-gpp-mds/Grupo---7-GPP-MDS/wiki/Plano-de-Treinamento/#5---cronograma-de-treinamentos)
 *   [Detalhamento dos tópicos dos treinamentos](https://github.com/fga-gpp-mds/Grupo---7-GPP-MDS/wiki/Plano-de-Treinamento/#6---detalhamento-dos-t%C3%B3picos-dos-treinamentos)
 *   [Recursos para os treinamentos](https://github.com/fga-gpp-mds/Grupo---7-GPP-MDS/wiki/Plano-de-Treinamento/#7---recursos-para-os-treinamentos)
@@ -38,18 +38,15 @@ Os responsáveis por ministrar os treinamentos serão os membros da disciplina d
 
 ### 5 - Cronograma de treinamentos
 
-| Nº Trein. | Data   |  Horário         |Conteúdo       |Responsável | 
-|---------|-------------------------|------------------|---------------|-------------------|
-|**1** | 14/03/2017 - 20/03/2017    |18:00 até 20:00   | Documentação 1| Vinícius Carvalho |
-|**2** | 16/03/2017                 |18:00 até 20:00   | Prototipação 1| Vinícius Pinheiro |
-|**3** | 17/03/2017                 |18:00 até 20:00   | Git - Github  | Vinícius Carvalho |
-|**4** | 18/03/2017                 |08:00 até 12:00   | Back-End      | Caio Nunes        |
-|**5** | 19/03/2017                 |08:00 até 18:00   | Front-End     | Gesiel Freitas    |
-|**6** | 21/03/2017                 |18:00 até 20:00   | Prototipação 2| Gesiel Freitas    |
-|**6** | 23/03/2017                 |18:00 até 20:00   | Documentação 2| João Paulo Busche |
-|**7** | 25/03/2017                 |08:00 até 12:00   | Testes        | João Paulo Busche |
-|**8** |                            |                  | Metodologia RUP|                  |
-|**9** |                            |                  | Metodologia Ágil|                  |
+| Nº Trein. | Data                  |  Horário         |Conteúdo         |Responsável        | 
+|------|----------------------------|------------------|-----------------|-------------------|
+|**1** | 14/03/2017 - 23/03/2017    |18:00 até 20:00   | Documentação    | Vinícius Carvalho |
+|**2** | 16/03/2017                 |18:00 até 20:00   | Metodologia RUP | Vinícius Pinheiro |
+|**4** | 18/03/2017                 |08:00 até 12:00   | Back-End        | Caio Nunes        |
+|**6** | 21/03/2017                 |18:00 até 20:00   | Prototipação    | Vinicius Pinheiro |
+|**7** | 25/03/2017                 |08:00 até 12:00   | Front-End       | Gesiel Freitas    |
+|**8** | 01/04/2017                 |08:00 até 12:00   | Testes          | João Paulo Busche |
+|**9** | 25/04/2017                 |18:00 até 20:00   | Metodologia Ágil| Gesiel Freitas    |
 
 ### 6 - Detalhamento dos tópicos dos treinamentos
 
@@ -60,10 +57,10 @@ Os responsáveis por ministrar os treinamentos serão os membros da disciplina d
        <li>Arquitetura</li>
        <li>Caso de Uso e Especificações</li>
        <li>Modelo de Domínio</li>
-       <li>Caso de Teste</li>
-    </ul>
+       <li>Diagrama de Classe</li>
+</ul>
   </li>
-  <li>Git - Github
+  <li>Git - Github(se necessário)
     <ul>
        <li>Principais comandos
          <ul>
@@ -82,7 +79,7 @@ Os responsáveis por ministrar os treinamentos serão os membros da disciplina d
        <li>Funcionalidades Github
          <ul>
            <li>Issues</li>
-           <li>Pulll Request</li>
+           <li>Pull Request</li>
            <li>Gráficos</li>
          </ul>
        </li>
@@ -100,6 +97,7 @@ Os responsáveis por ministrar os treinamentos serão os membros da disciplina d
     <ul>
       <li>Introdução ao ruby</li>
       <li>O que são gems</li>
+      <li>Comandos básicos de git</li>
       <li>Gerando controllers e models</li>
       <li>Criando métodos na controller</li>
       <li>Arquivos views (.html.erb)</li>
@@ -174,16 +172,6 @@ Os responsáveis por ministrar os treinamentos serão os membros da disciplina d
           <li>validação</li>
         </ul>
       </li>
-    </ul>
-  </li>
-  <li>Protótipação 2
-    <ul><li>Criação de layouts com Photoshop e Illustrator</ul>
-  </li>
-  <li>Documentação 2
-    <ul>
-      <li>Diagrama de Classe</li>
-      <li>Diagramas de sequência</li>
-      <li>Ajustes documentação 1</li>
     </ul>
   </li>
   <li>Testes
