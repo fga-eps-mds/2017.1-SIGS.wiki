@@ -4,7 +4,7 @@
 |------------|----------------------|---|--------------------------------------------------- |
 |**14/03/17**|  Gesiel Freitas    | 1.0  | Criação do Plano de Treinamento                  |   
 |**14/03/17**|  Caio Nunes        | 1.1  | Inserção dos tópicos "Introdução", "Justificativa" e "Responsáveis" |
-|**15/03/18**|  Caio Nunes, Vinicius Pinheiro, João Busche | 1.2 | Alteração de datas de treinamentos |
+|**15/03/18**|  Caio Nunes, Vinicius Pinheiro, João Paulo Busche | 1.2 | Alteração de datas de treinamentos |
 
 ### 1 - Sumário
 
@@ -37,15 +37,15 @@ Os responsáveis por ministrar os treinamentos serão os membros da disciplina d
 ### 5 - Cronograma de treinamentos
 
 | Nº Trein. | Data   |  Horário         |Conteúdo       |Responsável | 
-|---------|----------|------------------|---------------|-------------------|
+|---------|-------------------------|------------------|---------------|-------------------|
 |**1** | 14/03/2017 --- 20/03/2017  |18:00 até 20:00   | Documentação 1| Vinícius Carvalho |
-|**2** | 16/03/2017  |18:00 até 20:00   | Prototipação 1| Vinícius Pinheiro |
-|**3** | 17/03/2017  |18:00 até 20:00   | Git           | Vinícius Carvalho |
-|**4** | 18/03/2017  |08:00 até 12:00   | Back-End      | Caio Nunes        |
-|**5** | 19/03/2017  |08:00 até 18:00   | Front-End     | Gesiel Freitas    |
-|**6** | 21/03/2017  |18:00 até 20:00   | Prototipação 2| Gesiel Freitas    |
-|**6** | 23/03/2017  |18:00 até 20:00   | Documentação 2| João Paulo Busche |
-|**7** | 25/03/2017  |08:00 até 12:00   | Testes        | João Paulo Busche |
+|**2** | 16/03/2017                 |18:00 até 20:00   | Prototipação 1| Vinícius Pinheiro |
+|**3** | 17/03/2017                 |18:00 até 20:00   | Git           | Vinícius Carvalho |
+|**4** | 18/03/2017                 |08:00 até 12:00   | Back-End      | Caio Nunes        |
+|**5** | 19/03/2017                 |08:00 até 18:00   | Front-End     | Gesiel Freitas    |
+|**6** | 21/03/2017                 |18:00 até 20:00   | Prototipação 2| Gesiel Freitas    |
+|**6** | 23/03/2017                 |18:00 até 20:00   | Documentação 2| João Paulo Busche |
+|**7** | 25/03/2017                 |08:00 até 12:00   | Testes        | João Paulo Busche |
 
 
 ### 6 - Detalhamento dos tópicos dos treinamentos
@@ -91,6 +91,18 @@ Os responsáveis por ministrar os treinamentos serão os membros da disciplina d
       <li>Protótipo de baixa fidelidade</li>
       <li>Protótipo de alta fidelidade</li>
       <li>Questionário de IHC</li>
+    </ul>
+  </li>
+  <li>Ruby on Rails
+    <ul>
+      <li>Introdução ao ruby</li>
+      <li>O que são gems</li>
+      <li>Gerando controllers e models</li>
+      <li>Criando métodos na controller</li>
+      <li>Arquivos views (.html.erb)</li>
+      <li>Routes</li>
+      <li>Relacionamento entre models</li>
+      <li>Facilidades do framework</li>
     </ul>
   </li>
   <li>Front - End
@@ -161,25 +173,8 @@ Os responsáveis por ministrar os treinamentos serão os membros da disciplina d
       </li>
     </ul>
   </li>
-<li>Banco de Dados
-    <ul>
-      <li>Modelagem de dados</li>
-      <li>DML e DDL</li>
-      <li>Normatização de banco</li>
-      <li>Integridade</li>
-    </ul>
-  </li>
-  <li>Ruby on Rails
-    <ul>
-      <li>Introdução ao ruby</li>
-      <li>O que são gems</li>
-      <li>Gerando controllers e models</li>
-      <li>Criando métodos na controller</li>
-      <li>Arquivos views (.html.erb)</li>
-      <li>Routes</li>
-      <li>Relacionamento entre models</li>
-      <li>Facilidades do framework</li>
-    </ul>
+  <li>Protótipação 2
+    <ul><li>Criação de layouts com Photoshop e Illustrator</ul>
   </li>
   <li>Documentação 2
     <ul>
@@ -194,8 +189,5 @@ Os responsáveis por ministrar os treinamentos serão os membros da disciplina d
       <li>Testes unitários</li>
       <li>Especificação de Casos de Testes</li>
     </ul>
-  </li>
-  <li>Protótipação 2
-    <ul><li>Criação de layouts com Photoshop e Illustrator</ul>
   </li>
 </ul>
