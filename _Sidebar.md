@@ -1,4 +1,4 @@
-### Release 1
+## Release 1
 * [Plano de Treinameto](https://github.com/fga-gpp-mds/Grupo---7-GPP-MDS/wiki/Plano-de-Treinamento)
 * [Glossário](https://github.com/fga-gpp-mds/Grupo---7-GPP-MDS/wiki/Gloss%C3%A1rio)
 
