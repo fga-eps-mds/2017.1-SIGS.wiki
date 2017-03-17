@@ -6,16 +6,16 @@
 
 ### Sumário
 
-[1. Introdução](#1-introdução)  
-[2. Descrição do Projeto](#2-descrição-do-projeto)  
-[3. Justificativa do Projeto](#3-justificativa-do-projeto)  
-[4. Objetivos do Projeto](#4-objetivos-do-projeto)  
-[5. Requisitos de Alto Nível](#5-requisitos-de-alto-nível)   
-[6. Riscos de Alto Nível](#6-riscos-de-alto-nível)  
-[7. Resumo do Cronograma](#7-resumo-do-cronograma)  
-[8. Resumo do Orçamento](#8-resumo-do-orçamento)  
-[9. Partes Interessadas](#9-lista-das-partes-interessadas)  
-[10. Restrições](#10-restrições)
+[1. Introdução](https://github.com/fga-gpp-mds/Grupo---7-GPP-MDS/wiki/Termo-de-Abertura-do-Projeto#1-introdu%C3%A7%C3%A3o)  
+[2. Descrição do Projeto](https://github.com/fga-gpp-mds/Grupo---7-GPP-MDS/wiki/Termo-de-Abertura-do-Projeto#2-descri%C3%A7%C3%A3o-do-projeto)  
+[3. Justificativa do Projeto](https://github.com/fga-gpp-mds/Grupo---7-GPP-MDS/wiki/Termo-de-Abertura-do-Projeto#3-justificativa-do-projeto)  
+[4. Objetivos do Projeto](https://github.com/fga-gpp-mds/Grupo---7-GPP-MDS/wiki/Termo-de-Abertura-do-Projeto#4-objetivos-do-projeto)  
+[5. Requisitos de Alto Nível](https://github.com/fga-gpp-mds/Grupo---7-GPP-MDS/wiki/Termo-de-Abertura-do-Projeto#5-requisitos-de-alto-n%C3%ADvel)  
+[6. Riscos de Alto Nível](https://github.com/fga-gpp-mds/Grupo---7-GPP-MDS/wiki/Termo-de-Abertura-do-Projeto#6-riscos-de-alto-n%C3%ADvel)  
+[7. Resumo do Cronograma](https://github.com/fga-gpp-mds/Grupo---7-GPP-MDS/wiki/Termo-de-Abertura-do-Projeto#7-resumo-do-cronograma)  
+[8. Resumo do Orçamento](https://github.com/fga-gpp-mds/Grupo---7-GPP-MDS/wiki/Termo-de-Abertura-do-Projeto#8-resumo-do-or%C3%A7amento)  
+[9. Partes Interessadas](https://github.com/fga-gpp-mds/Grupo---7-GPP-MDS/wiki/Termo-de-Abertura-do-Projeto/#9-partes-interessadas)  
+[10. Restrições](https://github.com/fga-gpp-mds/Grupo---7-GPP-MDS/wiki/Termo-de-Abertura-do-Projeto#10-restri%C3%A7%C3%B5es)  
 
 ## 1. Introdução
 ## 2. Descrição do Projeto
