@@ -4,7 +4,8 @@
 |----|------|---------|---------|
 |18/03/2017|0.1|Criação do documento|Caio Felipe|
 
-#Sumário
+## Sumário
+
 [1. Introdução](#1-introdução)
 [2. Papéis e Responsabilidades](#2-papéis-e-responsabilidades)
 [3. Treinamentos](#3-treinamentos)
