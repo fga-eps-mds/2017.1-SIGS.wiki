@@ -6,9 +6,9 @@
 
 ## Sumário
 
-[1. Introdução](#1-introdução)
-[2. Papéis e Responsabilidades](#2-papéis-e-responsabilidades)
-[3. Treinamentos](#3-treinamentos)
+[1. Introdução](#1-introdução)   
+[2. Papéis e Responsabilidades](#2-papéis-e-responsabilidades)   
+[3. Treinamentos](#3-treinamentos)   
 
 ## 1. Introdução
 Esse documento tem como objetivo gerenciar os recursos humanos relacionados ao projeto desenvolvido entre as disciplinas de Gestão de Projeto e Portfólio (GPP) e Métodos de Desenvolvimento de Software (MDS), discorrendo sobre os papéis e responsabilidades dos mesmos.
