@@ -3,6 +3,7 @@
 |Data|Versão|Descrição|Autor(es)|
 |----|------|---------|---------|
 |18/03/2017|0.1|Criação do documento|Caio Felipe|
+|20/03/2017|0.2|Correções ortográficas e adição de "Competências"|Caio Felipe|
 
 ## Sumário
 
