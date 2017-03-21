@@ -5,7 +5,7 @@
 | Data       | Responsável          |Versão   | Mudança realizada                                  |  
 |------------|----------------------|---|--------------------------------------------------- |
 |**15/03/17**|  Iasmin Mendes     | 0.1  | Criação do Documento de Visão                         |   
-|**15/03/17**|  Iasmin Mendes     | 0.2  | Alternativas e Concorrência                           |
+|**21/03/17**|  Iasmin Mendes     | 0.2  | Alternativas e Concorrência                           |
 
 ## 1. Introdução
 
