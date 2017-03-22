@@ -3,14 +3,15 @@
 |Data|Versão|Descrição|Autor(es)|
 |----|------|---------|---------|
 |22/03/2017|0.1|Criação da estrutura e topicos 1, 3|Gesiel Freitas|
+|22/03/2017|0.2|Edição dos topicos 4, 5|Gesiel Freitas|
 
 ## Sumário
 
 [1. Introdução](#1-introdução)   
 [2. Processo de aquisição](#2-Processo-de-aquisição)   
 [3. Descrição das atividades do processo](#3-Descrição-das-atividades-do-processo)   
-[4. Critérios de avaliação das atividades](#4-critérios-de-avaliação-das-atividades)
-[5. Observações importantes](#5-observações-importantes)
+[4. Critérios de avaliação das atividades](#4-critérios-de-avaliação-das-atividades)   
+[5. Observações importantes](#5-observações-importantes)   
 [6. Referências Bibliográficas](#6-referencias-bibliograficas)
 
 
@@ -41,7 +42,23 @@ Atualizar planilha de custos: nesta atividade a planilha de custos do projeto se
 
 
 ## 4. Critérios de avaliação das atividades
+4.1 critérios de viabilidade financeira
+    A viabilidade financeira é estabelecida em concordância com as regras estabelecidas a seguir.
+
+	-Disponibilidade de capital para a gerência de aquisições
+	-Não comprometimento de todo os recursos financeiros existentes
+	-impacto no custo do projeto
+
+4.2 Critérios de qualificação dos fornecedores
+    Levando em consideração a ISO 9001:2000 onde deve-se considerar os fornecedores cujas suas    capacidades em fornecer produtos e/ou serviços de acordo com a solicitação realizada levando em conta:
+    
+		-Reputação do fornecedor;
+		-Principais clientes;
+		-Preços;
+		-Qualidade do bem ou serviço oferecido;
+		-Tempo de entrega.
 
 ## 5. Observações importantes
+     Todos os bens e/ou serviços adquiridos antes da criação deste plano não seguem nenhum critério de aquisição, pois foram adquiridos antes da criação deste.
 
 ## 6. Referências Bibliográficas
