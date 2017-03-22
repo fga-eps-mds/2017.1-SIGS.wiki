@@ -7,22 +7,22 @@
 |**18/03/17**|  Vinícius Carvalho   | 0.3  | Inserção do tópico "Ambiente"                   |
 
 ## 1 Introdução
-O Plano de Gerência de Configuração do XXX apresenta todas as tarefas do Gerenciamento de Configuração e Mudanças no projeto, para garantir a sua integridade e o mantendo o domínio das mudanças ocorridas durante o desenvolvimento. Nesse documento detalha-se toda a infraestrutura utilizada nesse projeto.
+O Plano de Gerência de Configuração do XXX apresenta todas as tarefas do Gerenciamento de Configuração e Mudanças no projeto, para garantir a sua integridade e manter o domínio das mudanças ocorridas durante o desenvolvimento. Neste documento detalha-se toda a infraestrutura utilizada nesse projeto.
 
 ### 1.1 Visão Geral
 Esse plano de Gerenciamento de Configuração de Software possui como diretrizes uma organização em responsabilidades do projeto, modelo de GCS e as respectivas ferramentas utilizadas, e por fim resultados da implantação do gerenciamento.
 
 ### 1.2 Finalidade
-A implantação desse plano tem por finalidade diminuir as ocorrências de problemas na configuração da aplicação em outros ambientes, além de garantir maior qualidade no desenvolvimento de testes da aplicação, assegurando que as entregas de software aceitas estejam no nível aceitável definido pela equipe de gerência e configuração.
+A implantação deste plano tem por finalidade diminuir as ocorrências de problemas na configuração da aplicação em outros ambientes, além de garantir maior qualidade no desenvolvimento de testes da aplicação, assegurando que as entregas de software aceitas estejam no nível aceitável definido pela equipe de gerência e configuração.
 
 ### 1.3 Escopo
-O estabelecimento do plano de configuração de software tem por escopo inserir ferramenta de controle da instalação da aplicação XXX, preparar ambiente de desenvolvimento, integrar ferramenta de controle de testes e por fim relatar os resultados da implantação da gerência de configuração de software. Para isso, devem ser seguidas diretrizes apresentadas em tópicos pelo plano de gerência.
+O estabelecimento do plano de configuração de software tem por objetivo o uso e adequação de uma ferramenta de controle da instalação da aplicação, preparar ambiente de desenvolvimento, integrar ferramenta de controle de testes e por fim relatar os resultados da implantação da gerência de configuração de software. Para isso, devem ser seguidas diretrizes apresentadas em tópicos pelo plano de gerência.
 
 ### 1.4 Definições, Acrônimos e Abreviações
 |Termo   |Significado                                                                             |
 |--------|----------------------------------------------------------------------------------------|  
-|Baseline|Conjunto de itens de configuração que conseguiram um estado comprovado de estabilidade. |                 
-|GCS     |Gerência de Configuração de Software                                                    |
+|_Baseline_|Conjunto de itens de configuração que conseguiram um estado comprovado de estabilidade. |                 
+|GCS     |Gerência de Configuração de _Software_                                                    |
 |CR      |Solicitação de Mudança (_Change Request_)                                               |  
 
 
@@ -40,17 +40,17 @@ Todos os artefatos devem estar localizados nesta wiki e dentro de sua categoria.
 * 3 - a definir
 
 ### 2.3 Versão dos Artefatos
-O versionamento dos artefatos será feito por tabela de Histórico de Versão no próprio documento e também pelo próprio Serviço de Web Hosting Compartilhado Github,onde cada alteração deve ser feita diretamente no artefato na wiki. 
+O versionamento dos artefatos será feito por tabela de Histórico de Versão no próprio documento e também pelo próprio Serviço de _Web Hosting_ Compartilhado Github,onde cada alteração deve ser feita diretamente no artefato na wiki. 
 
-### 2.4 Baseline do Projeto
+### 2.4 _Baseline_ do Projeto
 
-A baseline será gerada a cada fim de iteração do projeto, tendo assim um incremento no numero da versão do sistema `1.0`, no caso de atualizações e correções de erros em versões passadas, deve-se utilizar o código da versão anterior sendo que o digito após o "ponto" deve ser acrescido um `1.1`.
+A baseline será gerada a cada fim de iteração do projeto, tendo assim um incremento no número da versão do sistema `1.0`, no caso de atualizações e correções de erros em versões passadas, deve-se utilizar o código da versão anterior sendo que o dígito após o "ponto" deve ser acrescido um `1.1`.
 
-### 2.5 Branches
-Essa seção determina as políticas de branches utilizada no processo.
+### 2.5 _Branches_
+Essa seção determina as políticas de _branches_ utilizada no processo.
 
-* Só poderá ser criadas branches relacionadas a casos de usos à serem implementados ou para mudanças no sistema; * A decidir
-* O nome da branch deve seguir o modelo `uc<número do caso de uso em dois digitos>_<nome do caso de uso>` ou `cr<número da _milestone_>_<número da issue>_<nome da _issue_>`.
+* Só poderão ser criadas _branches_ relacionadas a casos de usos à serem implementados ou para mudanças no sistema; 
+* O nome da _branch_ deve seguir o modelo `uc<número do caso de uso em dois dígitos>_<nome do caso de uso>` ou `cr<número da _milestone_>_<número da issue>_<nome da _issue_>`.
 Obs.: Se o nome do caso de uso/mudanças no sistema conter espaços, estes devem ser substituídos por `underline` e todas as letras devem ser minúsculas.
  
 
