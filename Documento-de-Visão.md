@@ -10,6 +10,7 @@
 |**21/03/17**|  Rodrigo Dadamos     | 0.4  | Introdução                         |
 
 
+
 ## 1. Introdução
 
 Este documento visa o entendimento geral do projeto ao definir as necessidades para o desenvolvimento do <Nome do sistema>, um sistema para a alocação e gerenciamento de salas da UnB. Além dos atributos necessários para o entendimento do mesmo com informações de alto nível de abstração, também descreve o sistema de forma contextual, destacando o seu posicionamento frente ao problema, os envolvidos e seu determinado escopo. É organizado em tópicos informativos relacionados à necessidade do projeto.
@@ -37,6 +38,9 @@ GUEDES, Gilleanes T. A. **UML: uma abordagem prática.** Novatec Editora, 2008.
 Elaborado de acordo com a metodologia RUP, o Rational Unified Process, este documento define o problema a ser resolvido descrevendo os requisitos do software, os envolvidos e usuários, a demografia dos mercados, a visão geral do produto e seus recursos.
 
 ## 2. Posicionamento
+
+## 2.1 Oportunidade de Negócios
+Este projeto tem como finalidade proporcionar uma ferramenta eficiente para alocação de salas na Universidade de Brasília sanando assim o problema da ineficiência da alocação de espaço físico, no que diz respeito a salas, da Universidade. 
 
 ## 3. Descrições dos Envolvidos e dos Usuários
 
