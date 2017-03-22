@@ -6,6 +6,8 @@
 |------------|----------------------|---|--------------------------------------------------- |
 |**15/03/17**|  Iasmin Mendes     | 0.1  | Criação do Documento de Visão                         |   
 |**21/03/17**|  Iasmin Mendes     | 0.2  | Alternativas e Concorrência                           |
+|**21/03/17**|  Bruno Matias Casas     | 0.3  | Visão Geral do Produto (Perspectiva do Produto)                         |
+
 
 ## 1. Introdução
 
@@ -52,3 +54,7 @@ Sistema baseado em um modelo de agenda, o qual permite as secretarias e setores 
 Implantado na Pontífica Universidade Católia do Rio de Janeiro - PUC Rio, o SAEF consiste em uma plataforma Web desenvolvida pela Kogumelo Informática, a qual permite a reserva de salas e auditórios para as aulas da própria instituição, assim como, para eventos paralelos, tendo todo o procedimento para este último caso online.
 
 ## 4. Visão Geral do Produto
+
+### 4.1 Perspectiva do Produto
+
+O produto irá sistematizar o processo de alocação de salas referente às disciplinas oferecidas pela Universidade de Brasília - UNB. Com a demanda e as informações necessárias para a alocação de sala de uma disciplina, como horário, quantidade de vagas para alunos e o departamento a que pertence, o sistema vai organizar da melhor forma possível o arranjo de alocação. Tem como expectativa facilitar e agilizar o processo de alocação de sala da UnB e evitar qualquer inconsistência em relação à salas e horários, como por exemplo choques de disciplinas alocadas a mesma sala em um mesmo horário, uma turma alocada a uma sala com espaço inadequado a quantidade requerida pela disciplina ou até mesmo disciplinas alocadas longe de seu departamento.
