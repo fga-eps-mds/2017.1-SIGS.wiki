@@ -9,7 +9,7 @@
 [1. Introdução](#1-introdução)   
 [2. Processo de aquisição](#2-Processo-de-aquisição)   
 [3. Descrição das atividades do processo](#3-Descrição-das-atividades-do-processo)   
-[4. Critérios de avaliação das atividades](#4-critérios de avaliação das atividades)
+[4. Critérios de avaliação das atividades](#4-critérios-de-avaliação-das-atividades)
 [5. Observações importantes](#5-observações-importantes)
 [6. Referências Bibliográficas](#6-referencias-bibliograficas)
 
