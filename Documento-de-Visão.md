@@ -73,11 +73,12 @@ Este projeto tem como finalidade proporcionar uma ferramenta eficiente para aloc
 #### 3.6.1 Secretário
 
 | **Representante**         | Maria Luiza de Souza Rodrigues                                                                                                                   |
+|-----------------------|--------------------------------------------------------------------------------------------------------------------------------------------------|
 | **Descrição**             | Secretário responsável pela alocação de salas para todas as disciplinas da UnB                                                                   |
 | **Tipo**                  | Não é necessário que o usuário tenha um alto grau de instrução para operar o sistema.                                                            |
 | **Responsabilidades**     | Será responsável por pesquisar e efetuar a reserva da sala, podendo também gerar a listagem de horários reservados para cada sala.               |
 | **Critérios de Sucesso**  | O sucesso é efetivo quando o processo de alocação de salas for feito de maneira mais ágil, evitando choques,e listando os horários em cada sala. |
-| **Envolvimento**          | Usuário final do sistema.                                                                                                                                                 |
+| **Envolvimento**          | Usuário final do sistema.                                                                                                                        |
 | **Produtos Liberados**    | É gerado o documento de reserva por sala destinado à orientação de alunos e professores.                                                         |
 | **Comentários/Problemas** |                                                                                                                                                  |
 
