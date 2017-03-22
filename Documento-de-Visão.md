@@ -11,6 +11,7 @@
 |**21/03/17**|  Rodrigo Dadamos     | 0.5  | Introdução                         |
 |**21/03/17**|  Wallacy Braz     | 0.6  | Resumo dos recursos                         |
 |**21/03/17**|  Ateldy Brasil     | 0.7  | Resumo dos usuários e Perfil dos Usuários                         |
+|**22/03/17**|  Daniel Marques     | 0.8  | Resumo dos Envolvidos e Perfil dos Envolvidos                         |
 
 
 ## 1. Introdução
@@ -62,11 +63,163 @@ Este projeto tem como finalidade proporcionar uma ferramenta eficiente para aloc
 
 ## 3. Descrições dos Envolvidos e dos Usuários
 
+### 3.2 Resumo dos Envolvidos
+
+| Nome                           | Descrição                                                                 | Responsabilidades                                                                |
+|--------------------------------|---------------------------------------------------------------------------|----------------------------------------------------------------------------------|
+| Cliente do Decan               | Administradora do Decan.                                                  | Acompanhar o andamento  do projeto e disponibilizar  informações sobre o tal.    |
+| Coaches                        | Alunos da UnB monitores  das disciplinas  de GPP e de MDS.                | Ajudar com as dificuldades  impostas à equipe de gestores e de  desenvolvimento. |
+| Equipe de  Desenvolvimento     | Equipe de alunos da UnB  de Métodos de  Desenvolvimento  de Softwares.    | Criar, desenvolver e  implementar o projeto.                                     |
+| Equipe de Gestores  de Projeto | Equipe de alunos da UnB  de Gestão de Portfólios  e Projetos de Software. | Desenvolver o projeto e  gerenciar a equipe  de desenvolvimento.                 |
+
 ### 3.3 Resumo dos Usuários
 
 |    Nome    |      Descrição      |                                   Responsabilidades                                  |       Envolvido      |
 |:----------:|:-------------------:|:------------------------------------------------------------------------------------:|:--------------------:|
 | Secretário | Operador do sistema | - Efetua a reserva da sala - Gera o documento com horários reservados por cada sala. | Prefeitura do Campus |
+
+### 3.5 Perfis dos Envolvidos 
+
+##### 3.5.1 Cliente do Decan
+<table>
+  <tr>
+    <td><b>Representantes</b></td>
+    <td>Simone</td>
+  </tr>
+  <tr>
+    <td><b>Descrição</b></td>
+    <td>Cliente do projeto.</td>
+  </tr>
+  <tr>
+    <td><b>Tipo</b></td>
+    <td>Administradora do Decan</td>
+  </tr>
+  <tr>
+    <td><b>Responsabilidades</b></td>
+    <td>Observar e validar o andamento do software, disponibilizar informações sobre parte do  processo de alocação de sala na UnB, como disponibilização de salas para monitoria, eventos educativos e religiosos, projetos e palestras.</td>
+  </tr>
+  <tr>
+    <td><b>Critérios de Sucesso</b></td>
+    <td>Receber um software que faça a automação de alocação de sala, facilitando a visualização de choques de horários, a inserção de eventos e organização dos horários de cada sala, aumentando assim a rapidez do processo.</td>
+  </tr>
+  <tr>
+    <td><b>Envolvimento</b></td>
+    <td>Alto.</td>
+  </tr>
+  <tr>
+    <td><b>Comentários/Problemas</b></td>
+    <td>Falta de disponibilidade de horários para discussão de informações e requerer um software complexo demais para a equipe e o tempo imposto.</td>
+  </tr>
+</table>
+
+##### 3.5.2 Coaches
+<table>
+  <tr>
+    <td><b>Representantes</b></td>
+    <td>Sabryna de Sousa Pessoa</td>
+  </tr>
+  <tr>
+    <td><b>Descrição</b></td>
+    <td>Coaches da equipe de gestores e de desenvolvimento.</td>
+  </tr>
+  <tr>
+    <td><b>Tipo</b></td>
+    <td>Alunos da Universidade de Brasília monitores das disciplinas Gestão de Portfólios e Projetos de Software e Métodos de Desenvolvimento de Software.</td>
+  </tr>
+  <tr>
+    <td><b>Responsabilidades</b></td>
+    <td>Observar e auxiliar ambas as equipes do projeto na questão de dúvidas e dificuldades no andamento do mesmo.</td>
+  </tr>
+  <tr>
+    <td><b>Critérios de Sucesso</b></td>
+    <td>Ajudar as equipes na conquista de conclusão do projeto.</td>
+  </tr>
+  <tr>
+    <td><b>Envolvimento</b></td>
+    <td>Médio.</td>
+  </tr>
+  <tr>
+    <td><b>Comentários/Problemas</b></td>
+    <td>Dificuldade em instruir as equipes nos desafios impostos.</td>
+  </tr>
+</table>
+
+#### 3.5.3 Equipe de Desenvolvedores
+<table>
+  <tr>
+    <td><b>Representantes</b></td>
+    <td>Ateldy Borges Brasil Filho<br>
+    	Bruno Matias Casas<br>
+    	Carlos Enrique Rodrigues Aragon<br>
+		Daniel Marques Rangel<br>
+		Francisco Wallacy Coutinho Braz<br>
+		Iasmin Santos Mendes<br>
+		Rodrigo Dadamos Lopes da Silva<br>
+    </td>
+  </tr>
+  <tr>
+    <td><b>Descrição</b></td>
+    <td>Desenvolvedores do projeto.</td>
+  </tr>
+  <tr>
+    <td><b>Tipo</b></td>
+    <td>Alunos da Universidade de Brasília de Métodos de Desenvolvimento de Software.</td>
+  </tr>
+  <tr>
+    <td><b>Responsabilidades</b></td>
+    <td>Documentar a estrutura do software, projetar a aplicação, programar os recursos definidos do projeto e fazer testes de implementação.</td>
+  </tr>
+  <tr>
+    <td><b>Critérios de Sucesso</b></td>
+    <td>Entregar aplicação no prazo para a Universidade de Brasília e aumentar experiência na área de desenvolvimento de software.</td>
+  </tr>
+  <tr>
+    <td><b>Envolvimento</b></td>
+    <td>Alto.</td>
+  </tr>
+  <tr>
+    <td><b>Comentários/Problemas</b></td>
+    <td>A complexidade de manusear uma linguagem não muito usada pelos desenvolvedores antes, lidar com um projeto desse tamanho e trabalhar de forma organizada em um grupo.</td>
+  </tr>
+</table>
+
+#### 3.5.4 Equipe de Gestores
+<table>
+  <tr>
+    <td><b>Representantes</b></td>
+    <td>Caio Felipe Dias Nunes<br>
+	Gesiel dos Santos Freitas<br>
+	João Paulo Busche da Cruz<br>
+	Lucas Andrade Oliveira<br>
+	Vinícius da Silva Carvalho<br>
+	Vinicius Pinheiro da Silva Corrêa<br>
+    </td>
+  </tr>
+  <tr>
+    <td><b>Descrição</b></td>
+    <td>Gestores do projeto.</td>
+  </tr>
+  <tr>
+    <td><b>Tipo</b></td>
+    <td>Alunos da Universidade de Brasília de Gestão de Portfólios e Projetos de Software.</td>
+  </tr>
+  <tr>
+    <td><b>Responsabilidades</b></td>
+    <td>Documentar todo o planejamento do projeto, projetar a aplicação, programar os recursos definidos do projeto e gerenciar a equipe de desenvolvedores, escopo, custos, riscos e requisitos.</td>
+  </tr>
+  <tr>
+    <td><b>Critérios de Sucesso</b></td>
+    <td>Entregar aplicação no prazo para a Universidade de Brasília e aumentar experiência na área de desenvolvimento de software e gestão de projeto.</td>
+  </tr>
+  <tr>
+    <td><b>Envolvimento</b></td>
+    <td>Alto.</td>
+  </tr>
+  <tr>
+    <td><b>Comentários/Problemas</b></td>
+    <td>Saber gerenciar uma equipe de desenvolvedores de software, planejar tanto reuniões como treinamentos e monitorar o decorrer do projeto.</td>
+  </tr>
+</table>
 
 ### 3.6 Perfil dos Usuários
 
