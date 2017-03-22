@@ -42,6 +42,13 @@ Elaborado de acordo com a metodologia RUP, o Rational Unified Process, este docu
 ## 2.1 Oportunidade de Negócios
 Este projeto tem como finalidade proporcionar uma ferramenta eficiente para alocação de salas na Universidade de Brasília sanando assim o problema da ineficiência da alocação de espaço físico, no que diz respeito a salas, da Universidade. 
 
+## 2.2 Descrição do Problema
+
+|O problema de|Falta de uma ferramenta que automatize a alocação de espaços.
+|afeta|Universidade como um todo.
+|cujo impacto é|Choque de horário entre reservas e dificuldade de alocação de espaços.
+|uma boa solução seria|Um sistema web que automatizasse e facilitasse o gerenciamento da alocação de salas. 
+
 ## 3. Descrições dos Envolvidos e dos Usuários
 
 ### 3.8 Alternativas e Concorrência
