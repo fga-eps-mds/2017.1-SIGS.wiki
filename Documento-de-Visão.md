@@ -7,8 +7,8 @@
 |**15/03/17**|  Iasmin Mendes     | 0.1  | Criação do Documento de Visão                         |   
 |**21/03/17**|  Iasmin Mendes     | 0.2  | Alternativas e Concorrência                           |
 |**21/03/17**|  Bruno Matias Casas     | 0.3  | Visão Geral do Produto (Perspectiva do Produto)                         |
-|**21/03/17**|  Rodrigo Dadamos     | 0.4  | Introdução                         |
-
+|**21/03/17**|  Rodrigo Dadamos     | 0.5  | Introdução                         |
+|**21/03/17**|  Carlos Aragon    | 0.4  | Posicionamento                         |
 
 
 ## 1. Introdução
@@ -48,6 +48,15 @@ Este projeto tem como finalidade proporcionar uma ferramenta eficiente para aloc
 |afeta|Universidade como um todo.
 |cujo impacto é|Choque de horário entre reservas e dificuldade de alocação de espaços.
 |uma boa solução seria|Um sistema web que automatizasse e facilitasse o gerenciamento da alocação de salas. 
+
+## 2.3 Sentença de Posição do Produto
+
+|Para|Membros do corpo acadêmico da Universidade de Brasília.
+|Que|Necessita de um sistema que gerencie e automatize a alocação de salas.
+|O|(Ainda não foi definido qual será o nome)
+|Que|Gerencia a alocação de salas da universidade para um melhor aproveitamento do espaço físico.
+|Diferente do|Sistema de alocação de salas SAS.
+|Nosso produto|Fornece uma abordagem personalizada para melhor atender as necessidades do campus Darcy Ribeiro da Universidade de Brasília.
 
 ## 3. Descrições dos Envolvidos e dos Usuários
 
