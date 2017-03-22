@@ -42,17 +42,17 @@ Elaborado de acordo com a metodologia RUP, o Rational Unified Process, este docu
 
 ## 2. Posicionamento
 
-## 2.1 Oportunidade de Negócios
+### 2.1 Oportunidade de Negócios
 Este projeto tem como finalidade proporcionar uma ferramenta eficiente para alocação de salas na Universidade de Brasília sanando assim o problema da ineficiência da alocação de espaço físico, no que diz respeito a salas, da Universidade.
 
-## 2.2 Descrição do Problema
+### 2.2 Descrição do Problema
 
 |O problema de|Falta de uma ferramenta que automatize a alocação de espaços.
 |afeta|Universidade como um todo.
 |cujo impacto é|Choque de horário entre reservas e dificuldade de alocação de espaços.
 |uma boa solução seria|Um sistema web que automatizasse e facilitasse o gerenciamento da alocação de salas.
 
-## 2.3 Sentença de Posição do Produto
+### 2.3 Sentença de Posição do Produto
 
 |Para|Membros do corpo acadêmico da Universidade de Brasília.
 |Que|Necessita de um sistema que gerencie e automatize a alocação de salas.
@@ -63,7 +63,7 @@ Este projeto tem como finalidade proporcionar uma ferramenta eficiente para aloc
 
 ## 3. Descrições dos Envolvidos e dos Usuários
 
-### 3.2 Resumo dos Envolvidos
+### 3.1 Resumo dos Envolvidos
 
 | Nome                           | Descrição                                                                 | Responsabilidades                                                                |
 |--------------------------------|---------------------------------------------------------------------------|----------------------------------------------------------------------------------|
@@ -72,15 +72,15 @@ Este projeto tem como finalidade proporcionar uma ferramenta eficiente para aloc
 | Equipe de  Desenvolvimento     | Equipe de alunos da UnB  de Métodos de  Desenvolvimento  de Softwares.    | Criar, desenvolver e  implementar o projeto.                                     |
 | Equipe de Gestores  de Projeto | Equipe de alunos da UnB  de Gestão de Portfólios  e Projetos de Software. | Desenvolver o projeto e  gerenciar a equipe  de desenvolvimento.                 |
 
-### 3.3 Resumo dos Usuários
+### 3.2 Resumo dos Usuários
 
 |    Nome    |      Descrição      |                                   Responsabilidades                                  |       Envolvido      |
 |:----------:|:-------------------:|:------------------------------------------------------------------------------------:|:--------------------:|
 | Secretário | Operador do sistema | - Efetua a reserva da sala - Gera o documento com horários reservados por cada sala. | Prefeitura do Campus |
 
-### 3.5 Perfis dos Envolvidos 
+### 3.3 Perfis dos Envolvidos
 
-##### 3.5.1 Cliente do Decan
+##### 3.3.1 Cliente do Decan
 <table>
   <tr>
     <td><b>Representantes</b></td>
@@ -112,7 +112,7 @@ Este projeto tem como finalidade proporcionar uma ferramenta eficiente para aloc
   </tr>
 </table>
 
-##### 3.5.2 Coaches
+##### 3.3.2 Coaches
 <table>
   <tr>
     <td><b>Representantes</b></td>
@@ -144,7 +144,7 @@ Este projeto tem como finalidade proporcionar uma ferramenta eficiente para aloc
   </tr>
 </table>
 
-#### 3.5.3 Equipe de Desenvolvedores
+#### 3.3.3 Equipe de Desenvolvedores
 <table>
   <tr>
     <td><b>Representantes</b></td>
@@ -183,7 +183,7 @@ Este projeto tem como finalidade proporcionar uma ferramenta eficiente para aloc
   </tr>
 </table>
 
-#### 3.5.4 Equipe de Gestores
+#### 3.3.4 Equipe de Gestores
 <table>
   <tr>
     <td><b>Representantes</b></td>
@@ -221,9 +221,9 @@ Este projeto tem como finalidade proporcionar uma ferramenta eficiente para aloc
   </tr>
 </table>
 
-### 3.6 Perfil dos Usuários
+### 3.4 Perfil dos Usuários
 
-#### 3.6.1 Secretário
+#### 3.4.1 Secretário
 
 | **Representante**         | Maria Luiza de Souza Rodrigues                                                                                                                   |
 |-----------------------|--------------------------------------------------------------------------------------------------------------------------------------------------|
@@ -235,17 +235,17 @@ Este projeto tem como finalidade proporcionar uma ferramenta eficiente para aloc
 | **Produtos Liberados**    | É gerado o documento de reserva por sala destinado à orientação de alunos e professores.                                                         |
 | **Comentários/Problemas** |                                                                                                                                                  |
 
-### 3.8 Alternativas e Concorrência
+### 3.5 Alternativas e Concorrência
 
-#### 3.8.1 UFSCar - Sistema de Alocação de Salas
+#### 3.5.1 UFSCar - Sistema de Alocação de Salas
 
 Plataforma web desenvolvida pela Secretaria de Informática da Universidade Federal de São Carlos, para consulta e solicitação de horário para as salas e laboratórios informatizados da instituição.
 
-#### 3.8.2 Unicampi - Sistema de Reservas de Salas e Recursos
+#### 3.5.2 Unicampi - Sistema de Reservas de Salas e Recursos
 
 Sistema baseado em um modelo de agenda, o qual permite as secretarias e setores internos a instituição fazerem as reservas de salas, sendo que, cada departamento tem prioridade para alocar determinadas salas, antes destas ficarem a disposição de todas as alas. Professores possuem a possibilidade de realizar a pré-reserva da sala pelo sistema, a qual fica sob pendência de aprovação pelo setor responsável, enquanto que os alunos devem solicitar a reserva na própria secretaria.  Nos horários de 12h às 14h e 18h às 19h, a reserva das salas fica sob prioridade da secretaria para atender as demandas dos alunos quanto a monitoria. Existe no sistema uma classificação das salas quanto a nome, topologia, capacidade, tipo de utilização e prédio. Além de ser possível a solicitação de salas para eventos externos a instituição.
 
-#### 3.8.3 SAEF - Sistema de Acompanhamento de Espaços Físicos
+#### 3.5.3 SAEF - Sistema de Acompanhamento de Espaços Físicos
 
 Implantado na Pontífica Universidade Católia do Rio de Janeiro - PUC Rio, o SAEF consiste em uma plataforma Web desenvolvida pela Kogumelo Informática, a qual permite a reserva de salas e auditórios para as aulas da própria instituição, assim como, para eventos paralelos, tendo todo o procedimento para este último caso online.
 
