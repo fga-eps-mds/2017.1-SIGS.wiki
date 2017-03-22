@@ -9,6 +9,7 @@
 |**21/03/17**|  Bruno Matias Casas     | 0.3  | Visão Geral do Produto (Perspectiva do Produto)                    |
 |**21/03/17**|  Carlos Aragon    | 0.4  | Posicionamento                         |
 |**21/03/17**|  Rodrigo Dadamos     | 0.5  | Introdução                         |
+|**21/03/17**|  Wallacy Braz     | 0.6  | Resumo dos recursos                         |
 
 
 ## 1. Introdução
@@ -40,14 +41,14 @@ Elaborado de acordo com a metodologia RUP, o Rational Unified Process, este docu
 ## 2. Posicionamento
 
 ## 2.1 Oportunidade de Negócios
-Este projeto tem como finalidade proporcionar uma ferramenta eficiente para alocação de salas na Universidade de Brasília sanando assim o problema da ineficiência da alocação de espaço físico, no que diz respeito a salas, da Universidade. 
+Este projeto tem como finalidade proporcionar uma ferramenta eficiente para alocação de salas na Universidade de Brasília sanando assim o problema da ineficiência da alocação de espaço físico, no que diz respeito a salas, da Universidade.
 
 ## 2.2 Descrição do Problema
 
 |O problema de|Falta de uma ferramenta que automatize a alocação de espaços.
 |afeta|Universidade como um todo.
 |cujo impacto é|Choque de horário entre reservas e dificuldade de alocação de espaços.
-|uma boa solução seria|Um sistema web que automatizasse e facilitasse o gerenciamento da alocação de salas. 
+|uma boa solução seria|Um sistema web que automatizasse e facilitasse o gerenciamento da alocação de salas.
 
 ## 2.3 Sentença de Posição do Produto
 
@@ -79,3 +80,10 @@ Implantado na Pontífica Universidade Católia do Rio de Janeiro - PUC Rio, o SA
 ### 4.1 Perspectiva do Produto
 
 O produto irá sistematizar o processo de alocação de salas referente às disciplinas oferecidas pela Universidade de Brasília - UNB. Com a demanda e as informações necessárias para a alocação de sala de uma disciplina, como horário, quantidade de vagas para alunos e o departamento a que pertence, o sistema vai organizar da melhor forma possível o arranjo de alocação. Tem como expectativa facilitar e agilizar o processo de alocação de sala da UnB e evitar qualquer inconsistência em relação à salas e horários, como por exemplo choques de disciplinas alocadas a mesma sala em um mesmo horário, uma turma alocada a uma sala com espaço inadequado a quantidade requerida pela disciplina ou até mesmo disciplinas alocadas longe de seu departamento.
+
+### 4.2 Resumo dos Recursos
+
+|Recurso | Beneficio|
+|--------|----------|
+|Sistematização do processo de alocação de salas.| Agiliza o processo de alocação de salas para disciplinas, um processo que  atualmente é feito de maneira mecânica, com a utilização de ferramentas como planilhas. Além disso, evita choque de horários entre disciplinas, estouro no limite de capacidade das salas e  também grandes distâncias entre disciplinas seguintes.  |
+|Fornecer um panorama da atual situação das salas referentes às suas respectivas alocações.|Permite uma maior organização uma vez que que o sistema garantirá que não haja nenhum tipo de inconsistência em relação à salas e horários.|
