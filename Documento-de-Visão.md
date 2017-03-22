@@ -10,6 +10,7 @@
 |**21/03/17**|  Carlos Aragon    | 0.4  | Posicionamento                         |
 |**21/03/17**|  Rodrigo Dadamos     | 0.5  | Introdução                         |
 |**21/03/17**|  Wallacy Braz     | 0.6  | Resumo dos recursos                         |
+|**21/03/17**|  Ateldy Brasil     | 0.7  | Resumo dos usuários e Perfil dos Usuários                         |
 
 
 ## 1. Introdução
@@ -60,6 +61,25 @@ Este projeto tem como finalidade proporcionar uma ferramenta eficiente para aloc
 |Nosso produto|Fornece uma abordagem personalizada para melhor atender as necessidades do campus Darcy Ribeiro da Universidade de Brasília.
 
 ## 3. Descrições dos Envolvidos e dos Usuários
+
+### 3.3 Resumo dos Usuários
+
+|    Nome    |      Descrição      |                                   Responsabilidades                                  |       Envolvido      |
+|:----------:|:-------------------:|:------------------------------------------------------------------------------------:|:--------------------:|
+| Secretário | Operador do sistema | - Efetua a reserva da sala - Gera o documento com horários reservados por cada sala. | Prefeitura do Campus |
+
+### 3.6 Perfil dos Usuários
+
+#### 3.6.1 Secretário
+
+| **Representante**         | Maria Luiza de Souza Rodrigues                                                                                                                   |
+| **Descrição**             | Secretário responsável pela alocação de salas para todas as disciplinas da UnB                                                                   |
+| **Tipo**                  | Não é necessário que o usuário tenha um alto grau de instrução para operar o sistema.                                                            |
+| **Responsabilidades**     | Será responsável por pesquisar e efetuar a reserva da sala, podendo também gerar a listagem de horários reservados para cada sala.               |
+| **Critérios de Sucesso**  | O sucesso é efetivo quando o processo de alocação de salas for feito de maneira mais ágil, evitando choques,e listando os horários em cada sala. |
+| **Envolvimento**          | Usuário final do sistema.                                                                                                                                                 |
+| **Produtos Liberados**    | É gerado o documento de reserva por sala destinado à orientação de alunos e professores.                                                         |
+| **Comentários/Problemas** |                                                                                                                                                  |
 
 ### 3.8 Alternativas e Concorrência
 
