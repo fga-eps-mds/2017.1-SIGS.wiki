@@ -9,6 +9,30 @@
 
 ## 1. Introdução
 
+Este documento visa o entendimento geral do projeto ao definir as necessidades para o desenvolvimento do <Nome do sistema>, um sistema para a alocação e gerenciamento de salas da UnB. Além dos atributos necessários para o entendimento do mesmo com informações de alto nível de abstração, também descreve o sistema de forma contextual, destacando o seu posicionamento frente ao problema, os envolvidos e seu determinado escopo. É organizado em tópicos informativos relacionados à necessidade do projeto.
+
+### 1.1 Finalidade
+
+O presente documento tem como finalidade manter uma visão comum para os envolvidos no projeto do sistema de alocação e gerenciamento de salas da UnB ao expor as ideias necessárias para seu desenvolvimento.
+
+### 1.2 Escopo
+São tratados nesse documento os pontos necessários para a elaboração da aplicação, desde a concepção do projeto até a implantação, de forma que possam ser entendidos sem o total conhecimento dos termos técnicos utilizados por desenvolvedores.
+
+### 1.3 Definições, Acrônimos e Abreviações
+
+Alguns dos conceitos de documentação de software e processos desejáveis para o melhor entendimento deste documento são:
+
+1. RUP (Rational Unified Process): É um modelo de processo unificado de engenharia de software derivado da UML criado pela Rational Software Corporation e adquirido pela IBM em 2003. Possui elementos de modelos genéricos para apoiar o desenvolvimento de softwares incentivando a interação e exemplificando boas práticas de projeto e especificação.
+2. UML (Unified Modelling Language): Linguagem de modelagem que define representações de um sistema de forma padronizada com o objetivo de facilitar a compreensão.
+
+### 1.4 Referências
+SOMMERVILLE, Ian. **Engenharia de Software.** São Paulo: Pearson Prentice Hall. 9ª edição. 2011.
+
+GUEDES, Gilleanes T. A. **UML: uma abordagem prática.** Novatec Editora, 2008.
+
+### 1.5 Visão Geral
+Elaborado de acordo com a metodologia RUP, o Rational Unified Process, este documento define o problema a ser resolvido descrevendo os requisitos do software, os envolvidos e usuários, a demografia dos mercados, a visão geral do produto e seus recursos.
+
 ## 2. Posicionamento
 
 ## 3. Descrições dos Envolvidos e dos Usuários
