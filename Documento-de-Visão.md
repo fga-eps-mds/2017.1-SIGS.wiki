@@ -7,6 +7,7 @@
 |**15/03/17**|  Iasmin Mendes     | 0.1  | Criação do Documento de Visão                         |   
 |**21/03/17**|  Iasmin Mendes     | 0.2  | Alternativas e Concorrência                           |
 |**21/03/17**|  Bruno Matias Casas     | 0.3  | Visão Geral do Produto (Perspectiva do Produto)                         |
+|**21/03/17**|  Rodrigo Dadamos     | 0.4  | Introdução                         |
 
 
 ## 1. Introdução
