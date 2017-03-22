@@ -7,6 +7,7 @@
 * [Plano de Gerenciamento de Configuração de Software](https://github.com/fga-gpp-mds/Grupo---7-GPP-MDS/wiki/Plano-de-Gerenciamento-de-Configura%C3%A7%C3%A3o-de-Software)
 * [Plano de Gerenciamento de Aquisições](https://github.com/fga-gpp-mds/Grupo---7-GPP-MDS/wiki/Plano-de-Gerenciamento-de-Aquisi%C3%A7%C3%B5es)
 * [Plano de Gerenciamento de Recursos Humanos](https://github.com/fga-gpp-mds/Grupo---7-GPP-MDS/wiki/Plano-de-Gerenciamento-de-Recursos-Humanos)
+  *  [Plano de Treinamento](https://github.com/fga-gpp-mds/Grupo---7-GPP-MDS/wiki/Plano-de-Treinamento)
 * [Plano de Gerenciamento de Requisitos](https://github.com/fga-gpp-mds/Grupo---7-GPP-MDS/wiki/Plano-de-Gerenciamento-de-Requisitos)
 
 
