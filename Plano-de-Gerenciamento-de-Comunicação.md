@@ -27,10 +27,10 @@ A tabela a seguir apresenta as ferramentas utilizadas para garantir e facilitar 
 
 | Icone             | Ferramenta |Descrição   |
 |----------------------|------------|-------------|
-|     | Whatsapp        | Utilizado para comunicação instantânea do grupo, comunicação de pontos específicos e avisos importantes   |
-|        | Hangouts    | Utilizado para reuniões online, caso não seja possível uma reunião presencial    |
-|        | Slack        | Utilizado para manter todos os membros da equipe atualizados sobre o andamento da execução das atividades do projeto (Apenas será utilizado na segunda parte do projeto).   |
-|        | Drive        | Compartilhamento de material    |
+|![WhatsApp Icon](https://raw.githubusercontent.com/wiki/fga-gpp-mds/Grupo---7-GPP-MDS/images/wpp.png)| Whatsapp        | Utilizado para comunicação instantânea do grupo, comunicação de pontos específicos e avisos importantes   |
+|![Hangouts Icon](https://raw.githubusercontent.com/wiki/fga-gpp-mds/Grupo---7-GPP-MDS/images/hangs.png)| Hangouts    | Utilizado para reuniões online, caso não seja possível uma reunião presencial    |
+|![Slack Icon](https://raw.githubusercontent.com/wiki/fga-gpp-mds/Grupo---7-GPP-MDS/images/slack.png)| Slack        | Utilizado para manter todos os membros da equipe atualizados sobre o andamento da execução das atividades do projeto (Apenas será utilizado na segunda parte do projeto).   |
+|![Drive Icon](https://raw.githubusercontent.com/wiki/fga-gpp-mds/Grupo---7-GPP-MDS/images/drive.png)| Drive        | Compartilhamento de material    |
 
 
 # 3. Diretrizes e procedimentos usados para comunicar
