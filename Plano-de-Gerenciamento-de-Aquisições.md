@@ -4,6 +4,7 @@
 |----|------|---------|---------|
 |22/03/2017|0.1|Criação da estrutura e topicos 1, 3|Gesiel Freitas|
 |22/03/2017|0.2|Edição dos topicos 4, 5|Gesiel Freitas|
+|22/03/2017|0.2|Edição do tópico 2|Gesiel Freitas|
 
 ## Sumário
 
@@ -25,7 +26,7 @@ O objetivo deste documento é demonstrar como será feita a aquisição de bens 
 ## 2. Processo de aquisição
 O processo abaixo fornece uma visão de como será feito o processo de aquisição de bens e/ou serviços para o projeto de alocação de salas do Darcy.
 
-![Processo de Aquisição](https://drive.google.com/drive/folders/0B58HDMTxb-8qVmNrMkVueXdrYjQ)
+![Processo de Aquisição](https://drive.google.com/open?id=0BwfMCqD-frSUMklzVWlDRGZ2bFk)
 
 ## 3. Descrição das atividades do processo
 
