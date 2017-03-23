@@ -2,10 +2,10 @@
 
 | Data       | Responsável          |Versão   | Mudança realizada                            |
 |------------|----------------------|---|--------------------------------------------------- |
-|**21/03/2017**| Vinicius Pinheiro    | 0.1  | Estrutura inicial e criação dos tópicos (1, 2, 3, 6)|
+|**21/03/2017**| Gesiel Freitas e Vinicius Pinheiro    | 0.1  | Estrutura inicial e criação dos tópicos (1, 2, 3, 6)|
 
 # Introdução
-	Este documento apresenta o Plano de gerenciamento de projeto do alocação de salas, todas as informações contidas neste documento fazem referências a este projeto e tem por objetivo apresentar o ciclo de vida, as linhas de Base e os links dos planos de gerenciamento desenvolvidos.
+Este documento apresenta o Plano de gerenciamento de projeto do alocação de salas, todas as informações contidas neste documento fazem referências a este projeto e tem por objetivo apresentar o ciclo de vida, as linhas de Base e os links dos planos de gerenciamento desenvolvidos.
 ## Ciclo de Vida do Projeto
 A engenharia de software reuni  metodologias, métodos e ferramentas a serem utilizadas visando agregar valor ao produto desenvolvido e transformá-lo de um produto operacional a resolvedor de problemas inerentes tanto ao processo de desenvolvimento como ao produto de software.
 Com isso a engenharia de software deixou de ser sinônimo de código e passou a adotar metodologias de desenvolvimento para desenvolver projetos.
@@ -46,7 +46,7 @@ A metodologia Extreme Programming (XP) é uma metodologia ágil focada no desenv
 
 na segunda parte do projeto será utilizado as duas metodologias ágeis Scrum, XP conjuntas onde será utilizado todo o poder do Scrum e a programação em pares do XP. 
 # Linha de Base do Escopo
-	A linha de base do Escopo do projeto alocação de salas, está devidamente documentada no documento no plano de gerenciamento de escopo, e a listagem de todas as tarefas organizadas de forma hierárquica encontram-se na estrutura analítica do projeto EAP
+A linha de base do Escopo do projeto alocação de salas, está devidamente documentada no documento no plano de gerenciamento de escopo, e a listagem de todas as tarefas organizadas de forma hierárquica encontram-se na estrutura analítica do projeto EAP
 # Linha de Base do Cronograma
 # Linha de Base dos Custos
 # Planos de Gerenciamento do Projeto
