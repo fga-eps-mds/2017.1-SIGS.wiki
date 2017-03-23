@@ -80,31 +80,9 @@ Deve seguir o tópico 4.1 e no conteúdo do _commit_ e deve haver o código da _
 
 ## 5. Ambiente
 ### 5.1 Vagrant
-  
 O Vagrant é uma ferramenta para a construção de ambientes de desenvolvimento completo, permite a criação rápida de ambientes virtuais auxiliando a criação da infraestrutura para a realização de testes, desenvolvimento ou provisionamento de ambientes utilizando uma das soluções de virtualização mais comuns, o Virtualbox, no caso desse trabalho.
 
-### 5.1.1 Instalações necessárias
-* Vagrant: https://www.vagrantup.com/downloads.html.  
-* Virtualbox: https://www.virtualbox.org/wiki/Downloads 
-
-### 5.1.2 Principais comandos
-#### 1. Inicia a máquina virtual mantendo-a no virtualbox 
-`$  vagrant up --provider=virtualbox`
-
-#### 2. O vagrant provision atualiza a box com os scripts do puppet.
-`$ vagrant provision` 
-
-#### 3. Agora para acessarmos o XXX colocamos o endereço IP disponível na arquivo VagrantFile na url do browser.
-`http://... `
-
-#### 4. Para encerrar a box, digite no terminal:
-`$ vagrant halt`
-
-#### 5. Para entrar na box via ssh, digite no terminal:
-`$ vagrant ssh `
-
-* Caso queira destruir a máquina virtual criada, utilize o ''vagrant destroy'' que remove todos os traços do ambiente de desenvolvimento . 
-`$ vagrant destroy`
+Acesse o [Tutorial de Instalação do ambiente](https://github.com/fga-gpp-mds/Grupo---7-GPP-MDS/wiki/Comandos-de-Instala%C3%A7%C3%A3o-do-Ambiente).
 
 ### 5.2 Puppet 
 É uma ferramenta livre que usa uma linguagem declarativa para configurar sistemas operacionais. Ele automatiza o processo de entrega de software, permitindo o provisionamento de máquinas físicas ou virtuais, a orquestração, a emissão de relatórios, ou ainda a distribuição de códigos em fase inicial de desenvolvimento, testes, lançamentos ou atualizações.
@@ -113,14 +91,22 @@ A automatização da instalação de pacotes foi realizada através do provision
 
 O puppet na declaração de suas classes tem alguns comandos que podem ser utilizados, os usados aqui foram o exec{}(executa shell code), o package{}(gerencia pacotes), file{}(gerencia arquivos) e service{}(gerencia serviços)
 
+## 6. Ferramentas
+A tabela abaixo descreve as ferramentas que serão utilizadas no desenvolvimento do projeto XXX.
 
-### 5.3 TravisCI
+|Ferramenta   |Descrição                                                                             |
+|-------------|--------------------------------------------------------------------------------------|  
+|Travis CI    | Integração Contínua                                                                  |
+|Git          | Controle de Versão                                                                   |
+|Github       | Serviço Web Hosting Compartilhado                                                    |
+
+### 6.1 TravisCI
 O Travis CI proporciona um ambiente de build padrão e um conjunto padrão de etapas para cada linguagem de programação. É possível personalizar qualquer passo neste processo através do arquivo '''.travis.yml'''. O Travis CI usa o arquivo .travis.yml na raiz do repositório para tomar conhecimento sobre o projeto e como  a build deve ser executada. O travis.yml pode ser escrito de forma minimalista ou detalhado. Alguns exemplos de que tipo de informação o arquivo .travis.yml pode ter:
 * Que linguagem de programação o projeto usa;
 * Quais comandos ou scripts devem ser executados antes de cada compilação (por exemplo, para instalar ou clonar as dependências do projeto);
 * Qual comando é usado para executar o conjunto de testes.
 
-#### 5.3.1 Motivação
+#### 6.1.1 Motivação
 As principais motivações para a escolha do Travis CI foram:
 * Ele é gratuito para repositórios públicos;
 * Ser um serviço de Integração Contínua na nuvem que pode ser conectado a repositórios no GitHub;
@@ -129,12 +115,3 @@ As principais motivações para a escolha do Travis CI foram:
 * Rápida curva de aprendizado.
 
 ##### Acesse https://travis-ci.org/ para acompanhar o status do build.
-
-## 6. Ferramentas
-A tabela abaixo descreve as ferramentas que serão utilizadas no desenvolvimento do DeManS.
-
-|Ferramenta   |Descrição                                                                             |
-|-------------|--------------------------------------------------------------------------------------|  
-|Travis CI    | Integração Contínua                                                                  |
-|WhatsApp     | Comunicação da Equipe                                                                |
-|Google Drive | Armazenamento do material de apoio à equipe                                          |
