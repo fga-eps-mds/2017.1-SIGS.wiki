@@ -55,7 +55,7 @@ na segunda parte do projeto será utilizado as duas metodologias ágeis Scrum, X
 | Plano                                     | Descrição |
 |-------------------------------------------|------------| 
 | Gerenciamento de Escopo                   | Estabelecer como o escopo do projeto pode ser controlado e validado. |
-| [Plano de Gerenciamento de Comunicação](https://github.com/fga-gpp-mds/Grupo---7-GPP-MDS/wiki/Plano-de-Gerenciamento-de-Comunica%C3%A7%C3%A3os)              | Define como a comunicação do grupo irá ocorrer. Define ferramentas e finalidade de cada uma. |
+| [Plano de Gerenciamento de Comunicação](https://github.com/fga-gpp-mds/Grupo---7-GPP-MDS/wiki/Plano-de-Gerenciamento-de-Comunica%C3%A7%C3%A3o)              | Define como a comunicação do grupo irá ocorrer. Define ferramentas e finalidade de cada uma. |
 | Gerenciamento de Tempo                    | Estabelecer um processo de gerência de tempo do projeto. |
 | [Plano de Gerenciamento de Aquisições](https://github.com/fga-gpp-mds/Grupo---7-GPP-MDS/wiki/Plano-de-Gerenciamento-de-Aquisi%C3%A7%C3%B5es)               | Estabelecer um processo de como as aquisições que o projeto deverá fazer deve ocorrer. |
 | Gerenciamento de Custos                   | Estabelecer um processo para definir como a gestão dos custos será executada. |
