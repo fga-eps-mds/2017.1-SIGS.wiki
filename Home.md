@@ -9,6 +9,7 @@ Bem vindo à Wiki do Projeto XXX!
 |João Paulo Busche da Cruz|GPP|joaopaulo.busche@gmail.com|[@jpbusche](https://github.com/jpbusche)| 
 |Vinícius da Silva Carvalho|GPP|vinisilvacar@gmail.com|[@vinisilvacar](https://github.com/vinisilvacar)|   
 |Vinicius Pinheiro da Silva Corrêa|GPP|viny-pinheiro@hotmail.com|[@vinypinheiro](https://github.com/vinypinheiro)|  
+|Lucas Andrade Oliveira|GPP|lucasandradeunb@gmail.com|[@lucasandrad](https://github.com/lucasandrad)|  
 
 ## Equipe MDS
 
