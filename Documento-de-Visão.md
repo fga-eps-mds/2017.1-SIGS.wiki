@@ -47,19 +47,22 @@ Este projeto tem como finalidade proporcionar uma ferramenta eficiente para aloc
 
 ### 2.2 Descrição do Problema
 
-|O problema de|Falta de uma ferramenta que automatize a alocação de espaços.
-|afeta|Universidade como um todo.
-|cujo impacto é|Choque de horário entre reservas e dificuldade de alocação de espaços.
-|uma boa solução seria|Um sistema web que automatizasse e facilitasse o gerenciamento da alocação de salas.
+<table>
+  <tr><th>O problema de</th><td>Falta de uma ferramenta que automatize a alocação de espaços.</td></tr>
+  <tr><th>afeta</th><td>Universidade como um todo.</td></tr>
+  <tr><th>cujo impacto é</th><td>Choque de horário entre reservas e dificuldade de alocação de espaços.</td></tr>
+  <tr><th>uma boa solução seria</th><td>Um sistema web que automatizasse e facilitasse o gerenciamento da alocação de salas.</td></tr>
+</table>
 
 ### 2.3 Sentença de Posição do Produto
 
-|Para|Membros do corpo acadêmico da Universidade de Brasília.
-|Que|Necessita de um sistema que gerencie e automatize a alocação de salas.
-|O|(Ainda não foi definido qual será o nome)
-|Que|Gerencia a alocação de salas da universidade para um melhor aproveitamento do espaço físico.
-|Diferente do|Sistema de alocação de salas SAS.
-|Nosso produto|Fornece uma abordagem personalizada para melhor atender as necessidades do campus Darcy Ribeiro da Universidade de Brasília.
+<table>
+  <tr><th>Para</th><td>Membros do corpo acadêmico da Universidade de Brasília.</td></tr>
+  <tr><th>Que</th><td>Necessitam de um sistema que gerencie e automatize a alocação de salas.</td></tr>
+  <tr><th>O</th><td>(Ainda não foi definido qual será o nome)</td></tr>
+  <tr><th>Que</th><td>Gerencia a alocação de salas da universidade para um melhor aproveitamento do espaço físico.</td></tr>
+  <tr><th>Diferente do</th><td>Fornece uma abordagem personalizada para melhor atender as necessidades do campus Darcy Ribeiro da Universidade de Brasília.</td></tr>
+</table>
 
 ## 3. Descrições dos Envolvidos e dos Usuários
 
