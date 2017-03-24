@@ -13,11 +13,12 @@
 |**21/03/17**|  Ateldy Brasil     | 0.7  | Resumo dos usuários e Perfil dos Usuários                         |
 |**22/03/17**|  Daniel Marques     | 0.8  | Resumo dos Envolvidos e Perfil dos Envolvidos                         |
 |**23/03/17**|  Rodrigo Dadamos | 0.9  | Adições em Introdução |
+|**23/03/17**|  Rodrigo Dadamos | 1.0  | Revisão |
 
 
 ## 1. Introdução
 
-Este documento visa o entendimento geral do projeto ao definir as necessidades para o desenvolvimento do <Nome do sistema>, um sistema para a alocação e gerenciamento de salas da UnB. Além dos atributos necessários para o entendimento do mesmo com informações de alto nível de abstração, também descreve o sistema de forma contextual, destacando o seu posicionamento frente ao problema, os envolvidos e seu determinado escopo. É organizado em tópicos informativos relacionados à necessidade do projeto.
+Este documento visa o entendimento geral do projeto ao definir as necessidades para o desenvolvimento do "nome não definido", um sistema para a alocação e gerenciamento de salas da UnB. Além dos atributos necessários para o entendimento do mesmo com informações de alto nível de abstração, também descreve o sistema de forma contextual, destacando o seu posicionamento frente ao problema, os envolvidos e seu determinado escopo. É organizado em tópicos informativos relacionados à necessidade do projeto.
 
 ### 1.1 Finalidade
 
@@ -55,7 +56,7 @@ Este projeto tem como finalidade proporcionar uma ferramenta eficiente para aloc
   <tr><th>O problema de</th><td>Falta de uma ferramenta que automatize a alocação de espaços.</td></tr>
   <tr><th>afeta</th><td>Universidade como um todo.</td></tr>
   <tr><th>cujo impacto é</th><td>Choque de horário entre reservas e dificuldade de alocação de espaços.</td></tr>
-  <tr><th>uma boa solução seria</th><td>Um sistema web que automatizasse e facilitasse o gerenciamento da alocação de salas.</td></tr>
+  <tr><th>uma boa solução seria</th><td>Um sistema web que automatize e facilite o gerenciamento da alocação de salas.</td></tr>
 </table>
 
 ### 2.3 Sentença de Posição do Produto
@@ -63,7 +64,7 @@ Este projeto tem como finalidade proporcionar uma ferramenta eficiente para aloc
 <table>
   <tr><th>Para</th><td>Membros do corpo acadêmico da Universidade de Brasília.</td></tr>
   <tr><th>Que</th><td>Necessitam de um sistema que gerencie e automatize a alocação de salas.</td></tr>
-  <tr><th>O</th><td>(Ainda não foi definido qual será o nome)</td></tr>
+  <tr><th>O</th><td>(Nome não definido)</td></tr>
   <tr><th>Que</th><td>Gerencia a alocação de salas da universidade para um melhor aproveitamento do espaço físico.</td></tr>
   <tr><th>Diferente do</th><td>Fornece uma abordagem personalizada para melhor atender as necessidades do campus Darcy Ribeiro da Universidade de Brasília.</td></tr>
 </table>
@@ -74,7 +75,7 @@ Este projeto tem como finalidade proporcionar uma ferramenta eficiente para aloc
 
 | Nome                           | Descrição                                                                 | Responsabilidades                                                                |
 |--------------------------------|---------------------------------------------------------------------------|----------------------------------------------------------------------------------|
-| Cliente do Decan               | Administradora do Decan.                                                  | Acompanhar o andamento  do projeto e disponibilizar  informações sobre o tal.    |
+| Decano               | Cliente | Acompanhar o andamento  do projeto e disponibilizar  informações sobre o mesmo.    |
 | Coaches                        | Alunos da UnB monitores  das disciplinas  de GPP e de MDS.                | Ajudar com as dificuldades  impostas à equipe de gestores e de  desenvolvimento. |
 | Equipe de  Desenvolvimento     | Equipe de alunos da UnB  de Métodos de  Desenvolvimento  de Softwares.    | Criar, desenvolver e  implementar o projeto.                                     |
 | Equipe de Gestores  de Projeto | Equipe de alunos da UnB  de Gestão de Portfólios  e Projetos de Software. | Desenvolver o projeto e  gerenciar a equipe  de desenvolvimento.                 |
@@ -87,7 +88,7 @@ Este projeto tem como finalidade proporcionar uma ferramenta eficiente para aloc
 
 ### 3.3 Perfis dos Envolvidos
 
-##### 3.3.1 Cliente do Decan
+##### 3.3.1 Decano
 <table>
   <tr>
     <td><b>Representantes</b></td>
@@ -99,7 +100,7 @@ Este projeto tem como finalidade proporcionar uma ferramenta eficiente para aloc
   </tr>
   <tr>
     <td><b>Tipo</b></td>
-    <td>Administradora do Decan</td>
+    <td>Administradora do Decanato</td>
   </tr>
   <tr>
     <td><b>Responsabilidades</b></td>
@@ -237,7 +238,7 @@ Este projeto tem como finalidade proporcionar uma ferramenta eficiente para aloc
 | **Descrição**             | Secretário responsável pela alocação de salas para todas as disciplinas da UnB                                                                   |
 | **Tipo**                  | Não é necessário que o usuário tenha um alto grau de instrução para operar o sistema.                                                            |
 | **Responsabilidades**     | Será responsável por pesquisar e efetuar a reserva da sala, podendo também gerar a listagem de horários reservados para cada sala.               |
-| **Critérios de Sucesso**  | O sucesso é efetivo quando o processo de alocação de salas for feito de maneira mais ágil, evitando choques,e listando os horários em cada sala. |
+| **Critérios de Sucesso**  | O sucesso é efetivo quando o processo de alocação de salas for feito de maneira mais ágil, evitando choques e listando os horários em cada sala. |
 | **Envolvimento**          | Usuário final do sistema.                                                                                                                        |
 | **Produtos Liberados**    | É gerado o documento de reserva por sala destinado à orientação de alunos e professores.                                                         |
 | **Comentários/Problemas** |                                                                                                                                                  |
@@ -264,7 +265,7 @@ O produto irá sistematizar o processo de alocação de salas referente às disc
 
 ### 4.2 Resumo dos Recursos
 
-|Recurso | Beneficio|
+|Recurso | Benefício|
 |--------|----------|
 |Sistematização do processo de alocação de salas.| Agiliza o processo de alocação de salas para disciplinas, um processo que  atualmente é feito de maneira mecânica, com a utilização de ferramentas como planilhas. Além disso, evita choque de horários entre disciplinas, estouro no limite de capacidade das salas e  também grandes distâncias entre disciplinas seguintes.  |
-|Fornecer um panorama da atual situação das salas referentes às suas respectivas alocações.|Permite uma maior organização uma vez que que o sistema garantirá que não haja nenhum tipo de inconsistência em relação à salas e horários.|
+|Fornecer um panorama da atual situação das salas referentes às suas respectivas alocações.|Permite uma maior organização uma vez que que o sistema garantirá que não haja nenhum tipo de inconsistência em relação às salas e horários.|
