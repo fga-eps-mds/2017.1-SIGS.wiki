@@ -12,6 +12,7 @@
 |**21/03/17**|  Wallacy Braz     | 0.6  | Resumo dos recursos                         |
 |**21/03/17**|  Ateldy Brasil     | 0.7  | Resumo dos usuários e Perfil dos Usuários                         |
 |**22/03/17**|  Daniel Marques     | 0.8  | Resumo dos Envolvidos e Perfil dos Envolvidos                         |
+|**23/03/17**|  Rodrigo Dadamos | 0.9  | Adições em Introdução |
 
 
 ## 1. Introdução
@@ -31,11 +32,14 @@ Alguns dos conceitos de documentação de software e processos desejáveis para 
 
 1. RUP (Rational Unified Process): É um modelo de processo unificado de engenharia de software derivado da UML criado pela Rational Software Corporation e adquirido pela IBM em 2003. Possui elementos de modelos genéricos para apoiar o desenvolvimento de softwares incentivando a interação e exemplificando boas práticas de projeto e especificação.
 2. UML (Unified Modelling Language): Linguagem de modelagem que define representações de um sistema de forma padronizada com o objetivo de facilitar a compreensão.
+3. Decano: Em uma instituição, é o membro mais antigo. Na UnB os Decanos são designados pelo Reitor e aprovados pelo conselho universitário. Suas principais competências são coordenar e fiscalizar as atividades universitárias de suas respectivas áreas, dentro de suas atribuições delegadas.
 
 ### 1.4 Referências
 SOMMERVILLE, Ian. **Engenharia de Software.** São Paulo: Pearson Prentice Hall. 9ª edição. 2011.
 
 GUEDES, Gilleanes T. A. **UML: uma abordagem prática.** Novatec Editora, 2008.
+
+Universidade de Brasília. **Estatuto e Regimento Geral.** Brasília: Editora UnB, 2011.
 
 ### 1.5 Visão Geral
 Elaborado de acordo com a metodologia RUP, o Rational Unified Process, este documento define o problema a ser resolvido descrevendo os requisitos do software, os envolvidos e usuários, a demografia dos mercados, a visão geral do produto e seus recursos.
