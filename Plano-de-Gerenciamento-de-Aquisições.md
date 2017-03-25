@@ -4,7 +4,8 @@
 |----|------|---------|---------|
 |22/03/2017|0.1|Criação da estrutura e topicos 1, 3|Gesiel Freitas|
 |22/03/2017|0.2|Edição dos topicos 4, 5|Gesiel Freitas|
-|22/03/2017|0.2|Edição do tópico 2|Gesiel Freitas|
+|22/03/2017|0.3|Edição do tópico 2|Gesiel Freitas|
+|25/03/2017|1.0|Adição do processo de aquisição|Gesiel Freitas|
 
 ## Sumário
 
@@ -26,7 +27,7 @@ O objetivo deste documento é demonstrar como será feita a aquisição de bens 
 ## 2. Processo de aquisição
 O processo abaixo fornece uma visão de como será feito o processo de aquisição de bens e/ou serviços para o projeto de alocação de salas do Darcy.
 
-![Processo de Aquisição]()
+![Processo de Aquisição](https://raw.githubusercontent.com/wiki/fga-gpp-mds/Grupo---7-GPP-MDS/images/processo_aquisicao.png)
 
 ## 3. Descrição das atividades do processo
 
