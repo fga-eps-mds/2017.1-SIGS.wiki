@@ -7,6 +7,7 @@
 |**15/03/17**|  Caio Nunes, Vinicius Pinheiro, João Paulo Busche | 1.2 | Alteração de datas de treinamentos. |
 |**15/03/17**|  Vinicius Carvalho | 1.3 | Inserção do tópico "Recursos para os treinamentos". |
 |**16/03/17**| Caio Nunes, Vinicius Carvalho, Vinicius Pinheiro, Gesiel Freitas, João Paulo Busche | 1.4 |Alteração de datas e conteúdos de treinamentos. |
+|**24/03/2017| Caio Nunes, Vinicius Carvalho, Vinicius Pinheiro, Gesiel Freitas, João Paulo Busche | 1.5 |Inserção de datas de novos treinamentos. |
 
 ### 1 - Sumário
 
@@ -46,8 +47,10 @@ Os responsáveis por ministrar os treinamentos serão os membros da disciplina d
 |**4** | 18/03/2017                 |08:00 até 12:00   | Back-End        | Caio Nunes        |
 |**6** | 21/03/2017                 |18:00 até 20:00   | Prototipação    | Vinicius Pinheiro |
 |**7** | 25/03/2017                 |08:00 até 12:00   | Front-End       | Gesiel Freitas    |
-|**8** | 01/04/2017                 |08:00 até 12:00   | Testes          | João Paulo Busche |
-|**9** | 25/04/2017                 |18:00 até 20:00   | Metodologia Ágil| Gesiel Freitas    |
+|**8** | 28/03/2017                 |18:00 até 20:00   | Reforço Back-End| Lucas Andrade     |
+|**9** | 30/03/2017                 |18:00 até 20:00   | Reforço Back-End| Caio Nunes        |
+|**10** | 01/04/2017                |08:00 até 12:00   | Testes          | João Paulo Busche |
+|**11** | 25/04/2017                |18:00 até 20:00   | Metodologia Ágil| Gesiel Freitas    |
 
 ### 6 - Detalhamento dos tópicos dos treinamentos
 
