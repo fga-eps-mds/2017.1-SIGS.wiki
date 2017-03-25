@@ -15,6 +15,7 @@
 |**23/03/17**|  Rodrigo Dadamos | 0.9  | Adições em Introdução |
 |**23/03/17**|  Rodrigo Dadamos | 1.0  | Revisão |
 |**24/03/17**|  Bruno Matias Casas | 1.1  | Recursos do produto |
+|**24/03/17**|  Bruno Matias Casas | 1.2  | Restrições |
 
 
 ## 1. Introdução
@@ -295,3 +296,7 @@ Cadastro de usuário, o usuário deverá se cadastrar no sistema para definir se
 Alteração, o usuário administrador terá o poder de alterar qualquer ação ou atributo feito pelo mesmo no sistema.
 
 Visualização, o usuário de acordo com suas permissões no sistema poderá visualizar salas alocadas e vazias de forma geral , pré-agendamentos e disciplinas alocadas e não alocadas.
+
+### 6.0 Restrições
+
+O sistema será desenvolvido para web na linguagem ruby na plataforma rails que contém o modelo arquitetural MVC, dessa forma o sistema só funcionará com a utilização de uma conexão de rede e mantido em um servidor.Toda sua documentação relacionada será  escrita na língua portuguesa, isso restringe o entendimento do projeto somente para pessoas com conhecimentos básicos da língua. Além disso a utilização do sistema é restrito somente aos coordenadores de curso da universidade  de brasília - UnB e membros de sua prefeitura.
