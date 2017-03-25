@@ -19,14 +19,15 @@
 |**24/03/17**|  Daniel Marques | 1.3  | Alteração do cliente em resumo e perfis dos envolvidos e adição de restrições |
 |**25/03/17**|  Iasmin Mendes | 1.4  | Posicionamento, Resumo dos Usuários e Necessidades dos Usuários e Envolvidos |
 
-## Índicie
+-----
 
-1. Introdução
-2. Posicionamento
-3. Descrições dos Envolvidos e dos Usuários
-4. Visão Geral do Produto
-5. Recursos do Produto
+[1. Introdução](#1-introdução)
+[2. Posicionamento](#2-posicionamento)
+[3. Descrições dos Envolvidos e dos Usuários](#3-descrição-dos-envolvidos-e-dos-usuários)
+[4. Visão Geral do Produto](#4-visão-geral-do-produto)
+[5. Recursos do Produto](#5-recursos-do-produto)
 
+-----
 ## 1. Introdução
 
 Este documento visa o entendimento geral do projeto ao definir as necessidades para o desenvolvimento do "nome não definido", o qual refere-se a um sistema para a alocação e gerenciamento de salas da UnB. Além dos atributos necessários para o entendimento do mesmo com informações de alto nível de abstração, também descreve o sistema de forma contextual, destacando o seu posicionamento frente ao problema, os envolvidos e seu determinado escopo. É organizado em tópicos informativos relacionados à necessidade do projeto.
