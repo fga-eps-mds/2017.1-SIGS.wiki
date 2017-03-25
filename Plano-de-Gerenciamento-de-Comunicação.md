@@ -4,6 +4,7 @@
 |------------|----------------------|---|--------------------------------------------------- |
 |**15/03/2017**| Vinicius Pinheiro    | 0.1  | Estrutura inicial|
 |**22/03/2017**| Vinicius Pinheiro    | 0.2  | Adição da Introdução, Riscos, Cronograma e Restrições|
+|**24/03/2017**| Caio Felipe, Vinicius Carvalho, Vinicius Pinheiro, João Paulo Busche, Gesiel Freitas | 0.3 | Modificação nas datas de reuniões|
 
 
 # 1. Objetivo
@@ -13,11 +14,11 @@ O presente documento visa formalizar as formas de comunicação internas e exter
 # 2. Entradas e Ferramentas para os processos
 ## 2.1. Reuniões
 
-| Objetivo             | Envolvidos |Frequência   | Horário                      | Meio                   | 
-|----------------------|------------|-------------|------------------------------|------------------------| 
-|Reunião gerencial     | GPP        | à definir   | Não tem um horário específico| Presencial ou Hangouts |
-|Alinhamento dos grupos| GPP/MDS    | à definir   | Não tem um horário específico| Presencial             |
-|Reunião de MDS        | MDS        | à definir   | Não tem um horário específico| Presencial ou Hangouts |
+| Objetivo             | Envolvidos |Frequência| Horário       |Dia         | Meio                  | 
+|----------------------|------------|----------|---------------|------------|-----------------------| 
+|Reunião gerencial     | GPP        | Semanal  | 13:00 - 14:00 |Quinta-feira|Presencial ou Hangouts |
+|Alinhamento dos grupos| GPP/MDS    | Semanal  | A definir     |A definir   | Presencial            |
+|Reunião de desenvolvimento| MDS    | Semanal  | A definir     |A definir   | Presencial ou Hangouts|
 
 ## 2.2. Informações a serem comunicadas
 As informações a serem disponibilizadas estão descritas na matriz de comunicação em anexo.
