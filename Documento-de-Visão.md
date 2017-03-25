@@ -16,6 +16,7 @@
 |**23/03/17**|  Rodrigo Dadamos | 1.0  | Revisão |
 |**24/03/17**|  Bruno Matias Casas | 1.1  | Recursos do produto |
 |**24/03/17**|  Bruno Matias Casas | 1.2  | Restrições |
+|**24/03/17**|  Daniel Marques | 1.3  | Alteração do cliente em resumo e perfis dos envolvidos e adição de restrições |
 
 
 ## 1. Introdução
@@ -93,7 +94,7 @@ Atualmente a Universidade de Brasília enfrenta a dificuldade de adequar a deman
 
 | Nome                           | Descrição                                                                 | Responsabilidades                                                                |
 |--------------------------------|---------------------------------------------------------------------------|----------------------------------------------------------------------------------|
-| Clientes               | Membros do corpo acadêmico da Univerisdade de Brasília que estão familiarizados com o processo de alocação de salas atual. | Acompanhar o andamento  do projeto e disponibilizar  informações sobre o mesmo.    |
+| Cliente Decano               | Diretora de Invocação e Estratégia no Ensino de Graduação | Acompanhar o andamento  do projeto e disponibilizar  informações sobre o mesmo.    |
 | Coaches                        | Alunos da UnB monitores  das disciplinas  de GPP e de MDS.                | Ajudar com as dificuldades  impostas à equipe de gestores e desenvolvedores. |
 | Equipe de  Desenvolvimento     | Equipe de alunos da UnB  de Métodos de  Desenvolvimento  de Softwares.    | Planejar, desenvolver e  implementar o sistema.                                     |
 | Equipe de Gestores  de Projeto | Equipe de alunos da UnB  de Gestão de Portfólios  e Projetos de Software. | Desenvolver o projeto e  gerenciar a equipe  de desenvolvimento.                 |
@@ -107,19 +108,19 @@ Atualmente a Universidade de Brasília enfrenta a dificuldade de adequar a deman
 
 ### 3.3 Perfis dos Envolvidos
 
-##### 3.3.1 Decano
+##### 3.3.1 Cliente Decano
 <table>
   <tr>
     <td><b>Representantes</b></td>
-    <td>Simone</td>
+    <td>Symone Rodrigues Jardim</td>
   </tr>
   <tr>
     <td><b>Descrição</b></td>
-    <td>Cliente do projeto.</td>
+    <td>Decana do Curso de Design da Universidade de Brasília e Diretora de Invocação e Estratégia no Ensino de Graduação (DIEG) que está familiarizada com alocações de sala.</td>
   </tr>
   <tr>
     <td><b>Tipo</b></td>
-    <td>Administradora do Decanato</td>
+    <td>Cliente que requisitou o projeto.</td>
   </tr>
   <tr>
     <td><b>Responsabilidades</b></td>
@@ -296,6 +297,14 @@ Cadastro de usuário, o usuário deverá se cadastrar no sistema para definir se
 Alteração, o usuário administrador terá o poder de alterar qualquer ação ou atributo feito pelo mesmo no sistema.
 
 Visualização, o usuário de acordo com suas permissões no sistema poderá visualizar salas alocadas e vazias de forma geral , pré-agendamentos e disciplinas alocadas e não alocadas.
+
+Pré-agendamento, o usuário coordenador poderá pré-agendar requisições feitas pelos professores do seu curso, esperando a confirmação do administrador.
+
+Confirmação, o usuário administrador poderá confirmar a alocação de salas pré-agendadas.
+
+Filtragem de salas, o usuário poderá usar filtros na busca por salas, como por exemplo, capacidade de pessoas dentro da sala, o tipo de sala e a disciplina relacionada aquela sala.
+
+Alocação de sala, o usuário administrador poderá alocar determinada sala pedida por um coordenador do curso.
 
 ### 6.0 Restrições
 
