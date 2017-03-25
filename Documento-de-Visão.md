@@ -13,11 +13,13 @@
 |**21/03/17**|  Ateldy Brasil     | 0.7  | Resumo dos usuários e Perfil dos Usuários                         |
 |**22/03/17**|  Daniel Marques     | 0.8  | Resumo dos Envolvidos e Perfil dos Envolvidos                         |
 |**23/03/17**|  Rodrigo Dadamos | 0.9  | Adições em Introdução |
-|**23/03/17**|  Rodrigo Dadamos | 1.0  | Revisão |
-|**24/03/17**|  Bruno Matias Casas | 1.1  | Recursos do produto |
-|**24/03/17**|  Bruno Matias Casas | 1.2  | Restrições |
-|**24/03/17**|  Daniel Marques | 1.3  | Alteração do cliente em resumo e perfis dos envolvidos e adição de restrições |
-|**25/03/17**|  Iasmin Mendes | 1.4  | Posicionamento, Resumo dos Usuários e Necessidades dos Usuários e Envolvidos |
+|**23/03/17**|  Rodrigo Dadamos | 0.10  | Revisão |
+|**24/03/17**|  Bruno Matias Casas | 0.11  | Recursos do produto |
+|**24/03/17**|  Bruno Matias Casas | 0.12  | Restrições |
+|**24/03/17**|  Daniel Marques | 0.13  | Alteração do cliente em resumo e perfis dos envolvidos e adição de restrições |
+|**25/03/17**|  Iasmin Mendes | 0.14  | Posicionamento, Resumo dos Usuários e Necessidades dos Usuários e Envolvidos |
+|**25/03/17**|  Daniel Marques e Iasmin Mendes | 0.14  | Correção do Resumo dos Usuários, revisão e correção de versão de histórico. |
+
 
 -----
 
@@ -31,7 +33,7 @@
 -----
 ## 1. Introdução
 
-Este documento visa o entendimento geral do projeto ao definir as necessidades para o desenvolvimento do "nome não definido", o qual refere-se a um sistema para a alocação e gerenciamento de salas da UnB. Além dos atributos necessários para o entendimento do mesmo com informações de alto nível de abstração, também descreve o sistema de forma contextual, destacando o seu posicionamento frente ao problema, os envolvidos e seu determinado escopo. É organizado em tópicos informativos relacionados à necessidade do projeto.
+Este documento visa o entendimento geral do projeto ao definir as necessidades para o desenvolvimento do Sistema Inteligente de Gestão Salas (SIGS), o qual refere-se a um sistema para a alocação e gerenciamento de salas da UnB. Além dos atributos necessários para o entendimento do mesmo com informações de alto nível de abstração, também descreve o sistema de forma contextual, destacando o seu posicionamento frente ao problema, os envolvidos e seu determinado escopo. É organizado em tópicos informativos relacionados à necessidade do projeto.
 
 ### 1.1 Finalidade
 
@@ -47,8 +49,10 @@ Alguns dos conceitos de documentação de software e processos desejáveis para 
 1. RUP (Rational Unified Process): É um modelo de processo unificado de engenharia de software derivado da UML criado pela Rational Software Corporation e adquirido pela IBM em 2003. Possui elementos de modelos genéricos para apoiar o desenvolvimento de softwares incentivando a interação e exemplificando boas práticas de projeto e especificação.
 2. UML (Unified Modelling Language): Linguagem de modelagem que define representações de um sistema de forma padronizada com o objetivo de facilitar a compreensão.
 3. Decano: Em uma instituição, é o membro mais antigo. Na UnB os Decanos são designados pelo Reitor e aprovados pelo conselho universitário. Suas principais competências são coordenar e fiscalizar as atividades universitárias de suas respectivas áreas, dentro de suas atribuições delegadas.
-4. Prefeitura: Orgão auxiliar a Reitoria da Universidade de Brasília, responsável por administrar a infraestrutura do campus, mantendo serviços como limpeza, transporte, comunicação, entre outros.
-
+4. Prefeitura: Orgão auxiliar a Reitoria da Universidade de Brasília, responsável por administrar a infraestrutura do campus, mantendo serviços como limpeza, transporte, comunicação, entre outros.S
+5. SIGS: Sistema Inteligente de Gestão Salas.
+6. FGA: Faculdade do Gama - Campus da Universidade de Brasília.
+7. SAA: Secretária de Administração de Acadêmica.
 ### 1.4 Referências
 SOMMERVILLE, Ian. **Engenharia de Software.** São Paulo: Pearson Prentice Hall. 9ª edição. 2011.
 
@@ -62,7 +66,7 @@ Elaborado de acordo com a metodologia RUP, o Rational Unified Process, este docu
 ## 2. Posicionamento
 
 ### 2.1 Oportunidade de Negócios
-Atualmente a Universidade de Brasília enfrenta a dificuldade de adequar a demanda de disciplinas ofertadas com os recursos físicos - salas e auditórios - disponíveis em cada campus. De forma que, é empregado um processo manual exaustivo por parte dos coordenadores de cada curso, juntamente com a Prefeitura da universidade, afim de mapear cada turma a sua respectiva sala. Com base nessa realidade, o < nome > visa facilitar este processo de alocação, tornando mais rápida e eficiente a gestão dos espaços físicos.
+Atualmente a Universidade de Brasília enfrenta a dificuldade de adequar a demanda de disciplinas ofertadas com os recursos físicos - salas e auditórios - disponíveis em cada campus. De forma que, é empregado um processo manual exaustivo por parte dos coordenadores de cada curso, juntamente com a Prefeitura da universidade, afim de mapear cada turma a sua respectiva sala. Com base nessa realidade, o SIGS visa facilitar este processo de alocação, tornando mais rápida e eficiente a gestão dos espaços físicos.
 
 ### 2.2 Descrição do Problema
 
@@ -72,14 +76,14 @@ Atualmente a Universidade de Brasília enfrenta a dificuldade de adequar a deman
   <tr><th> cujo impacto é        </th><td> um processo de alocação lento e exaustivo</td></tr>
   <tr><th> uma boa solução seria </th><td> automatizar os pedidos de alocação e verificação de disponibilidade e recursos do espaço físico. </td></tr>
 </table>
-
+<hr>
 <table>
   <tr><th> O problema de         </th><td> realizar a gestão de espaços físicos da UnB manualmente</td></tr>
   <tr><th> afeta                 </th><td> Professores e alunos </td></tr>
   <tr><th> cujo impacto é        </th><td> choque de salas entre duas turmas distintas</td></tr>
   <tr><th> uma boa solução seria </th><td> identificar disciplinas de horários concorrentes e adequar a utilização das salas para tal. </td></tr>
 </table>
-
+<hr>
 <table>
   <tr><th> O problema de         </th><td> realizar a gestão de espaços físicos da UnB</td></tr>
   <tr><th> afeta                 </th><td> os alunos </td></tr>
@@ -92,10 +96,10 @@ Atualmente a Universidade de Brasília enfrenta a dificuldade de adequar a deman
 <table>
   <tr><th>Para</th><td>Membros do corpo acadêmico da Universidade de Brasília.</td></tr>
   <tr><th>Que</th><td>necessitam automatizar o processo de alocação de salas</td></tr>
-  <tr><th>O</th><td>(Nome não definido)</td></tr>
+  <tr><th>O</th><td>Sistema Inteligente de Gestão Salas</td></tr>
   <tr><th>Que</th><td>Gerencia os espaços físicos da Universidade</td></tr>
-  <tr><th>Diferente do</th><td> Sistema de Reservas de Salas e Recursos da Unicampi </td></tr>
-  <tr><th>Nosso produto</th><td></td></tr>
+  <tr><th>Diferente do</th><td> Sistema de Alocação de Sala - FGA</td></tr>
+  <tr><th>Nosso produto</th><td>Filtra salas por capacidade de alunos e as agrupa em um mesmo curso baseado na distância entre elas.</td></tr>
 
 </table>
 
@@ -105,21 +109,23 @@ Atualmente a Universidade de Brasília enfrenta a dificuldade de adequar a deman
 
 | Nome                           | Descrição                                                                 | Responsabilidades                                                                |
 |--------------------------------|---------------------------------------------------------------------------|----------------------------------------------------------------------------------|
-| Cliente Decano               | Diretora de Invocação e Estratégia no Ensino de Graduação | Acompanhar o andamento  do projeto e disponibilizar  informações sobre o mesmo.    |
+| Clientes               | Membros do corpo Acadêmico da UnB | Acompanhar o andamento  do projeto e disponibilizar  informações sobre o mesmo.    |
 | Coaches                        | Alunos da UnB monitores  das disciplinas  de GPP e de MDS.                | Ajudar com as dificuldades  impostas à equipe de gestores e desenvolvedores. |
 | Equipe de  Desenvolvimento     | Equipe de alunos da UnB  de Métodos de  Desenvolvimento  de Softwares.    | Planejar, desenvolver e  implementar o sistema.                                     |
-| Equipe de Gestores  de Projeto | Equipe de alunos da UnB  de Gestão de Portfólios  e Projetos de Software. | Desenvolver o projeto e  gerenciar a equipe  de desenvolvimento.                 |
+| Equipe de Gestores  de Projeto | Equipe de alunos da UnB  de Gestão de Portfólios  e Projetos de Software. | Planejar, desenvolver e gerenciar o projeto.                 |
 
 ### 3.2 Resumo dos Usuários
 
 |    Nome    |      Descrição      |                                   Responsabilidades                                  |       Envolvido      |
 |:----------:|:-------------------:|:------------------------------------------------------------------------------------:|:--------------------:|
 | Administrador | Operador do sistema no âmbito da Prefeitura | Reservar, avaliar, homologar e adequar as reservas de salas.| Prefeitura do Campus |
-| Coordenador | Coordernador de um dado curso na universidade | Solicitar a pré-reserva das salas de acordo com as necessidades de cada disciplina | Symone |
+| Coordenador | Coordernador de um dado curso na universidade | Solicitar a pré-reserva das salas de acordo com as necessidades de cada disciplina | Symone Rodrigues Jardim |
+| SAA | Órgão de execução diretamente vinculado à Vice-Reitoria | Solicitar a pré-reserva das salas para eventos, projetos e monitorias   | Usuário |
+
 
 ### 3.3 Perfis dos Envolvidos
 
-##### 3.3.1 Cliente Decano
+##### 3.3.1 Clientes
 <table>
   <tr>
     <td><b>Representantes</b></td>
@@ -127,7 +133,7 @@ Atualmente a Universidade de Brasília enfrenta a dificuldade de adequar a deman
   </tr>
   <tr>
     <td><b>Descrição</b></td>
-    <td>Decana do Curso de Design da Universidade de Brasília e Diretora de Invocação e Estratégia no Ensino de Graduação (DIEG) que está familiarizada com alocações de sala.</td>
+    <td>Professora do Curso de Design da Universidade de Brasília e Diretora de Invocação e Estratégia no Ensino de Graduação (DIEG) que está familiarizada com alocações de sala.</td>
   </tr>
   <tr>
     <td><b>Tipo</b></td>
@@ -135,7 +141,7 @@ Atualmente a Universidade de Brasília enfrenta a dificuldade de adequar a deman
   </tr>
   <tr>
     <td><b>Responsabilidades</b></td>
-    <td>Observar e validar o andamento do software, disponibilizar informações sobre parte do  processo de alocação de sala na UnB, como disponibilização de salas para monitoria, eventos educativos e religiosos, projetos e palestras.</td>
+    <td>Observar e validar o andamento do software, disponibilizar informações sobre parte do  processo de alocação de sala na UnB, como disponibilização de salas.</td>
   </tr>
   <tr>
     <td><b>Critérios de Sucesso</b></td>
@@ -147,7 +153,7 @@ Atualmente a Universidade de Brasília enfrenta a dificuldade de adequar a deman
   </tr>
   <tr>
     <td><b>Comentários/Problemas</b></td>
-    <td>Falta de disponibilidade de horários para discussão de informações e requerer um software complexo demais para a equipe e o tempo imposto.</td>
+    <td>Falta de disponibilidade de horários para discussão de informações e     requerer um software complexo demais para a equipe dentro do período imposto.</td>
   </tr>
 </table>
 
@@ -262,7 +268,7 @@ Atualmente a Universidade de Brasília enfrenta a dificuldade de adequar a deman
 
 ### 3.4 Perfil dos Usuários
 
-#### 3.4.1 Secretário
+#### 3.4.1 SAA
 
 | **Representante**         | Maria Luiza de Souza Rodrigues                                                                                                                   |
 |-----------------------|--------------------------------------------------------------------------------------------------------------------------------------------------|
@@ -272,7 +278,7 @@ Atualmente a Universidade de Brasília enfrenta a dificuldade de adequar a deman
 | **Critérios de Sucesso**  | O sucesso é efetivo quando o processo de alocação de salas for feito de maneira mais ágil, evitando choques e listando os horários em cada sala. |
 | **Envolvimento**          | Usuário final do sistema.                                                                                                                        |
 | **Produtos Liberados**    | É gerado o documento de reserva por sala destinado à orientação de alunos e professores.                                                         |
-| **Comentários/Problemas** |                                                                                                                                                  |
+| **Comentários/Problemas**| |                                                                                                                                                  |
 ### 3.5 Principais Necessidades dos Usuários ou dos Envolvidos
 
 | Necessidade | Prioridade | Preocupação | Solução Atual | Solução Proposta |
@@ -309,7 +315,7 @@ O produto irá sistematizar o processo de alocação de salas referente às disc
 
 |Recurso | Benefício|
 |--------|----------|
-|Sistematização do processo de alocação de salas.| Agiliza o processo de alocação de salas para disciplinas, um processo que  atualmente é feito de maneira mecânica, com a utilização de ferramentas como planilhas. Além disso, evita choque de horários entre disciplinas, estouro no limite de capacidade das salas e  também grandes distâncias entre disciplinas seguintes.  |
+|Sistematização do processo de alocação de salas.| Agiliza o processo de alocação de salas para disciplinas, um processo que  atualmente é feito de maneira mecânica, com a utilização de ferramentas como planilhas. Além disso, evita choque de horários entre disciplinas, adequação da capacidade das salas e  também grandes distâncias entre disciplinas de um mesmo curso.  |
 |Fornecer um panorama da atual situação das salas referentes às suas respectivas alocações.|Permite uma maior organização uma vez que que o sistema garantirá que não haja nenhum tipo de inconsistência em relação às salas e horários.|
 
 ## 5. Recursos do Produto
