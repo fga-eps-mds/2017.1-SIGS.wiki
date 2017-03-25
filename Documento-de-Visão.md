@@ -23,9 +23,10 @@
 
 [1. Introdução](#1-introdução)
 [2. Posicionamento](#2-posicionamento)
-[3. Descrições dos Envolvidos e dos Usuários](#3-descrição-dos-envolvidos-e-dos-usuários)
+[3. Descrições dos Envolvidos e dos Usuários](#3-descrições-dos-envolvidos-e-dos-usuários)
 [4. Visão Geral do Produto](#4-visão-geral-do-produto)
 [5. Recursos do Produto](#5-recursos-do-produto)
+[6. Restrições](#6-restrições)
 
 -----
 ## 1. Introdução
@@ -311,7 +312,7 @@ O produto irá sistematizar o processo de alocação de salas referente às disc
 |Sistematização do processo de alocação de salas.| Agiliza o processo de alocação de salas para disciplinas, um processo que  atualmente é feito de maneira mecânica, com a utilização de ferramentas como planilhas. Além disso, evita choque de horários entre disciplinas, estouro no limite de capacidade das salas e  também grandes distâncias entre disciplinas seguintes.  |
 |Fornecer um panorama da atual situação das salas referentes às suas respectivas alocações.|Permite uma maior organização uma vez que que o sistema garantirá que não haja nenhum tipo de inconsistência em relação às salas e horários.|
 
-### 5.0 Recursos do Produto
+## 5. Recursos do Produto
 
 Cadastro de usuário, o usuário deverá se cadastrar no sistema para definir seus poderes de uso ,e dessa forma ter-se um controle de atores e suas permissões no mesmo.
 
@@ -327,6 +328,6 @@ Filtragem de salas, o usuário poderá usar filtros na busca por salas, como por
 
 Alocação de sala, o usuário administrador poderá alocar determinada sala pedida por um coordenador do curso.
 
-### 6.0 Restrições
+## 6. Restrições
 
 O sistema será desenvolvido para web na linguagem ruby na plataforma rails que contém o modelo arquitetural MVC, dessa forma o sistema só funcionará com a utilização de uma conexão de rede e mantido em um servidor.Toda sua documentação relacionada será  escrita na língua portuguesa, isso restringe o entendimento do projeto somente para pessoas com conhecimentos básicos da língua. Além disso a utilização do sistema é restrito somente aos coordenadores de curso da universidade  de brasília - UnB e membros de sua prefeitura.
