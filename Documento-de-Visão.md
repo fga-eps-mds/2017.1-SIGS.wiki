@@ -17,7 +17,7 @@
 |**24/03/17**|  Bruno Matias Casas | 1.1  | Recursos do produto |
 |**24/03/17**|  Bruno Matias Casas | 1.2  | Restrições |
 |**24/03/17**|  Daniel Marques | 1.3  | Alteração do cliente em resumo e perfis dos envolvidos e adição de restrições |
-|**25/03/17**|  Iasmin Mendes | 1.4  | Posicionamento e Necessidades dos Usuários e Envolvidos |
+|**25/03/17**|  Iasmin Mendes | 1.4  | Posicionamento, Resumo dos Usuários e Necessidades dos Usuários e Envolvidos |
 
 
 ## 1. Introdução
@@ -106,7 +106,7 @@ Atualmente a Universidade de Brasília enfrenta a dificuldade de adequar a deman
 |    Nome    |      Descrição      |                                   Responsabilidades                                  |       Envolvido      |
 |:----------:|:-------------------:|:------------------------------------------------------------------------------------:|:--------------------:|
 | Administrador | Operador do sistema no âmbito da Prefeitura | Reservar, avaliar, homologar e adequar as reservas de salas.| Prefeitura do Campus |
-| Coordenador | Coordernador de um dado curso na universidade | Solicitar a pré-reserva das salas de acordo com as necessidades de cada disciplina | S |
+| Coordenador | Coordernador de um dado curso na universidade | Solicitar a pré-reserva das salas de acordo com as necessidades de cada disciplina | Symone |
 
 ### 3.3 Perfis dos Envolvidos
 
