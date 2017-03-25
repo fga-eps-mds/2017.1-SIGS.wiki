@@ -5,6 +5,7 @@
 |**17/03/17**| João Paulo Busche    | 0.1  | Criação do Termo de Abertura do Projeto|
 |**21/03/17**| João Paulo Busche    | 0.2  | Adição da Introdução, Riscos, Cronograma e Restrições|
 |**25/03/17**| João Paulo Busche    | 0.3  | Adição da Descrição, Justificativa, Objetivos e Orçamento|
+|**25/03/17**| João Paulo Busche    | 1.0 | Finalização do Termo de Abertura|
 
 ### Sumário
 
@@ -22,15 +23,15 @@
 Este documento tem como objetivo delimitar e formalizar o projeto de SIGS (Sistema Inteligente de Gestão de Salas). As informações contidas neste documento propicia uma visão resumida dos riscos, limites e recursos, como também estudar a viabilidade do projeto.
 
 ## 2. Descrição do Projeto
-O SIGS é um projeto que é um _website_ para Universidade de Brasília. O projeto consiste em uma aplicação _web_, que tem finalidade facilitar e automatizar o sistema de alocação de salas da universidade pelos coordenadores, docentes e demais interessados.
+O SIGS é um projeto que é um _website_ para UnB (Universidade de Brasília). O projeto consiste em uma aplicação _web_, que tem finalidade facilitar e automatizar o sistema de alocação de salas da universidade pelos coordenadores, docentes e demais interessados.
 
 ## 3. Justificativa e Objetivos do Projeto
-A alocação de salas da Universidade de Brasília nos dias atuais possui muitos problemas, um deles e que toda a alocação é feita manualmente, como também a distância entre as salas de disciplinas de um mesmo curso.
+A alocação de salas da UnB nos dias atuais possui muitos problemas, um deles e que toda a alocação é feita manualmente, como também a distância entre as salas de disciplinas de um mesmo curso.
 
 Para resolução deste problemas o projeto tem como objetivo: facilitar o processo de reivindicação de espaços internos na Universidade, reduzir a carga de trabalho manual atualmente realizada nesse processo e otimizar o uso da infraestrutura interna da Universidade.
 
 ## 4. Requisitos de Alto Nível
-
+O SIGS será uma aplicação _web_, com finalidade de facilitar a alocação de sala na UnB. Dado as necessidades do projeto o _software_ deverá fazer a pré-alocoção pela parte dos coordenadores, após feita essa pré-alocação o sistema deverá alocacar as salas automaticamente de acordo com os críterios estabelecidos.
 
 ## 5. Riscos de Alto Nível
 Os principais riscos do projeto envolve principalmente recursos e capacitação da equipe. Pelo fato do projeto estar envolvido num contexto de duas disciplinas, um dos maiores riscos é a possibilidade de algum membro do grupo desistir de alguma das disciplinas. Outro risco notável relacionado a disciplina é a possibilidade do _software_ não ser entrego, pelo fato da data de entrega ser fixa, sem possibilidade de alteração.
@@ -63,6 +64,48 @@ Por fim, para se obter o custo total do projeto, basta somar os custos com recur
 * **Custo Total do Projeto:** 36.563,40 + 25.863,60  = R$ 62.427,00
 
 ## 8. Partes Interessadas
+### 8.1 Cliente
+Symone Rodrigues Jardim: Decana do Curso de Design da UnB e Diretora de Invocação e Estratégia no Ensino de Graduação (DIEG) que administra parte das alocações de sala.
+
+### 8.2 Equipe de Gerência
+Alunos da disciplina de GPP (Gestão de Portifólios e Projetos de Software), que tem a responsabilidade de planejar, monitorar e controlar o projeto, dessa forma garantindo um equilíbrio e assim o sucesso do projeto. Além disso, tem a responsabilidade de tomar decisões fundamentais dentro do projeto, sendo assim, responsabilizados por estas.
+
+|  **Nome**  | **Disciplina** |  **Email**  | **Github**  |
+|---|---|---|--- |
+|Caio Felipe Dias Nunes|GPP|caiofelipe147@gmail.com|[@CaioNunes](https://github.com/CaioNunes)|  
+|Gesiel dos Santos Freitas|GPP|gesiel.was.f@gmail.com|[@GesielFreitas](https://github.com/GesielFreitas)|  
+|João Paulo Busche da Cruz|GPP|joaopaulo.busche@gmail.com|[@jpbusche](https://github.com/jpbusche)|
+|Lucas Andrade Oliveira|GPP|lucasandradeunb@gmail.com|[@lucasandrad](https://github.com/lucasandrad)|
+|Vinícius da Silva Carvalho|GPP|vinisilvacar@gmail.com|[@vinisilvacar](https://github.com/vinisilvacar)|   
+|Vinicius Pinheiro da Silva Corrêa|GPP|viny-pinheiro@hotmail.com|[@vinypinheiro](https://github.com/vinypinheiro)|
+
+### 8.3 Equipe de Desenvolvimento
+Alunos da disciplina de MDS (Métodos de Desenvolvimento de Software), que tem a responsabilidade de construir o produto e a documentação relacionada a metodologia seguida (RUP).
+
+|  **Nome**  | **Disciplina** |  **Email**  | **Github**  |
+|---|---|---|--- |
+|Ateldy Borges Brasil Filho|MDS|ateldybfilho@gmail.com|[@ateldyfilho](https://github.com/ateldyfilho)|  
+|Bruno Matias Casas |MDS|brunomatiascasas@hotmail.com|[@Matias0422](https://github.com/Matias0422)|  
+|Carlos Enrique Rodrigues Aragon|MDS|carlosaragon3@hotmail.com|[@carlosaragon](https://github.com/carlosaragon)|
+|Daniel Marques Rangel|MDS|danielmarques7@hotmail.com|[@danielmarques28](https://github.com/danielmarques28)|
+|Francisco Wallacy Coutinho Braz|MDS|z.wallacy@gmail.com|[@wallacybraz](https://github.com/wallacybraz)|
+|Iasmin Santos Mendes|MDS|mendesiasmin96@gmail.com|[@mendesiasmin](https://github.com/mendesiasmin)|
+|Rodrigo Dadamos Lopes da Silva|MDS|rodrigodadamos@gmail.com|[@Rdadamos](https://github.com/Rdadamos)|
+
+### 8.4 _Coachs_
+Ex-Aluno das disciplinas de MDS e GPP que tem a responsabilidade de acompanhar e ajudar a equipe de desenvolvimento e planejamento, garantindo que a avaliação do docente  terá uma fundamentação ótima. Além disso, devem tirar duvidas quanto as metodologias e as tecnologias das disciplinas.
+
+|  **Nome**  | **Disciplina** |  **Github**  |
+|---|---|---|
+|Sabryna Sousa| GPP|[@sabrynaasousa](https://github.com/sabrynaasousa)|
+
+
+### 8.5 Docente
+Professor das matérias de GPP e MSP que tem a responsabilidade de avaliar os alunos responsáveis pelo projeto.
+
+|  **Nome**  | **Disciplina** |  **Github**  |
+|---|---|---|
+|Carla Rocha| GPP e MDS | [@RochaCarla](https://github.com/RochaCarla)|
 
 ## 9. Restrições
 As restrições impostas no projeto, que afetam o planejamento e a execução do mesmo, são:
