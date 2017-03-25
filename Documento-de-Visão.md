@@ -18,7 +18,7 @@
 
 ## 1. Introdução
 
-Este documento visa o entendimento geral do projeto ao definir as necessidades para o desenvolvimento do "nome não definido", um sistema para a alocação e gerenciamento de salas da UnB. Além dos atributos necessários para o entendimento do mesmo com informações de alto nível de abstração, também descreve o sistema de forma contextual, destacando o seu posicionamento frente ao problema, os envolvidos e seu determinado escopo. É organizado em tópicos informativos relacionados à necessidade do projeto.
+Este documento visa o entendimento geral do projeto ao definir as necessidades para o desenvolvimento do "nome não definido", o qual refere-se a um sistema para a alocação e gerenciamento de salas da UnB. Além dos atributos necessários para o entendimento do mesmo com informações de alto nível de abstração, também descreve o sistema de forma contextual, destacando o seu posicionamento frente ao problema, os envolvidos e seu determinado escopo. É organizado em tópicos informativos relacionados à necessidade do projeto.
 
 ### 1.1 Finalidade
 
@@ -48,25 +48,41 @@ Elaborado de acordo com a metodologia RUP, o Rational Unified Process, este docu
 ## 2. Posicionamento
 
 ### 2.1 Oportunidade de Negócios
-Este projeto tem como finalidade proporcionar uma ferramenta eficiente para alocação de salas na Universidade de Brasília sanando assim o problema da ineficiência da alocação de espaço físico, no que diz respeito a salas, da Universidade.
+Atualmente a Universidade de Brasília enfrenta a dificuldade de adequar a demanda de disciplinas ofertadas com os recursos físicos - salas e auditórios - disponíveis em cada campus. De forma que, é empregado um processo manual exaustivo por parte dos coordenadores de cada curso, juntamente com a Prefeitura da universidade, afim de mapear cada turma a sua respectiva sala. Com base nessa realidade, o < nome > visa facilitar este processo de alocação, tornando mais rápida e eficiente a gestão dos espaços físicos.
 
 ### 2.2 Descrição do Problema
 
 <table>
-  <tr><th>O problema de</th><td>Falta de uma ferramenta que automatize a alocação de espaços.</td></tr>
-  <tr><th>afeta</th><td>Universidade como um todo.</td></tr>
-  <tr><th>cujo impacto é</th><td>Choque de horário entre reservas e dificuldade de alocação de espaços.</td></tr>
-  <tr><th>uma boa solução seria</th><td>Um sistema web que automatize e facilite o gerenciamento da alocação de salas.</td></tr>
+  <tr><th> O problema de         </th><td> realizar a gestão de espaços físicos da UnB manualmente</td></tr>
+  <tr><th> afeta                 </th><td> os membros responsáveis da Prefeitura </td></tr>
+  <tr><th> cujo impacto é        </th><td> um processo de alocação lento e exaustivo</td></tr>
+  <tr><th> uma boa solução seria </th><td> automatizar os pedidos de alocação e verificação de disponibilidade e recursos do espaço físico. </td></tr>
+</table>
+
+<table>
+  <tr><th> O problema de         </th><td> realizar a gestão de espaços físicos da UnB manualmente</td></tr>
+  <tr><th> afeta                 </th><td> Professores e alunos </td></tr>
+  <tr><th> cujo impacto é        </th><td> choque de salas entre duas turmas distintas</td></tr>
+  <tr><th> uma boa solução seria </th><td> identificar disciplinas de horários concorrentes e adequar a utilização das salas para tal. </td></tr>
+</table>
+
+<table>
+  <tr><th> O problema de         </th><td> realizar a gestão de espaços físicos da UnB</td></tr>
+  <tr><th> afeta                 </th><td> os alunos </td></tr>
+  <tr><th> cujo impacto é        </th><td> disciplinas de um mesmo curso alocadas com uma grande distância entre elas em horários seguidos</td></tr>
+  <tr><th> uma boa solução seria </th><td> agrupar por região as disciplinas de cada curso. </td></tr>
 </table>
 
 ### 2.3 Sentença de Posição do Produto
 
 <table>
   <tr><th>Para</th><td>Membros do corpo acadêmico da Universidade de Brasília.</td></tr>
-  <tr><th>Que</th><td>Necessitam de um sistema que gerencie e automatize a alocação de salas.</td></tr>
+  <tr><th>Que</th><td>necessitam automatizar o processo de alocação de salas</td></tr>
   <tr><th>O</th><td>(Nome não definido)</td></tr>
-  <tr><th>Que</th><td>Gerencia a alocação de salas da universidade para um melhor aproveitamento do espaço físico.</td></tr>
-  <tr><th>Diferente do</th><td>Fornece uma abordagem personalizada para melhor atender as necessidades do campus Darcy Ribeiro da Universidade de Brasília.</td></tr>
+  <tr><th>Que</th><td>Gerencia os espaços físicos da Universidade</td></tr>
+  <tr><th>Diferente do</th><td> Sistema de Reservas de Salas e Recursos da Unicampi </td></tr>
+  <tr><th>Nosso produto</th><td></td></tr>
+
 </table>
 
 ## 3. Descrições dos Envolvidos e dos Usuários
@@ -75,16 +91,17 @@ Este projeto tem como finalidade proporcionar uma ferramenta eficiente para aloc
 
 | Nome                           | Descrição                                                                 | Responsabilidades                                                                |
 |--------------------------------|---------------------------------------------------------------------------|----------------------------------------------------------------------------------|
-| Decano               | Cliente | Acompanhar o andamento  do projeto e disponibilizar  informações sobre o mesmo.    |
-| Coaches                        | Alunos da UnB monitores  das disciplinas  de GPP e de MDS.                | Ajudar com as dificuldades  impostas à equipe de gestores e de  desenvolvimento. |
-| Equipe de  Desenvolvimento     | Equipe de alunos da UnB  de Métodos de  Desenvolvimento  de Softwares.    | Criar, desenvolver e  implementar o projeto.                                     |
+| Clientes               | Membros do corpo acadêmico da Univerisdade de Brasília que estão familiarizados com o processo de alocação de salas atual. | Acompanhar o andamento  do projeto e disponibilizar  informações sobre o mesmo.    |
+| Coaches                        | Alunos da UnB monitores  das disciplinas  de GPP e de MDS.                | Ajudar com as dificuldades  impostas à equipe de gestores e desenvolvedores. |
+| Equipe de  Desenvolvimento     | Equipe de alunos da UnB  de Métodos de  Desenvolvimento  de Softwares.    | Planejar, desenvolver e  implementar o sistema.                                     |
 | Equipe de Gestores  de Projeto | Equipe de alunos da UnB  de Gestão de Portfólios  e Projetos de Software. | Desenvolver o projeto e  gerenciar a equipe  de desenvolvimento.                 |
 
 ### 3.2 Resumo dos Usuários
 
 |    Nome    |      Descrição      |                                   Responsabilidades                                  |       Envolvido      |
 |:----------:|:-------------------:|:------------------------------------------------------------------------------------:|:--------------------:|
-| Secretário | Operador do sistema | - Efetua a reserva da sala - Gera o documento com horários reservados por cada sala. | Prefeitura do Campus |
+| Administrador | Operador do sistema no âmbito da Prefeitura | Reservar, avaliar, homologar e adequar as reservas de salas.| Prefeitura do Campus |
+| Coordenador | Coordernador de um dado curso na universidade | Solicitar a pré-reserva das salas de acordo com as necessidades de cada disciplina | S |
 
 ### 3.3 Perfis dos Envolvidos
 
