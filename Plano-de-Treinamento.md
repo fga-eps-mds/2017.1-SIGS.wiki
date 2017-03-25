@@ -7,7 +7,7 @@
 |**15/03/17**|  Caio Nunes, Vinicius Pinheiro, João Paulo Busche | 1.2 | Alteração de datas de treinamentos. |
 |**15/03/17**|  Vinicius Carvalho | 1.3 | Inserção do tópico "Recursos para os treinamentos". |
 |**16/03/17**| Caio Nunes, Vinicius Carvalho, Vinicius Pinheiro, Gesiel Freitas, João Paulo Busche | 1.4 |Alteração de datas e conteúdos de treinamentos. |
-|**24/03/2017| Caio Nunes, Vinicius Carvalho, Vinicius Pinheiro, Gesiel Freitas, João Paulo Busche | 1.5 |Inserção de datas de novos treinamentos. |
+|**24/03/2017**| Caio Nunes, Vinicius Carvalho, Vinicius Pinheiro, Gesiel Freitas, João Paulo Busche | 1.5 |Inserção de datas de novos treinamentos. |
 
 ### 1 - Sumário
 
