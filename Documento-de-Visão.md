@@ -17,6 +17,7 @@
 |**24/03/17**|  Bruno Matias Casas | 1.1  | Recursos do produto |
 |**24/03/17**|  Bruno Matias Casas | 1.2  | Restrições |
 |**24/03/17**|  Daniel Marques | 1.3  | Alteração do cliente em resumo e perfis dos envolvidos e adição de restrições |
+|**25/03/17**|  Iasmin Mendes | 1.4  | Posicionamento e Necessidades dos Usuários e Envolvidos |
 
 
 ## 1. Introdução
@@ -37,6 +38,7 @@ Alguns dos conceitos de documentação de software e processos desejáveis para 
 1. RUP (Rational Unified Process): É um modelo de processo unificado de engenharia de software derivado da UML criado pela Rational Software Corporation e adquirido pela IBM em 2003. Possui elementos de modelos genéricos para apoiar o desenvolvimento de softwares incentivando a interação e exemplificando boas práticas de projeto e especificação.
 2. UML (Unified Modelling Language): Linguagem de modelagem que define representações de um sistema de forma padronizada com o objetivo de facilitar a compreensão.
 3. Decano: Em uma instituição, é o membro mais antigo. Na UnB os Decanos são designados pelo Reitor e aprovados pelo conselho universitário. Suas principais competências são coordenar e fiscalizar as atividades universitárias de suas respectivas áreas, dentro de suas atribuições delegadas.
+4. Prefeitura: Orgão auxiliar a Reitoria da Universidade de Brasília, responsável por administrar a infraestrutura do campus, mantendo serviços como limpeza, transporte, comunicação, entre outros.
 
 ### 1.4 Referências
 SOMMERVILLE, Ian. **Engenharia de Software.** São Paulo: Pearson Prentice Hall. 9ª edição. 2011.
@@ -262,18 +264,29 @@ Atualmente a Universidade de Brasília enfrenta a dificuldade de adequar a deman
 | **Envolvimento**          | Usuário final do sistema.                                                                                                                        |
 | **Produtos Liberados**    | É gerado o documento de reserva por sala destinado à orientação de alunos e professores.                                                         |
 | **Comentários/Problemas** |                                                                                                                                                  |
+### 3.5 Principais Necessidades dos Usuários ou dos Envolvidos
 
-### 3.5 Alternativas e Concorrência
+| Necessidade | Prioridade | Preocupação | Solução Atual | Solução Proposta |
+| ----------- | ---------- | ----------- | ------------- | ---------------- |
+| Reservar Sala | |  Choque de horário entre disciplinas; Curso prioritário sob determinadas salas; Período de expiração da reserva para evitar a inutilização dos espaços físicos; Disciplinas comuns podem ter mais de um curso associado a mesma turma. | Verificação manual do mapa de sala elaborado para o semestre. | Categorizar as salas entre disponíveis e ocupadas, de forma que as salas já ocupadas em determinado horário não sejam dispostas para a usuário escolher. |
+| Minimizar a distância percorrida pelo aluno entre as trocas de sala |  | Manter as aulas de um mesmo curso, preferencialmente, a no máximo 1km de distância das outras aulas do mesmo curso. | Não possui | Agrupar as salas de acordo com os lados Norte e Sul, tomando o ICC como base, de maneira que todas as disciplinas de um dado curso se encontrarão ou do lado norte ou do lado sul do campus. |
+| Notificar a Prefeitura quando houver uma troca de sala |  | Caso o professor opte por utilizar uma sala diferente da alocada para ele, o mesmo deve notificar a Prefeitura para que a sala originalmente alocada seja disponibilizada no sistema e evite a inutilização da mesma durante o semestre. | Não possui | O sistema deverá fornecer a possibilidade de solicitar troca de sala. |
+| Equilibrar a distribuição de disciplinas alocadas quanto aos turnos e dias letivos. |  | O excesso de disciplinas solicitadas com os mesmos horários de aula implica diretamente na falta de salas disponíveis, enquanto que, em outros horários as salas são remanescentes. | Adequação de horários feita pela Prefeitura para tentar suprir as necessidades da faculdade. |  |
+| Salas para projetos ou disciplinas diferenciadas |  | Não há disponibilidade de salas para aulas que exijam um ambiente diferenciado de aprendizagem. | Não possui | |
+| Sinalização de salas inapropriadas ou dificultosas para o uso. |  | Informar as condições e recursos dispostos na sala para evitar transtornor e a troca desnecessária de salas. | Não Possui | Disponibilizar ao usuário um formulário para informar as condições de uso da sala. |
 
-#### 3.5.1 UFSCar - Sistema de Alocação de Salas
+
+### 3.6 Alternativas e Concorrência
+
+#### 3.6.1 UFSCar - Sistema de Alocação de Salas
 
 Plataforma web desenvolvida pela Secretaria de Informática da Universidade Federal de São Carlos, para consulta e solicitação de horário para as salas e laboratórios informatizados da instituição.
 
-#### 3.5.2 Unicampi - Sistema de Reservas de Salas e Recursos
+#### 3.6.2 Unicampi - Sistema de Reservas de Salas e Recursos
 
 Sistema baseado em um modelo de agenda, o qual permite as secretarias e setores internos a instituição fazerem as reservas de salas, sendo que, cada departamento tem prioridade para alocar determinadas salas, antes destas ficarem a disposição de todas as alas. Professores possuem a possibilidade de realizar a pré-reserva da sala pelo sistema, a qual fica sob pendência de aprovação pelo setor responsável, enquanto que os alunos devem solicitar a reserva na própria secretaria.  Nos horários de 12h às 14h e 18h às 19h, a reserva das salas fica sob prioridade da secretaria para atender as demandas dos alunos quanto a monitoria. Existe no sistema uma classificação das salas quanto a nome, topologia, capacidade, tipo de utilização e prédio. Além de ser possível a solicitação de salas para eventos externos a instituição.
 
-#### 3.5.3 SAEF - Sistema de Acompanhamento de Espaços Físicos
+#### 3.6.3 SAEF - Sistema de Acompanhamento de Espaços Físicos
 
 Implantado na Pontífica Universidade Católia do Rio de Janeiro - PUC Rio, o SAEF consiste em uma plataforma Web desenvolvida pela Kogumelo Informática, a qual permite a reserva de salas e auditórios para as aulas da própria instituição, assim como, para eventos paralelos, tendo todo o procedimento para este último caso online.
 
