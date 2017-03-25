@@ -21,12 +21,12 @@
 
 -----
 
-[1. Introdução](#1-introdução)
-[2. Posicionamento](#2-posicionamento)
-[3. Descrições dos Envolvidos e dos Usuários](#3-descrições-dos-envolvidos-e-dos-usuários)
-[4. Visão Geral do Produto](#4-visão-geral-do-produto)
-[5. Recursos do Produto](#5-recursos-do-produto)
-[6. Restrições](#6-restrições)
+[1. Introdução](#1-introdução)   
+[2. Posicionamento](#2-posicionamento)   
+[3. Descrições dos Envolvidos e dos Usuários](#3-descrições-dos-envolvidos-e-dos-usuários)   
+[4. Visão Geral do Produto](#4-visão-geral-do-produto)   
+[5. Recursos do Produto](#5-recursos-do-produto)   
+[6. Restrições](#6-restrições)   
 
 -----
 ## 1. Introdução
