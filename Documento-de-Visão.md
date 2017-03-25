@@ -14,6 +14,7 @@
 |**22/03/17**|  Daniel Marques     | 0.8  | Resumo dos Envolvidos e Perfil dos Envolvidos                         |
 |**23/03/17**|  Rodrigo Dadamos | 0.9  | Adições em Introdução |
 |**23/03/17**|  Rodrigo Dadamos | 1.0  | Revisão |
+|**24/03/17**|  Bruno Matias Casas | 1.1  | Recursos do produto |
 
 
 ## 1. Introdução
@@ -286,3 +287,11 @@ O produto irá sistematizar o processo de alocação de salas referente às disc
 |--------|----------|
 |Sistematização do processo de alocação de salas.| Agiliza o processo de alocação de salas para disciplinas, um processo que  atualmente é feito de maneira mecânica, com a utilização de ferramentas como planilhas. Além disso, evita choque de horários entre disciplinas, estouro no limite de capacidade das salas e  também grandes distâncias entre disciplinas seguintes.  |
 |Fornecer um panorama da atual situação das salas referentes às suas respectivas alocações.|Permite uma maior organização uma vez que que o sistema garantirá que não haja nenhum tipo de inconsistência em relação às salas e horários.|
+
+### 5.0 Recursos do Produto
+
+Cadastro de usuário, o usuário deverá se cadastrar no sistema para definir seus poderes de uso ,e dessa forma ter-se um controle de atores e suas permissões no mesmo.
+
+Alteração, o usuário administrador terá o poder de alterar qualquer ação ou atributo feito pelo mesmo no sistema.
+
+Visualização, o usuário de acordo com suas permissões no sistema poderá visualizar salas alocadas e vazias de forma geral , pré-agendamentos e disciplinas alocadas e não alocadas.
