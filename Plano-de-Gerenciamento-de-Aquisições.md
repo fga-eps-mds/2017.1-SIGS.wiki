@@ -26,7 +26,7 @@ O objetivo deste documento é demonstrar como será feita a aquisição de bens 
 ## 2. Processo de aquisição
 O processo abaixo fornece uma visão de como será feito o processo de aquisição de bens e/ou serviços para o projeto de alocação de salas do Darcy.
 
-![Processo de Aquisição](https://drive.google.com/open?id=0BwfMCqD-frSUMklzVWlDRGZ2bFk)
+![Processo de Aquisição]()
 
 ## 3. Descrição das atividades do processo
 
