@@ -40,20 +40,23 @@ Este documento visa o entendimento geral do projeto ao definir as necessidades p
 O presente documento tem como finalidade manter uma visão comum para os envolvidos no projeto do sistema de alocação e gerenciamento de salas da UnB ao expor as ideias necessárias para seu desenvolvimento.
 
 ### 1.2 Escopo
+
 São tratados nesse documento os pontos necessários para a elaboração da aplicação, desde a concepção do projeto até a implantação, de forma que possam ser entendidos sem o total conhecimento dos termos técnicos utilizados por desenvolvedores.
 
 ### 1.3 Definições, Acrônimos e Abreviações
 
 Alguns dos conceitos de documentação de software e processos desejáveis para o melhor entendimento deste documento são:
 
-1. RUP (Rational Unified Process): É um modelo de processo unificado de engenharia de software derivado da UML criado pela Rational Software Corporation e adquirido pela IBM em 2003. Possui elementos de modelos genéricos para apoiar o desenvolvimento de softwares incentivando a interação e exemplificando boas práticas de projeto e especificação.
+1. RUP (Rational Unified Process): É um modelo de processo unificado de Engenharia de Software derivado da UML criado pela Rational Software Corporation e adquirido pela IBM em 2003. Possui elementos de modelos genéricos para apoiar o desenvolvimento de softwares incentivando a interação e exemplificando boas práticas de projeto e especificação.
 2. UML (Unified Modelling Language): Linguagem de modelagem que define representações de um sistema de forma padronizada com o objetivo de facilitar a compreensão.
 3. Decano: Em uma instituição, é o membro mais antigo. Na UnB os Decanos são designados pelo Reitor e aprovados pelo conselho universitário. Suas principais competências são coordenar e fiscalizar as atividades universitárias de suas respectivas áreas, dentro de suas atribuições delegadas.
 4. Prefeitura: Orgão auxiliar a Reitoria da Universidade de Brasília, responsável por administrar a infraestrutura do campus, mantendo serviços como limpeza, transporte, comunicação, entre outros.S
 5. SIGS: Sistema Inteligente de Gestão Salas.
 6. FGA: Faculdade do Gama - Campus da Universidade de Brasília.
 7. SAA: Secretária de Administração de Acadêmica.
+
 ### 1.4 Referências
+
 SOMMERVILLE, Ian. **Engenharia de Software.** São Paulo: Pearson Prentice Hall. 9ª edição. 2011.
 
 GUEDES, Gilleanes T. A. **UML: uma abordagem prática.** Novatec Editora, 2008.
@@ -61,6 +64,7 @@ GUEDES, Gilleanes T. A. **UML: uma abordagem prática.** Novatec Editora, 2008.
 Universidade de Brasília. **Estatuto e Regimento Geral.** Brasília: Editora UnB, 2011.
 
 ### 1.5 Visão Geral
+
 Elaborado de acordo com a metodologia RUP, o Rational Unified Process, este documento define o problema a ser resolvido descrevendo os requisitos do software, os envolvidos e usuários, a demografia dos mercados, a visão geral do produto e seus recursos.
 
 ## 2. Posicionamento
@@ -98,7 +102,7 @@ Atualmente a Universidade de Brasília enfrenta a dificuldade de adequar a deman
   <tr><th>Que</th><td>necessitam automatizar o processo de alocação de salas</td></tr>
   <tr><th>O</th><td>Sistema Inteligente de Gestão Salas</td></tr>
   <tr><th>Que</th><td>Gerencia os espaços físicos da Universidade</td></tr>
-  <tr><th>Diferente do</th><td> Sistema de Alocação de Sala - FGA</td></tr>
+  <tr><th>Diferente do</th><td> Sistema de Alocação de Sala - SAS-FGA</td></tr>
   <tr><th>Nosso produto</th><td>Filtra salas por capacidade de alunos e as agrupa em um mesmo curso baseado na distância entre elas.</td></tr>
 
 </table>
@@ -133,7 +137,7 @@ Atualmente a Universidade de Brasília enfrenta a dificuldade de adequar a deman
   </tr>
   <tr>
     <td><b>Descrição</b></td>
-    <td>Professora do Curso de Design da Universidade de Brasília e Diretora de Invocação e Estratégia no Ensino de Graduação (DIEG) que está familiarizada com alocações de sala.</td>
+    <td>Professora do Curso de Design da Universidade de Brasília e Diretora de Inovação e Estratégia no Ensino de Graduação (DIEG) que está familiarizada com alocações de sala.</td>
   </tr>
   <tr>
     <td><b>Tipo</b></td>
@@ -141,19 +145,19 @@ Atualmente a Universidade de Brasília enfrenta a dificuldade de adequar a deman
   </tr>
   <tr>
     <td><b>Responsabilidades</b></td>
-    <td>Observar e validar o andamento do software, disponibilizar informações sobre parte do  processo de alocação de sala na UnB, como disponibilização de salas.</td>
+    <td>Observar e validar o andamento do software, disponibilizar informações sobre o processo de alocação de sala na UnB.</td>
   </tr>
   <tr>
     <td><b>Critérios de Sucesso</b></td>
-    <td>Receber um software que faça a automação de alocação de sala, facilitando a visualização de choques de horários, a inserção de eventos e organização dos horários de cada sala, aumentando assim a rapidez do processo.</td>
+    <td>Receber um software que faça de maneira automatizada a alocação das salas e permita o gerenciamento destas.</td>
   </tr>
   <tr>
     <td><b>Envolvimento</b></td>
     <td>Alto.</td>
   </tr>
   <tr>
-    <td><b>Comentários/Problemas</b></td>
-    <td>Falta de disponibilidade de horários para discussão de informações e     requerer um software complexo demais para a equipe dentro do período imposto.</td>
+    <td><b>Comentários</b></td>
+    <td></td>
   </tr>
 </table>
 
@@ -165,11 +169,11 @@ Atualmente a Universidade de Brasília enfrenta a dificuldade de adequar a deman
   </tr>
   <tr>
     <td><b>Descrição</b></td>
-    <td>Coaches da equipe de gestores e de desenvolvimento.</td>
+    <td>Coache responsável pela equipe de GPP.</td>
   </tr>
   <tr>
     <td><b>Tipo</b></td>
-    <td>Alunos da Universidade de Brasília monitores das disciplinas Gestão de Portfólios e Projetos de Software e Métodos de Desenvolvimento de Software.</td>
+    <td> Graduanda da Universidade de Brasília no curso de Engenharia de Software, a qual exerce o cargo de monitora da disciplina de Gestão de Portfólios e Projetos de Software.</td>
   </tr>
   <tr>
     <td><b>Responsabilidades</b></td>
@@ -184,8 +188,8 @@ Atualmente a Universidade de Brasília enfrenta a dificuldade de adequar a deman
     <td>Médio.</td>
   </tr>
   <tr>
-    <td><b>Comentários/Problemas</b></td>
-    <td>Dificuldade em instruir as equipes nos desafios impostos.</td>
+    <td><b>Comentários</b></td>
+    <td></td>
   </tr>
 </table>
 
@@ -194,8 +198,8 @@ Atualmente a Universidade de Brasília enfrenta a dificuldade de adequar a deman
   <tr>
     <td><b>Representantes</b></td>
     <td>Ateldy Borges Brasil Filho<br>
-    	Bruno Matias Casas<br>
-    	Carlos Enrique Rodrigues Aragon<br>
+    Bruno Matias Casas<br>
+    Carlos Enrique Rodrigues Aragon<br>
 		Daniel Marques Rangel<br>
 		Francisco Wallacy Coutinho Braz<br>
 		Iasmin Santos Mendes<br>
@@ -204,15 +208,15 @@ Atualmente a Universidade de Brasília enfrenta a dificuldade de adequar a deman
   </tr>
   <tr>
     <td><b>Descrição</b></td>
-    <td>Desenvolvedores do projeto.</td>
+    <td>Desenvolvedores do Projeto</td>
   </tr>
   <tr>
     <td><b>Tipo</b></td>
-    <td>Alunos da Universidade de Brasília de Métodos de Desenvolvimento de Software.</td>
+    <td>Graduandos de Engenharia de Software na Universidade de Brasília, matriculados na disciplina de Métodos e Desenvolvimento de Software.</td>
   </tr>
   <tr>
     <td><b>Responsabilidades</b></td>
-    <td>Documentar a estrutura do software, projetar a aplicação, programar os recursos definidos do projeto e fazer testes de implementação.</td>
+    <td>Projetar a aplicação, documentar a estrutura do software, programar os recursos definidos e realizar testes de implementação.</td>
   </tr>
   <tr>
     <td><b>Critérios de Sucesso</b></td>
@@ -223,8 +227,8 @@ Atualmente a Universidade de Brasília enfrenta a dificuldade de adequar a deman
     <td>Alto.</td>
   </tr>
   <tr>
-    <td><b>Comentários/Problemas</b></td>
-    <td>A complexidade de manusear uma linguagem não muito usada pelos desenvolvedores antes, lidar com um projeto desse tamanho e trabalhar de forma organizada em um grupo.</td>
+    <td><b>Comentários</b></td>
+    <td></td>
   </tr>
 </table>
 
@@ -233,20 +237,20 @@ Atualmente a Universidade de Brasília enfrenta a dificuldade de adequar a deman
   <tr>
     <td><b>Representantes</b></td>
     <td>Caio Felipe Dias Nunes<br>
-	Gesiel dos Santos Freitas<br>
-	João Paulo Busche da Cruz<br>
-	Lucas Andrade Oliveira<br>
-	Vinícius da Silva Carvalho<br>
-	Vinicius Pinheiro da Silva Corrêa<br>
+	  Gesiel dos Santos Freitas<br>
+	  João Paulo Busche da Cruz<br>
+	  Lucas Andrade Oliveira<br>
+	  Vinícius da Silva Carvalho<br>
+	  Vinicius Pinheiro da Silva Corrêa<br>
     </td>
   </tr>
   <tr>
     <td><b>Descrição</b></td>
-    <td>Gestores do projeto.</td>
+    <td>Gestores do Projeto.</td>
   </tr>
   <tr>
     <td><b>Tipo</b></td>
-    <td>Alunos da Universidade de Brasília de Gestão de Portfólios e Projetos de Software.</td>
+    <td>Graduandos de Engenharia de Software na Universidade de Brasília, matriculados na disciplina de Gestão de Portifólios e Projetos de Software.</td>
   </tr>
   <tr>
     <td><b>Responsabilidades</b></td>
@@ -261,24 +265,49 @@ Atualmente a Universidade de Brasília enfrenta a dificuldade de adequar a deman
     <td>Alto.</td>
   </tr>
   <tr>
-    <td><b>Comentários/Problemas</b></td>
-    <td>Saber gerenciar uma equipe de desenvolvedores de software, planejar tanto reuniões como treinamentos e monitorar o decorrer do projeto.</td>
+    <td><b>Comentários</b></td>
+    <td></td>
   </tr>
 </table>
 
 ### 3.4 Perfil dos Usuários
 
+#### 3.4.1 Administrador
+
+| **Representante** | < Representante da Prefeitura > |
+|-----------------------|--------------------------------------------------------------------------------------------------------------------------------------------------|
+| **Descrição** | Responsável atual pelo processo de alocação e gerencimento das salas dentro do Campus Darcy Ribeiro. |
+| **Tipo** | Não é necessário que o usuário tenha um alto grau de instrução para operar o sistema. |
+| **Responsabilidades** | Usuário de nível mais elevado dentro do sistema, o qual pode homologar as reservas de sala e adequar o mapa de salas de acordo com a necessidade do campus. |
+| **Critérios de Sucesso**  | Obter um software resultante capaz de automatizar o processo de alocação de salas, prevenindo choques de horários e longas distâncias entre salas do mesmo curso. |
+| **Envolvimento** | Usuário final do sistema. |
+| **Produtos Liberados** | Relatório final de Disciplinas alocadas com suas respectivas salas. |
+| **Comentários** | |
+
+#### 3.4.2 Coordernador
+
+| **Representante** | < Representante > |
+|-----------------------|--------------------------------------------------------------------------------------------------------------------------------------------------|
+| **Descrição** | Responsável pela listagem das disciplinas de seu respectivo curso, contendo a relaçao de demanda, horários e necessidades de cada disciplina.|
+| **Tipo** | Não é necessário que o usuário tenha um alto grau de instrução para operar o sistema. |
+| **Responsabilidades** | Fornecer as informações de cada turma necessárias para realizar a alocação da disciplina no sistema.|
+| **Critérios de Sucesso**  | Obter um software resultante capaz de automatizar o processo de alocação de salas, prevenindo choques de horários e longas distâncias entre salas do mesmo curso. |
+| **Envolvimento** | Usuário final do sistema. |
+| **Produtos Liberados** |  |
+| **Comentários** | |
+
 #### 3.4.1 SAA
 
-| **Representante**         | Maria Luiza de Souza Rodrigues                                                                                                                   |
+| **Representante** | Maria Luiza de Souza Rodrigues |
 |-----------------------|--------------------------------------------------------------------------------------------------------------------------------------------------|
-| **Descrição**             | Secretário responsável pela alocação de salas para todas as disciplinas da UnB                                                                   |
-| **Tipo**                  | Não é necessário que o usuário tenha um alto grau de instrução para operar o sistema.                                                            |
-| **Responsabilidades**     | Será responsável por pesquisar e efetuar a reserva da sala, podendo também gerar a listagem de horários reservados para cada sala.               |
-| **Critérios de Sucesso**  | O sucesso é efetivo quando o processo de alocação de salas for feito de maneira mais ágil, evitando choques e listando os horários em cada sala. |
-| **Envolvimento**          | Usuário final do sistema.                                                                                                                        |
-| **Produtos Liberados**    | É gerado o documento de reserva por sala destinado à orientação de alunos e professores.                                                         |
-| **Comentários/Problemas**| |                                                                                                                                                  |
+| **Descrição** | Secretária responsável pela alocação de salas e reserva de salas no campus do Gama |
+| **Tipo** | Não é necessário que o usuário tenha um alto grau de instrução para operar o sistema. |
+| **Responsabilidades** | Realizar a reserva de salas quanto as solicitações para projetos, monitoria e eventos externos a Universidade. |
+| **Critérios de Sucesso** | Obter um software resultante capaz de indicar e reservar as salas disponíveis no sistema. |
+| **Envolvimento** | Usuário final do sistema. |
+| **Produtos Liberados** | Gerado documento de confirmação de reserva. |
+| **Comentários**| | |
+
 ### 3.5 Principais Necessidades dos Usuários ou dos Envolvidos
 
 | Necessidade | Prioridade | Preocupação | Solução Atual | Solução Proposta |
@@ -297,13 +326,25 @@ Atualmente a Universidade de Brasília enfrenta a dificuldade de adequar a deman
 
 Plataforma web desenvolvida pela Secretaria de Informática da Universidade Federal de São Carlos, para consulta e solicitação de horário para as salas e laboratórios informatizados da instituição.
 
+![UFSCar_SAS](https://raw.githubusercontent.com/wiki/fga-gpp-mds/Grupo---7-GPP-MDS/images/ufscar.png)
+
 #### 3.6.2 Unicampi - Sistema de Reservas de Salas e Recursos
 
 Sistema baseado em um modelo de agenda, o qual permite as secretarias e setores internos a instituição fazerem as reservas de salas, sendo que, cada departamento tem prioridade para alocar determinadas salas, antes destas ficarem a disposição de todas as alas. Professores possuem a possibilidade de realizar a pré-reserva da sala pelo sistema, a qual fica sob pendência de aprovação pelo setor responsável, enquanto que os alunos devem solicitar a reserva na própria secretaria.  Nos horários de 12h às 14h e 18h às 19h, a reserva das salas fica sob prioridade da secretaria para atender as demandas dos alunos quanto a monitoria. Existe no sistema uma classificação das salas quanto a nome, topologia, capacidade, tipo de utilização e prédio. Além de ser possível a solicitação de salas para eventos externos a instituição.
 
+![Unicampi](https://raw.githubusercontent.com/wiki/fga-gpp-mds/Grupo---7-GPP-MDS/images/unicamp.png)
+
 #### 3.6.3 SAEF - Sistema de Acompanhamento de Espaços Físicos
 
 Implantado na Pontífica Universidade Católia do Rio de Janeiro - PUC Rio, o SAEF consiste em uma plataforma Web desenvolvida pela Kogumelo Informática, a qual permite a reserva de salas e auditórios para as aulas da própria instituição, assim como, para eventos paralelos, tendo todo o procedimento para este último caso online.
+
+![SAEF_PUC_RIO](https://raw.githubusercontent.com/wiki/fga-gpp-mds/Grupo---7-GPP-MDS/images/pucRio.png)
+
+#### 3.6.4 SAS-FGA - Sistema de Alocação de Salas
+
+Software desenvolvido diretamente para o contexto da FGA, um dos quatros campus que compõem a Universidade de Brasília, com o intuito de automatizar e simplificar o processo de alocação de salas dentro do campus. O projeto visou dar maior autonomia aos membros do Corpo Acadêmico, retirando a necessidade de aprovação da reserva, ou seja, uma vez que uma sala consta como disponível no sistema é possível reservá-la imediatamente, sem etapas intermediárias.
+
+![SAS_FGA](https://raw.githubusercontent.com/wiki/fga-gpp-mds/Grupo---7-GPP-MDS/images/sas_fga.png)
 
 ## 4. Visão Geral do Produto
 
