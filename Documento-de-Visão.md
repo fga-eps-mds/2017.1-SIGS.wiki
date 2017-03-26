@@ -20,8 +20,8 @@
 |**25/03/17**|  Iasmin Mendes | 0.14  | Posicionamento, Resumo dos Usuários e Necessidades dos Usuários e Envolvidos |
 |**25/03/17**|  Daniel Marques e Iasmin Mendes | 0.15  | Correção do Resumo dos Usuários, revisão e correção de versão de histórico. |
 |**25/03/17**|  Iasmin Mendes | 0.16  | Adição de Concorrentes e imagens Modificação nos Usuários e Envolvidos |
-|**25/03/17**|  Daniel Marques | 0.17  | Revisão de Recursos do Produto e Restrições |
-
+|**26/03/17**|  Daniel Marques | 0.17  | Revisão de Recursos do Produto e Restrições |
+|**26/03/17**|  Daniel Marques | 0.18  | Adição de Outros Requisitos do Produto |
 
 -----
 
@@ -31,6 +31,7 @@
 [4. Visão Geral do Produto](#4-visão-geral-do-produto)   
 [5. Recursos do Produto](#5-recursos-do-produto)   
 [6. Restrições](#6-restrições)   
+[7. Outros Requisitos do Produto](#6-outros-requisitos-do-produto)
 
 -----
 ## 1. Introdução
@@ -284,7 +285,7 @@ Atualmente a Universidade de Brasília enfrenta a dificuldade de adequar a deman
 | **Critérios de Sucesso**  | Obter um software resultante capaz de automatizar o processo de alocação de salas, prevenindo choques de horários e longas distâncias entre salas do mesmo curso. |
 | **Envolvimento** | Usuário final do sistema. |
 | **Produtos Liberados** | Relatório final de Disciplinas alocadas com suas respectivas salas. |
-| **Comentários** | | |
+| **Comentários** | |
 
 #### 3.4.2 Coordernador
 
@@ -296,7 +297,7 @@ Atualmente a Universidade de Brasília enfrenta a dificuldade de adequar a deman
 | **Critérios de Sucesso**  | Obter um software resultante capaz de automatizar o processo de alocação de salas, prevenindo choques de horários e longas distâncias entre salas do mesmo curso. |
 | **Envolvimento** | Usuário final do sistema. |
 | **Produtos Liberados** |  |
-| **Comentários** | | |
+| **Comentários** | |
 
 #### 3.4.3 SAA
 
@@ -308,7 +309,7 @@ Atualmente a Universidade de Brasília enfrenta a dificuldade de adequar a deman
 | **Critérios de Sucesso** | Obter um software resultante capaz de indicar e reservar as salas disponíveis no sistema. |
 | **Envolvimento** | Usuário final do sistema. |
 | **Produtos Liberados** | Gerado documento de confirmação de reserva. |
-| **Comentários**| | |
+| **Comentários**| |
 
 ### 3.5 Principais Necessidades dos Usuários ou dos Envolvidos
 
@@ -392,3 +393,21 @@ Essa funcionalidade permite o administrador aprovar o cadastro de cada coordenad
 ## 6. Restrições
 
 O sistema só funcionará com uma conexão de rede de internet e mantido em um servidor Rails. Além disso a utilização do sistema é restrito somente aos coordenadores de cada curso e membros de sua prefeitura da Universidade  de Brasília - UnB.
+
+## 7. Outros Requisitos do Produto
+
+### 7.1 Requisitos do Sistema
+
+O sistema deve estar hospedado em um servidor da mesma linguagem de programação e versão do software e ter acesso a uma rede estável para a conexão com os usuários. Para acessar a página do servidor é necessário o usuário ter um navegador de internet e conexão com a internet.
+
+### 7.2 Requisito de Desempenho
+
+O sistema deve ter o tempo de execução e resposta de acordo com a qualidade da conexão de internet, sendo assim, a velocidade de rede irá impactar diretamente o sistema em todas as suas funcionalidades.
+
+### 7.3 Requisitos de Design
+
+O sistema deve ter um interface organizada e intuitiva suficiente para o uso adequado, tendo também cores indicadoras para diferenciar as distâncias entre salas e ícones para diferenciar cada funcionalidade.
+
+### 7.4 Requisito de Confiabilidade
+
+O sistema deve evitar o choque de horários de uma determinada sala entre disciplinas, tendo como dependência as informações trazidas pela solicitação da alocação de sala.
