@@ -22,7 +22,7 @@
 |**25/03/17**|  Iasmin Mendes | 0.16  | Adição de Concorrentes e imagens Modificação nos Usuários e Envolvidos |
 |**26/03/17**|  Daniel Marques | 0.17  | Revisão de Recursos do Produto e Restrições |
 |**26/03/17**|  Daniel Marques | 0.18  | Adição de Outros Requisitos do Produto |
-
+|**26/03/17**|  Bruno Matias Casas | 0.19  | Revisão das Restrições |
 -----
 
 [1. Introdução](#1-introdução)   
@@ -392,7 +392,7 @@ Essa funcionalidade permite o administrador aprovar o cadastro de cada coordenad
 
 ## 6. Restrições
 
-O sistema só funcionará com uma conexão de rede de internet e mantido em um servidor Rails. Além disso a utilização do sistema é restrito somente aos coordenadores de cada curso e membros de sua prefeitura da Universidade  de Brasília - UnB.
+O sistema só funcionará com uma conexão de rede de internet e mantido em um servidor Rails. Além disso a utilização do sistema é restrito somente aos coordenadores de cada curso e membros de sua prefeitura da Universidade  de Brasília - UnB. A documentação do sistema será  escrita em sua maioria na língua portuguesa, assim restringindo o entendimento da documentação só para pessoas com conhecimento na língua.
 
 ## 7. Outros Requisitos do Produto
 
