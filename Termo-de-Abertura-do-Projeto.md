@@ -6,6 +6,7 @@
 |**21/03/17**| João Paulo Busche    | 0.2  | Adição da Introdução, Riscos, Cronograma e Restrições|
 |**25/03/17**| João Paulo Busche    | 0.3  | Adição da Descrição, Justificativa, Objetivos e Orçamento|
 |**25/03/17**| João Paulo Busche    | 1.0 | Finalização do Termo de Abertura|
+|**25/03/17**| Lucas Andrade        | 1.2 | Revisão Geral |
 
 ### Sumário
 
@@ -36,7 +37,7 @@ O SIGS será uma aplicação _web_, com finalidade de facilitar a alocação de 
 ## 5. Riscos de Alto Nível
 Os principais riscos do projeto envolve principalmente recursos e capacitação da equipe. Pelo fato do projeto estar envolvido num contexto de duas disciplinas, um dos maiores riscos é a possibilidade de algum membro do grupo desistir de alguma das disciplinas. Nesse contexto a equipe de gerenciamento deve reformular o cronograma e a distribuição das atividades.
 
-Outro risco é a possibilidade da comunicação entre a equipe não ser muito eficiente, isto ocorrer pelo fato da equipe ser considerada grande. 
+Temos também a possibilidade da comunicação entre a equipe não ser muito eficiente pelo fato da equipe ser considerada grande. Nesse caso cabe a equipe de gerência escolher outro meio de comunicação, que englobe o maior número de membros da equipe
 
 Outro risco é o fato de certa tecnologias que serão utilizadas no desenvolvimento do _software_ não ser dominadas pelos membros da equipe, gerando dificuldades na construção do mesmo. Caso isso aconteça a equipe de gerenciamento deve realziar mais treinamentos com a equipe de desenvolvimento.
 
