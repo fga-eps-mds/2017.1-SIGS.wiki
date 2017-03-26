@@ -19,7 +19,8 @@
 |**24/03/17**|  Daniel Marques | 0.13  | Alteração do cliente em resumo e perfis dos envolvidos e adição de restrições |
 |**25/03/17**|  Iasmin Mendes | 0.14  | Posicionamento, Resumo dos Usuários e Necessidades dos Usuários e Envolvidos |
 |**25/03/17**|  Daniel Marques e Iasmin Mendes | 0.15  | Correção do Resumo dos Usuários, revisão e correção de versão de histórico. |
-|**25/03/17**|  Iasmin Mendes | 0.16  | Adição de Concorrentes e imagens; Modificação nos Usuários e Envolvidos |
+|**25/03/17**|  Iasmin Mendes | 0.16  | Adição de Concorrentes e imagens Modificação nos Usuários e Envolvidos |
+|**25/03/17**|  Daniel Marques | 0.17  | Revisão de Recursos do Produto e Restrições |
 
 
 -----
@@ -283,7 +284,7 @@ Atualmente a Universidade de Brasília enfrenta a dificuldade de adequar a deman
 | **Critérios de Sucesso**  | Obter um software resultante capaz de automatizar o processo de alocação de salas, prevenindo choques de horários e longas distâncias entre salas do mesmo curso. |
 | **Envolvimento** | Usuário final do sistema. |
 | **Produtos Liberados** | Relatório final de Disciplinas alocadas com suas respectivas salas. |
-| **Comentários** | |
+| **Comentários** | | |
 
 #### 3.4.2 Coordernador
 
@@ -295,9 +296,9 @@ Atualmente a Universidade de Brasília enfrenta a dificuldade de adequar a deman
 | **Critérios de Sucesso**  | Obter um software resultante capaz de automatizar o processo de alocação de salas, prevenindo choques de horários e longas distâncias entre salas do mesmo curso. |
 | **Envolvimento** | Usuário final do sistema. |
 | **Produtos Liberados** |  |
-| **Comentários** | |
+| **Comentários** | | |
 
-#### 3.4.1 SAA
+#### 3.4.3 SAA
 
 | **Representante** | Maria Luiza de Souza Rodrigues |
 |-----------------------|--------------------------------------------------------------------------------------------------------------------------------------------------|
@@ -360,20 +361,34 @@ O produto irá sistematizar o processo de alocação de salas referente às disc
 
 ## 5. Recursos do Produto
 
-Cadastro de usuário, o usuário deverá se cadastrar no sistema para definir seus poderes de uso ,e dessa forma ter-se um controle de atores e suas permissões no mesmo.
+### 5.1 Manter Usuário
 
-Alteração, o usuário administrador terá o poder de alterar qualquer ação ou atributo feito pelo mesmo no sistema.
+Essa funcionalidade permite ao coordenador criar, alterar, remover e visualizar da dados sua conta.
 
-Visualização, o usuário de acordo com suas permissões no sistema poderá visualizar salas alocadas e vazias de forma geral , pré-agendamentos e disciplinas alocadas e não alocadas.
+### 5.2 Visualizar Salas
 
-Pré-agendamento, o usuário coordenador poderá pré-agendar requisições feitas pelos professores do seu curso, esperando a confirmação do administrador.
+Essa funcionalidade permite qualquer usuário visualizar os horários de salas de determinado curso.
 
-Confirmação, o usuário administrador poderá confirmar a alocação de salas pré-agendadas.
+### 5.3 Solicitar Alocação
 
-Filtragem de salas, o usuário poderá usar filtros na busca por salas, como por exemplo, capacidade de pessoas dentro da sala, o tipo de sala e a disciplina relacionada aquela sala.
+Essa funcionalidade permite o coordenador do curso ou o SAA pré-agendar a alocação de uma sala, em um certo horário para uma devida disciplina, monitoria, projeto e alguns eventos.
 
-Alocação de sala, o usuário administrador poderá alocar determinada sala pedida por um coordenador do curso.
+### 5.4 Confirmar Alocação
+
+Essa funcionalidade permite o administrador confirmar uma solicitação de alocação de sala, feita por um coordenador ou o SAA durante o antes e durante o semestre.
+
+### 5.5 Processar Solicitação
+
+Essa funcionalidade permite gerenciar todas as solicitações de alocação de sala, ou seja, propor uma determinada sala para aquela solicitação e evitar o choque de horários.
+
+### 5.6 Logar no Sistema
+
+Essa funcionalidade permite o usuário sendo coordenador, membro do SAA ou da prefeitura logar no sistema para ter acesso às funcionalidades do sistema.
+
+### 5.7 Aprovar Cadastro
+
+Essa funcionalidade permite o administrador aprovar o cadastro de cada coordenador que deseja se cadastrar no sistema.
 
 ## 6. Restrições
 
-O sistema será desenvolvido para web na linguagem ruby na plataforma rails que contém o modelo arquitetural MVC, dessa forma o sistema só funcionará com a utilização de uma conexão de rede e mantido em um servidor.Toda sua documentação relacionada será  escrita na língua portuguesa, isso restringe o entendimento do projeto somente para pessoas com conhecimentos básicos da língua. Além disso a utilização do sistema é restrito somente aos coordenadores de curso da universidade  de brasília - UnB e membros de sua prefeitura.
+O sistema só funcionará com uma conexão de rede de internet e mantido em um servidor Rails. Além disso a utilização do sistema é restrito somente aos coordenadores de cada curso e membros de sua prefeitura da Universidade  de Brasília - UnB.
