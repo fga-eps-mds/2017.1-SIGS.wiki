@@ -5,18 +5,13 @@
 |**16/03/17**|  Vinícius Carvalho   | 0.1  | Criação do Documento de Configuração de Software| 
 |**18/03/17**|  Vinícius Carvalho   | 0.2  | Inserção dos subtópicos "Visão Geral","Finalidade" e "Escopo"| 
 |**18/03/17**|  Vinícius Carvalho   | 0.3  | Inserção do tópico "Ambiente"                   |
+|**25/03/17**|  Lucas Andrade       | 0.8  | Revisão geral                                   |
 
 ## 1 Introdução
-O Plano de Gerência de Configuração do XXX apresenta todas as tarefas do Gerenciamento de Configuração e Mudanças no projeto, para garantir a sua integridade e manter o domínio das mudanças ocorridas durante o desenvolvimento. Neste documento detalha-se toda a infraestrutura utilizada nesse projeto.
+O Plano de Gerência de Configuração do XXX apresenta todas as tarefas do Gerenciamento de configuração e mudanças no projeto, para garantir a sua integridade e manter o domínio das mudanças ocorridas durante o desenvolvimento. Neste documento detalha-se toda a infraestrutura utilizada nesse projeto. São definidos itens como: uma padronização para os documentos, uma ferramenta de controle da instalação da aplicação, preparo do ambiente de desenvolvimento de forma otimizada, integração ferramenta de controle de testes e por fim relatar os resultados da implantação da gerência de configuração de software. Para isso, devem ser seguidas diretrizes apresentadas em tópicos pelo plano de gerência.
 
-### 1.1 Visão Geral
-Esse plano de Gerenciamento de Configuração de Software possui como diretrizes uma organização em responsabilidades do projeto, modelo de GCS e as respectivas ferramentas utilizadas, e por fim resultados da implantação do gerenciamento.
-
-### 1.2 Finalidade
-A implantação deste plano tem por finalidade diminuir as ocorrências de problemas na configuração da aplicação em outros ambientes, além de garantir maior qualidade no desenvolvimento de testes da aplicação, assegurando que as entregas de software aceitas estejam no nível aceitável definido pela equipe de gerência e configuração.
-
-### 1.3 Escopo
-O estabelecimento do plano de configuração de software tem por objetivo o uso e adequação de uma ferramenta de controle da instalação da aplicação, preparar ambiente de desenvolvimento, integrar ferramenta de controle de testes e por fim relatar os resultados da implantação da gerência de configuração de software. Para isso, devem ser seguidas diretrizes apresentadas em tópicos pelo plano de gerência.
+### 1.1 Resultados esperados
+Com a implantação deste plano espera-se diminuir as ocorrências de problemas na configuração da aplicação em outros ambientes, além de garantir maior qualidade no desenvolvimento de testes da aplicação, assegurando que as entregas de software aceitas estejam no nível aceitável definido pela equipe de gerência.
 
 ### 1.4 Definições, Acrônimos e Abreviações
 |Termo   |Significado                                                                             |
@@ -99,7 +94,7 @@ A tabela abaixo descreve as ferramentas que serão utilizadas no desenvolvimento
 |Travis CI    | Integração Contínua                                                                  |
 |Git          | Controle de Versão                                                                   |
 |Github       | Serviço Web Hosting Compartilhado                                                    |
-
+|Heroku       | Deploy contínuo                                                                      |
 ### 6.1 TravisCI
 O Travis CI proporciona um ambiente de build padrão e um conjunto padrão de etapas para cada linguagem de programação. É possível personalizar qualquer passo neste processo através do arquivo '''.travis.yml'''. O Travis CI usa o arquivo .travis.yml na raiz do repositório para tomar conhecimento sobre o projeto e como  a build deve ser executada. O travis.yml pode ser escrito de forma minimalista ou detalhado. Alguns exemplos de que tipo de informação o arquivo .travis.yml pode ter:
 * Que linguagem de programação o projeto usa;
@@ -114,4 +109,7 @@ As principais motivações para a escolha do Travis CI foram:
 * Vasta documentação;
 * Rápida curva de aprendizado.
 
-##### Acesse https://travis-ci.org/ para acompanhar o status do build.
+##### Acesse [Travis-CI](https://travis-ci.org/) para acompanhar o status do build.
+
+## 7. Deployment
+Ao longo do desenvolvimento a aplicação ficará hospedada no [heroku](https://www.heroku.com/). Após a conclusão do desenvolvimento do projeto e a  entrega final para o cliente o sistema deverá ser hospedado em algum servidor da UnB
