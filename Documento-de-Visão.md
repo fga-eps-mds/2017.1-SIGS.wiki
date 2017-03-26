@@ -18,7 +18,8 @@
 |**24/03/17**|  Bruno Matias Casas | 0.12  | Restrições |
 |**24/03/17**|  Daniel Marques | 0.13  | Alteração do cliente em resumo e perfis dos envolvidos e adição de restrições |
 |**25/03/17**|  Iasmin Mendes | 0.14  | Posicionamento, Resumo dos Usuários e Necessidades dos Usuários e Envolvidos |
-|**25/03/17**|  Daniel Marques e Iasmin Mendes | 0.14  | Correção do Resumo dos Usuários, revisão e correção de versão de histórico. |
+|**25/03/17**|  Daniel Marques e Iasmin Mendes | 0.15  | Correção do Resumo dos Usuários, revisão e correção de versão de histórico. |
+|**25/03/17**|  Iasmin Mendes | 0.16  | Adição de Concorrentes e imagens; Modificação nos Usuários e Envolvidos |
 
 
 -----
