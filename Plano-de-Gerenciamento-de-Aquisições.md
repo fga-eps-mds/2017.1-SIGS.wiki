@@ -63,6 +63,6 @@ Atualizar planilha de custos: nesta atividade a planilha de custos do projeto se
 		-Tempo de entrega.
 
 ## 5. Observações importantes
-     Todos os bens e/ou serviços adquiridos antes da criação deste plano não seguem nenhum critério de aquisição, pois foram adquiridos antes da criação deste.
+Todos os bens e/ou serviços adquiridos antes da criação deste plano não seguem nenhum critério de aquisição, pois foram adquiridos antes da criação deste.
 
 ## 6. Referências Bibliográficas

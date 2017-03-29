@@ -18,9 +18,11 @@
 |**24/03/17**|  Bruno Matias Casas | 0.12  | Restrições |
 |**24/03/17**|  Daniel Marques | 0.13  | Alteração do cliente em resumo e perfis dos envolvidos e adição de restrições |
 |**25/03/17**|  Iasmin Mendes | 0.14  | Posicionamento, Resumo dos Usuários e Necessidades dos Usuários e Envolvidos |
-|**25/03/17**|  Daniel Marques e Iasmin Mendes | 0.14  | Correção do Resumo dos Usuários, revisão e correção de versão de histórico. |
-
-
+|**25/03/17**|  Daniel Marques e Iasmin Mendes | 0.15  | Correção do Resumo dos Usuários, revisão e correção de versão de histórico. |
+|**25/03/17**|  Iasmin Mendes | 0.16  | Adição de Concorrentes e imagens Modificação nos Usuários e Envolvidos |
+|**26/03/17**|  Daniel Marques | 0.17  | Revisão de Recursos do Produto e Restrições |
+|**26/03/17**|  Daniel Marques | 0.18  | Adição de Outros Requisitos do Produto |
+|**26/03/17**|  Bruno Matias Casas | 0.19  | Revisão das Restrições |
 -----
 
 [1. Introdução](#1-introdução)   
@@ -29,11 +31,12 @@
 [4. Visão Geral do Produto](#4-visão-geral-do-produto)   
 [5. Recursos do Produto](#5-recursos-do-produto)   
 [6. Restrições](#6-restrições)   
+[7. Outros Requisitos do Produto](#6-outros-requisitos-do-produto)
 
 -----
 ## 1. Introdução
 
-Este documento visa o entendimento geral do projeto ao definir as necessidades para o desenvolvimento do Sistema Inteligente de Gestão Salas (SIGS), o qual refere-se a um sistema para a alocação e gerenciamento de salas da UnB. Além dos atributos necessários para o entendimento do mesmo com informações de alto nível de abstração, também descreve o sistema de forma contextual, destacando o seu posicionamento frente ao problema, os envolvidos e seu determinado escopo. É organizado em tópicos informativos relacionados à necessidade do projeto.
+Este documento visa o entendimento geral do projeto ao definir as necessidades para o desenvolvimento do Sistema Inteligente de Gestão de Salas (SIGS), o qual refere-se a um sistema para a alocação e gerenciamento das salas da Universidade de Brasília - UnB. As informações contidas neste documento são apresentadas com alto nível de abstração de forma que o entendimento sobre o sistema seja claro para todos os envolvidos na produção. Além dos atributos necessários para a compreensão do software, também será descrito o sistema de forma contextual, destacando o seu posicionamento frente ao problema, os envolvidos e seu determinado escopo. Para tal, segue-se uma organização em tópicos informativos relacionados às necessidade do projeto.
 
 ### 1.1 Finalidade
 
@@ -45,15 +48,15 @@ São tratados nesse documento os pontos necessários para a elaboração da apli
 
 ### 1.3 Definições, Acrônimos e Abreviações
 
-Alguns dos conceitos de documentação de software e processos desejáveis para o melhor entendimento deste documento são:
+Segue abaixo, alguns conceitos de documentação de software desejáveis para o melhor entendimento deste documento e termos aplicados ao contexto da universidade:
 
-1. RUP (Rational Unified Process): É um modelo de processo unificado de Engenharia de Software derivado da UML criado pela Rational Software Corporation e adquirido pela IBM em 2003. Possui elementos de modelos genéricos para apoiar o desenvolvimento de softwares incentivando a interação e exemplificando boas práticas de projeto e especificação.
-2. UML (Unified Modelling Language): Linguagem de modelagem que define representações de um sistema de forma padronizada com o objetivo de facilitar a compreensão.
-3. Decano: Em uma instituição, é o membro mais antigo. Na UnB os Decanos são designados pelo Reitor e aprovados pelo conselho universitário. Suas principais competências são coordenar e fiscalizar as atividades universitárias de suas respectivas áreas, dentro de suas atribuições delegadas.
-4. Prefeitura: Orgão auxiliar a Reitoria da Universidade de Brasília, responsável por administrar a infraestrutura do campus, mantendo serviços como limpeza, transporte, comunicação, entre outros.S
-5. SIGS: Sistema Inteligente de Gestão Salas.
-6. FGA: Faculdade do Gama - Campus da Universidade de Brasília.
-7. SAA: Secretária de Administração de Acadêmica.
+1. Decano: Em uma instituição, é o membro mais antigo. Na UnB os Decanos são designados pelo Reitor e aprovados pelo conselho universitário. Suas principais competências são coordenar e fiscalizar as atividades universitárias de suas respectivas áreas, dentro de suas atribuições delegadas.
+2. Prefeitura: Orgão auxiliar a Reitoria da Universidade de Brasília, responsável por administrar a infraestrutura do campus, mantendo serviços como limpeza, transporte e comunicação.
+3. FGA: Faculdade do Gama - Campus da Universidade de Brasília localizado no Gama.
+4. SAA: Secretária de Administração de Acadêmica.
+5. UML (Unified Modelling Language): Linguagem de modelagem que define representações de um sistema de forma padronizada com o objetivo de facilitar a compreensão.
+6. RUP (Rational Unified Process): É um modelo de processo unificado de Engenharia de Software derivado da UML criado pela Rational Software Corporation e adquirido pela IBM em 2003. Possui elementos de modelos genéricos para apoiar o desenvolvimento de softwares incentivando a interação e exemplificando boas práticas de projeto e especificação.
+7. SIGS: Sistema Inteligente de Gestão de Salas.
 
 ### 1.4 Referências
 
@@ -65,7 +68,7 @@ Universidade de Brasília. **Estatuto e Regimento Geral.** Brasília: Editora Un
 
 ### 1.5 Visão Geral
 
-Elaborado de acordo com a metodologia RUP, o Rational Unified Process, este documento define o problema a ser resolvido descrevendo os requisitos do software, os envolvidos e usuários, a demografia dos mercados, a visão geral do produto e seus recursos.
+Elaborado de acordo com a metodologia RUP, o Rational Unified Process, este documento define o problema a ser resolvido. Descrevendo os requisitos do software, os envolvidos e usuários, a demografia dos mercados, a visão geral do produto e seus recursos.
 
 ## 2. Posicionamento
 
@@ -100,10 +103,10 @@ Atualmente a Universidade de Brasília enfrenta a dificuldade de adequar a deman
 <table>
   <tr><th>Para</th><td>Membros do corpo acadêmico da Universidade de Brasília.</td></tr>
   <tr><th>Que</th><td>necessitam automatizar o processo de alocação de salas</td></tr>
-  <tr><th>O</th><td>Sistema Inteligente de Gestão Salas</td></tr>
+  <tr><th>O</th><td>Sistema Inteligente de Gestão de Salas</td></tr>
   <tr><th>Que</th><td>Gerencia os espaços físicos da Universidade</td></tr>
   <tr><th>Diferente do</th><td> Sistema de Alocação de Sala - SAS-FGA</td></tr>
-  <tr><th>Nosso produto</th><td>Filtra salas por capacidade de alunos e as agrupa em um mesmo curso baseado na distância entre elas.</td></tr>
+  <tr><th>Nosso produto</th><td>Provê uma alocação ideal de salas baseado na capacidade de cada uma, bem como na proximidade entre as aulas de um mesmo curso.</td></tr>
 
 </table>
 
@@ -115,7 +118,7 @@ Atualmente a Universidade de Brasília enfrenta a dificuldade de adequar a deman
 |--------------------------------|---------------------------------------------------------------------------|----------------------------------------------------------------------------------|
 | Clientes               | Membros do corpo Acadêmico da UnB | Acompanhar o andamento  do projeto e disponibilizar  informações sobre o mesmo.    |
 | Coaches                        | Alunos da UnB monitores  das disciplinas  de GPP e de MDS.                | Ajudar com as dificuldades  impostas à equipe de gestores e desenvolvedores. |
-| Equipe de  Desenvolvimento     | Equipe de alunos da UnB  de Métodos de  Desenvolvimento  de Softwares.    | Planejar, desenvolver e  implementar o sistema.                                     |
+| Equipe de  Desenvolvimento     | Equipe de alunos da UnB  de Métodos de  Desenvolvimento  de Software.    | Planejar, desenvolver e  implementar o sistema.                                     |
 | Equipe de Gestores  de Projeto | Equipe de alunos da UnB  de Gestão de Portfólios  e Projetos de Software. | Planejar, desenvolver e gerenciar o projeto.                 |
 
 ### 3.2 Resumo dos Usuários
@@ -123,7 +126,7 @@ Atualmente a Universidade de Brasília enfrenta a dificuldade de adequar a deman
 |    Nome    |      Descrição      |                                   Responsabilidades                                  |       Envolvido      |
 |:----------:|:-------------------:|:------------------------------------------------------------------------------------:|:--------------------:|
 | Administrador | Operador do sistema no âmbito da Prefeitura | Reservar, avaliar, homologar e adequar as reservas de salas.| Prefeitura do Campus |
-| Coordenador | Coordernador de um dado curso na universidade | Solicitar a pré-reserva das salas de acordo com as necessidades de cada disciplina | Symone Rodrigues Jardim |
+| Coordenador | Coordenador de um dado curso na universidade | Solicitar a pré-reserva das salas de acordo com as necessidades de cada disciplina | Symone Rodrigues Jardim |
 | SAA | Órgão de execução diretamente vinculado à Vice-Reitoria | Solicitar a pré-reserva das salas para eventos, projetos e monitorias   | Usuário |
 
 
@@ -212,7 +215,7 @@ Atualmente a Universidade de Brasília enfrenta a dificuldade de adequar a deman
   </tr>
   <tr>
     <td><b>Tipo</b></td>
-    <td>Graduandos de Engenharia de Software na Universidade de Brasília, matriculados na disciplina de Métodos e Desenvolvimento de Software.</td>
+    <td>Graduandos de Engenharia de Software na Universidade de Brasília, matriculados na disciplina de Métodos de Desenvolvimento de Software.</td>
   </tr>
   <tr>
     <td><b>Responsabilidades</b></td>
@@ -250,11 +253,11 @@ Atualmente a Universidade de Brasília enfrenta a dificuldade de adequar a deman
   </tr>
   <tr>
     <td><b>Tipo</b></td>
-    <td>Graduandos de Engenharia de Software na Universidade de Brasília, matriculados na disciplina de Gestão de Portifólios e Projetos de Software.</td>
+    <td>Graduandos de Engenharia de Software na Universidade de Brasília, matriculados na disciplina de Gestão de Portfólios e Projetos de Software.</td>
   </tr>
   <tr>
     <td><b>Responsabilidades</b></td>
-    <td>Documentar todo o planejamento do projeto, projetar a aplicação, programar os recursos definidos do projeto e gerenciar a equipe de desenvolvedores, escopo, custos, riscos e requisitos.</td>
+    <td>Efetuar todo o planejamento do projeto, projetar a aplicação, programar os recursos definidos do projeto e gerenciar a equipe de desenvolvedores, escopo, custos, riscos e requisitos.</td>
   </tr>
   <tr>
     <td><b>Critérios de Sucesso</b></td>
@@ -276,55 +279,53 @@ Atualmente a Universidade de Brasília enfrenta a dificuldade de adequar a deman
 
 | **Representante** | < Representante da Prefeitura > |
 |-----------------------|--------------------------------------------------------------------------------------------------------------------------------------------------|
-| **Descrição** | Responsável atual pelo processo de alocação e gerencimento das salas dentro do Campus Darcy Ribeiro. |
-| **Tipo** | Não é necessário que o usuário tenha um alto grau de instrução para operar o sistema. |
-| **Responsabilidades** | Usuário de nível mais elevado dentro do sistema, o qual pode homologar as reservas de sala e adequar o mapa de salas de acordo com a necessidade do campus. |
+| **Descrição** | Responsável atual pelo processo de alocação e gerenciamento das salas dentro do Campus Darcy Ribeiro. |
+| **Tipo** | < Consultar grau de instrução das pessoas responsáveis pela alocação de salas na Prefeitura > |
+| **Responsabilidades** | Homologar as reservas de salas e adequar os mapas das mesmas de acordo com a necessidade do campus. |
 | **Critérios de Sucesso**  | Obter um software resultante capaz de automatizar o processo de alocação de salas, prevenindo choques de horários e longas distâncias entre salas do mesmo curso. |
 | **Envolvimento** | Usuário final do sistema. |
-| **Produtos Liberados** | Relatório final de Disciplinas alocadas com suas respectivas salas. |
+| **Produtos Liberados** | - Relação de disponibilidade das salas; <br> - Informações técnicas de cada sala; <br> - Relatório de Disciplinas Alocadas com suas respectivas salas.|
 | **Comentários** | |
 
-#### 3.4.2 Coordernador
+#### 3.4.2 Coordenador
 
-| **Representante** | < Representante > |
+| **Representante** | Symone Rodrigues Jardim |
 |-----------------------|--------------------------------------------------------------------------------------------------------------------------------------------------|
 | **Descrição** | Responsável pela listagem das disciplinas de seu respectivo curso, contendo a relaçao de demanda, horários e necessidades de cada disciplina.|
-| **Tipo** | Não é necessário que o usuário tenha um alto grau de instrução para operar o sistema. |
+| **Tipo** | Mestres e Doutores que lecionam na universidade e atuam no cargo de Coordenador de Curso. |
 | **Responsabilidades** | Fornecer as informações de cada turma necessárias para realizar a alocação da disciplina no sistema.|
 | **Critérios de Sucesso**  | Obter um software resultante capaz de automatizar o processo de alocação de salas, prevenindo choques de horários e longas distâncias entre salas do mesmo curso. |
 | **Envolvimento** | Usuário final do sistema. |
-| **Produtos Liberados** |  |
+| **Produtos Liberados** | Solicitação contendo as informações necessárias para alocar as disciplinas do seu respectivo curso. |
 | **Comentários** | |
 
-#### 3.4.1 SAA
+#### 3.4.3 SAA
 
 | **Representante** | Maria Luiza de Souza Rodrigues |
 |-----------------------|--------------------------------------------------------------------------------------------------------------------------------------------------|
-| **Descrição** | Secretária responsável pela alocação de salas e reserva de salas no campus do Gama |
-| **Tipo** | Não é necessário que o usuário tenha um alto grau de instrução para operar o sistema. |
-| **Responsabilidades** | Realizar a reserva de salas quanto as solicitações para projetos, monitoria e eventos externos a Universidade. |
+| **Descrição** | Orgão executivo vinculado a Vice-Reitoria, ao qual compete o controle das atividades acadêmicas realizadas da Universidade. |
+| **Tipo** | Secretários |
+| **Responsabilidades** | Realizar a reserva de salas quanto às solicitações para projetos, monitoria e eventos externos à Universidade. |
 | **Critérios de Sucesso** | Obter um software resultante capaz de indicar e reservar as salas disponíveis no sistema. |
 | **Envolvimento** | Usuário final do sistema. |
 | **Produtos Liberados** | Gerado documento de confirmação de reserva. |
-| **Comentários**| | |
+| **Comentários**| |
 
 ### 3.5 Principais Necessidades dos Usuários ou dos Envolvidos
 
 | Necessidade | Prioridade | Preocupação | Solução Atual | Solução Proposta |
 | ----------- | ---------- | ----------- | ------------- | ---------------- |
-| Reservar Sala | |  Choque de horário entre disciplinas; Curso prioritário sob determinadas salas; Período de expiração da reserva para evitar a inutilização dos espaços físicos; Disciplinas comuns podem ter mais de um curso associado a mesma turma. | Verificação manual do mapa de sala elaborado para o semestre. | Categorizar as salas entre disponíveis e ocupadas, de forma que as salas já ocupadas em determinado horário não sejam dispostas para a usuário escolher. |
-| Minimizar a distância percorrida pelo aluno entre as trocas de sala |  | Manter as aulas de um mesmo curso, preferencialmente, a no máximo 1km de distância das outras aulas do mesmo curso. | Não possui | Agrupar as salas de acordo com os lados Norte e Sul, tomando o ICC como base, de maneira que todas as disciplinas de um dado curso se encontrarão ou do lado norte ou do lado sul do campus. |
+| Reservar Sala | |  Choque de horário entre disciplinas; Curso prioritário sob determinadas salas; Período de expiração da reserva para evitar a inutilização dos espaços físicos; Disciplinas comuns podem ter mais de um curso associado a mesma turma. | Verificação manual do mapa de sala elaborado para o semestre. | Categorizar as salas entre disponíveis e ocupadas, de forma que as salas já ocupadas em determinado horário não sejam dispostas para o usuário escolher. |
+| Minimizar a distância percorrida pelo aluno entre as trocas de sala |  | Manter as aulas de um mesmo curso, preferencialmente, a no máximo 1km de distância das outras aulas do mesmo curso. | Não possui | Agrupar as salas com base em seus respctivos prédios e departamentos, além de segregar o espaço comum da faculdade em Norte e Sul, de forma que um dado curso ofereça todas as suas disciplinas somente em uma dessas regiões. |
 | Notificar a Prefeitura quando houver uma troca de sala |  | Caso o professor opte por utilizar uma sala diferente da alocada para ele, o mesmo deve notificar a Prefeitura para que a sala originalmente alocada seja disponibilizada no sistema e evite a inutilização da mesma durante o semestre. | Não possui | O sistema deverá fornecer a possibilidade de solicitar troca de sala. |
-| Equilibrar a distribuição de disciplinas alocadas quanto aos turnos e dias letivos. |  | O excesso de disciplinas solicitadas com os mesmos horários de aula implica diretamente na falta de salas disponíveis, enquanto que, em outros horários as salas são remanescentes. | Adequação de horários feita pela Prefeitura para tentar suprir as necessidades da faculdade. |  |
-| Salas para projetos ou disciplinas diferenciadas |  | Não há disponibilidade de salas para aulas que exijam um ambiente diferenciado de aprendizagem. | Não possui | |
-| Sinalização de salas inapropriadas ou dificultosas para o uso. |  | Informar as condições e recursos dispostos na sala para evitar transtornor e a troca desnecessária de salas. | Não Possui | Disponibilizar ao usuário um formulário para informar as condições de uso da sala. |
+| Sinalização de salas inapropriadas ou dificultosas para o uso. |  | Informar as condições e recursos dispostos na sala para evitar transtornos e a troca desnecessária de salas. | Não Possui | Disponibilizar ao usuário <Definir o usuario com a Cliente> um formulário para informar as condições de uso da sala. |
 
 
 ### 3.6 Alternativas e Concorrência
 
 #### 3.6.1 UFSCar - Sistema de Alocação de Salas
 
-Plataforma web desenvolvida pela Secretaria de Informática da Universidade Federal de São Carlos, para consulta e solicitação de horário para as salas e laboratórios informatizados da instituição.
+Plataforma web desenvolvida pela Secretaria de Informática da Universidade Federal de São Carlos, para consulta e solicitação de horário somente de salas informatizadas. O filtro de busca utiliza o prédio localizado como base para pesquisa e são exibidas informações como código, capacidade, número de computadores e setor responsável.
 
 ![UFSCar_SAS](https://raw.githubusercontent.com/wiki/fga-gpp-mds/Grupo---7-GPP-MDS/images/ufscar.png)
 
@@ -342,7 +343,7 @@ Implantado na Pontífica Universidade Católia do Rio de Janeiro - PUC Rio, o SA
 
 #### 3.6.4 SAS-FGA - Sistema de Alocação de Salas
 
-Software desenvolvido diretamente para o contexto da FGA, um dos quatros campus que compõem a Universidade de Brasília, com o intuito de automatizar e simplificar o processo de alocação de salas dentro do campus. O projeto visou dar maior autonomia aos membros do Corpo Acadêmico, retirando a necessidade de aprovação da reserva, ou seja, uma vez que uma sala consta como disponível no sistema é possível reservá-la imediatamente, sem etapas intermediárias.
+Software desenvolvido diretamente para o contexto da FGA, um dos quatros campus que compõem a Universidade de Brasília, com o intuito de automatizar e simplificar o processo de alocação de salas dentro do campus. O projeto visou dar maior autonomia aos membros do Corpo Acadêmico, retirando a necessidade de aprovação da reserva, ou seja, uma vez que uma sala consta como disponível no sistema é possível reservá-la imediatamente, sem etapas intermediárias. Em termos de usabilidade, o sistema não foi bem contemplado exigindo muitos passos do usuário para executar tarefas simples.
 
 ![SAS_FGA](https://raw.githubusercontent.com/wiki/fga-gpp-mds/Grupo---7-GPP-MDS/images/sas_fga.png)
 
@@ -350,31 +351,44 @@ Software desenvolvido diretamente para o contexto da FGA, um dos quatros campus 
 
 ### 4.1 Perspectiva do Produto
 
-O produto irá sistematizar o processo de alocação de salas referente às disciplinas oferecidas pela Universidade de Brasília - UNB. Com a demanda e as informações necessárias para a alocação de sala de uma disciplina, como horário, quantidade de vagas para alunos e o departamento a que pertence, o sistema vai organizar da melhor forma possível o arranjo de alocação. Tem como expectativa facilitar e agilizar o processo de alocação de sala da UnB e evitar qualquer inconsistência em relação à salas e horários, como por exemplo choques de disciplinas alocadas a mesma sala em um mesmo horário, uma turma alocada a uma sala com espaço inadequado a quantidade requerida pela disciplina ou até mesmo disciplinas alocadas longe de seu departamento.
+O produto irá sistematizar o processo de alocação de salas referente às disciplinas oferecidas pela Universidade de Brasília. Com a demanda e as informações necessárias para a alocação de sala de uma disciplina, como horário, quantidade de vagas para alunos e o departamento a que pertence, o sistema vai organizar da melhor forma possível o arranjo de alocação. Tem como expectativa facilitar e agilizar o processo de alocação de sala da UnB e evitar qualquer inconsistência em relação às salas e horários, como por exemplo choques de disciplinas alocadas a mesma sala em um mesmo horário, uma turma alocada a uma sala com espaço inadequado a quantidade requerida pela disciplina ou até mesmo disciplinas alocadas longe de seu departamento.
 
 ### 4.2 Resumo dos Recursos
 
-|Recurso | Benefício|
-|--------|----------|
-|Sistematização do processo de alocação de salas.| Agiliza o processo de alocação de salas para disciplinas, um processo que  atualmente é feito de maneira mecânica, com a utilização de ferramentas como planilhas. Além disso, evita choque de horários entre disciplinas, adequação da capacidade das salas e  também grandes distâncias entre disciplinas de um mesmo curso.  |
-|Fornecer um panorama da atual situação das salas referentes às suas respectivas alocações.|Permite uma maior organização uma vez que que o sistema garantirá que não haja nenhum tipo de inconsistência em relação às salas e horários.|
+| Código |Recurso | Benefício|
+| ------ |--------|----------|
+| R01 ||Sistematização do processo de alocação de salas.| Agiliza o processo de alocação de salas para disciplinas, um processo que  atualmente é feito de maneira mecânica, com a utilização de ferramentas como planilhas. Além disso, evita choque de horários entre disciplinas, adequação da capacidade das salas e  também grandes distâncias entre disciplinas de um mesmo curso.  |
+| R02 ||Fornecer um panorama da atual situação das salas referentes às suas respectivas alocações.|Permite uma maior organização uma vez que que o sistema garantirá que não haja nenhum tipo de inconsistência em relação às salas e horários.|
 
-## 5. Recursos do Produto
+## 5. Requisitos Funcionais
 
-Cadastro de usuário, o usuário deverá se cadastrar no sistema para definir seus poderes de uso ,e dessa forma ter-se um controle de atores e suas permissões no mesmo.
-
-Alteração, o usuário administrador terá o poder de alterar qualquer ação ou atributo feito pelo mesmo no sistema.
-
-Visualização, o usuário de acordo com suas permissões no sistema poderá visualizar salas alocadas e vazias de forma geral , pré-agendamentos e disciplinas alocadas e não alocadas.
-
-Pré-agendamento, o usuário coordenador poderá pré-agendar requisições feitas pelos professores do seu curso, esperando a confirmação do administrador.
-
-Confirmação, o usuário administrador poderá confirmar a alocação de salas pré-agendadas.
-
-Filtragem de salas, o usuário poderá usar filtros na busca por salas, como por exemplo, capacidade de pessoas dentro da sala, o tipo de sala e a disciplina relacionada aquela sala.
-
-Alocação de sala, o usuário administrador poderá alocar determinada sala pedida por um coordenador do curso.
+| Código | Requisito Funcional | Descrição |
+| ------ | ------------------- | --------- |
+| RF01 | Manter Usuário | Essa funcionalidade permite ao coordenador criar, alterar, remover e visualizar da dados sua conta. |
+| RF02 | Aprovar Cadastro | Essa funcionalidade permite o administrador aprovar o cadastro de cada coordenador que deseja se cadastrar no sistema.|
+| RF03 | Logar no Sistema | Essa funcionalide permite o usuário logar no sistema, com diferentes perfis e permissões. |
+| R01RF04 | Visualizar Sala | Essa funcionalidade permite que um usuário visualize a disponibilidade de todas as salas desejadas.
+| R01RF05 | Solicitar Alocação | Essa funcionalidade permite o coordenador do curso ou o SAA pré-agendar a alocação de uma sala, em um certo horário para uma devida disciplina, monitoria, projeto e alguns eventos. |
+| R01RF06 | Confirmar Alocação | Essa funcionalidade permite o administrador confirmar uma solicitação de alocação de sala, feita por um coordenador ou pelo SAA. |
 
 ## 6. Restrições
 
-O sistema será desenvolvido para web na linguagem ruby na plataforma rails que contém o modelo arquitetural MVC, dessa forma o sistema só funcionará com a utilização de uma conexão de rede e mantido em um servidor.Toda sua documentação relacionada será  escrita na língua portuguesa, isso restringe o entendimento do projeto somente para pessoas com conhecimentos básicos da língua. Além disso a utilização do sistema é restrito somente aos coordenadores de curso da universidade  de brasília - UnB e membros de sua prefeitura.
+O sistema só funcionará com uma conexão de rede de internet e mantido em um servidor Rails. Além disso a utilização do sistema é restrito somente aos coordenadores de cada curso e membros de sua prefeitura da Universidade  de Brasília - UnB. A documentação do sistema será  escrita em sua maioria na língua portuguesa, assim restringindo o entendimento da documentação só para pessoas com conhecimento na língua.
+
+## 7. Outros Requisitos do Produto
+
+### 7.1 Requisitos do Sistema
+
+O sistema deve estar hospedado em um servidor da mesma linguagem de programação e versão do software e ter acesso a uma rede estável para a conexão com os usuários. Para acessar a página do servidor é necessário o usuário ter um navegador de internet e conexão com a internet.
+
+### 7.2 Requisito de Desempenho
+
+O sistema deve ter o tempo de execução e resposta de acordo com a qualidade da conexão de internet, sendo assim, a velocidade de rede irá impactar diretamente o sistema em todas as suas funcionalidades.
+
+### 7.3 Requisitos de Design
+
+O sistema deve ter um interface organizada e intuitiva suficiente para o uso adequado, tendo também cores indicadoras para diferenciar as distâncias entre salas e ícones para diferenciar cada funcionalidade.
+
+### 7.4 Requisito de Confiabilidade
+
+O sistema deve evitar o choque de horários de uma determinada sala entre disciplinas, tendo como dependência as informações trazidas pela solicitação da alocação de sala.

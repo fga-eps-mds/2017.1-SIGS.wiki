@@ -8,7 +8,7 @@
 |**25/03/17**|  Lucas Andrade       | 0.8  | Revisão geral                                   |
 
 ## 1 Introdução
-O Plano de Gerência de Configuração do XXX apresenta todas as tarefas do Gerenciamento de configuração e mudanças no projeto, para garantir a sua integridade e manter o domínio das mudanças ocorridas durante o desenvolvimento. Neste documento detalha-se toda a infraestrutura utilizada nesse projeto. São definidos itens como: uma padronização para os documentos, uma ferramenta de controle da instalação da aplicação, preparo do ambiente de desenvolvimento de forma otimizada, integração ferramenta de controle de testes e por fim relatar os resultados da implantação da gerência de configuração de software. Para isso, devem ser seguidas diretrizes apresentadas em tópicos pelo plano de gerência.
+O Plano de Gerência de Configuração do SIGS (Sistema Inteligente de Alocação de Salas) apresenta todas as tarefas do Gerenciamento de configuração e mudanças no projeto, para garantir a sua integridade e manter o domínio das mudanças ocorridas durante o desenvolvimento. Neste documento detalha-se toda a infraestrutura utilizada nesse projeto. São definidos itens como: uma padronização para os documentos, uma ferramenta de controle da instalação da aplicação, preparo do ambiente de desenvolvimento de forma otimizada, integração ferramenta de controle de testes e por fim relatar os resultados da implantação da gerência de configuração de software. Para isso, devem ser seguidas diretrizes apresentadas em tópicos pelo plano de gerência.
 
 ### 1.1 Resultados esperados
 Com a implantação deste plano espera-se diminuir as ocorrências de problemas na configuração da aplicação em outros ambientes, além de garantir maior qualidade no desenvolvimento de testes da aplicação, assegurando que as entregas de software aceitas estejam no nível aceitável definido pela equipe de gerência.
@@ -30,9 +30,9 @@ Os únicos artefatos que podem ter abreviação são os `Casos de Uso`. Neste ca
 
 ### 2.2 Localização dos Artefatos
 Todos os artefatos devem estar localizados nesta wiki e dentro de sua categoria. As categorias são:
-* 1 - a definir
-* 2 - a definir
-* 3 - a definir
+* 1 - Gerenciamento de Projeto
+* 2 - Desenvolvimento de Software
+Dentro dos respectivos períodos para entrega de uma versão estável e executável do software, divididas em _Release_ 1 e _Release_ 2.
 
 ### 2.3 Versão dos Artefatos
 O versionamento dos artefatos será feito por tabela de Histórico de Versão no próprio documento e também pelo próprio Serviço de _Web Hosting_ Compartilhado Github,onde cada alteração deve ser feita diretamente no artefato na wiki. 
@@ -95,6 +95,7 @@ A tabela abaixo descreve as ferramentas que serão utilizadas no desenvolvimento
 |Git          | Controle de Versão                                                                   |
 |Github       | Serviço Web Hosting Compartilhado                                                    |
 |Heroku       | Deploy contínuo                                                                      |
+
 ### 6.1 TravisCI
 O Travis CI proporciona um ambiente de build padrão e um conjunto padrão de etapas para cada linguagem de programação. É possível personalizar qualquer passo neste processo através do arquivo '''.travis.yml'''. O Travis CI usa o arquivo .travis.yml na raiz do repositório para tomar conhecimento sobre o projeto e como  a build deve ser executada. O travis.yml pode ser escrito de forma minimalista ou detalhado. Alguns exemplos de que tipo de informação o arquivo .travis.yml pode ter:
 * Que linguagem de programação o projeto usa;

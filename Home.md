@@ -1,4 +1,5 @@
-Bem vindo à Wiki do Projeto XXX!
+# Bem vindo à Wiki do Projeto SIGS!
+(Sistema Inteligente de Gerenciamento de Salas)
 
 ## Equipe GPP
 
