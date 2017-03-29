@@ -31,7 +31,7 @@ O processo abaixo fornece uma visão de como será feito o processo de aquisiç�
 
 ![Processo de Aquisição](https://raw.githubusercontent.com/wiki/fga-gpp-mds/Grupo---7-GPP-MDS/images/processo_aquisicao.png)
 
-[Processo de Aquisição](https://raw.githubusercontent.com/wiki/fga-gpp-mds/Grupo---7-GPP-MDS/images/processo_aquisicao.png)
+[Clique aqui para ampliar a imagem](https://raw.githubusercontent.com/wiki/fga-gpp-mds/Grupo---7-GPP-MDS/images/processo_aquisicao.png)
 
 
 ## 3. Descrição das atividades do processo
