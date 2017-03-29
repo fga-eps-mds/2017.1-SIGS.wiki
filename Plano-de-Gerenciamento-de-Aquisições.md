@@ -14,7 +14,7 @@
 [2. Processo de aquisição](#2-Processo-de-aquisição)   
 [3. Descrição das atividades do processo](#3-Descrição-das-atividades-do-processo)   
 [4. Critérios de avaliação das atividades](#4-critérios-de-avaliação-das-atividades)   
-[5. Gerenciamento de mudanças](#5-Gerenciamento-de-mudanças)   
+[5. Gerenciamento de mudanças](#5-Gerenciamento-de-mudancas)   
 [6. Observações importantes](#6-observações-importantes)   
 [7. Referências Bibliográficas](#7-referencias-bibliograficas)
 
@@ -36,39 +36,42 @@ O processo abaixo fornece uma visão de como será feito o processo de aquisiç�
 
 ## 3. Descrição das atividades do processo
 
-*<b>solicitar aquisição</b>: Esta atividade consiste em formalizar a solicitação de aquisição do bem e/ou serviço por um membro do projeto. 
+<b>solicitar aquisição</b>: Esta atividade consiste em formalizar a solicitação de aquisição do bem e/ou serviço por um membro do projeto. 
 
-*<b>Verificar necessidade aquisição</b>: Esta faz-se necessária para averiguar se o produto e/ou serviço são realmente necessários para auxiliar no desenvolvimento do projeto aqui descrito.
+<b>Verificar necessidade aquisição</b>: Esta faz-se necessária para averiguar se o produto e/ou serviço são realmente necessários para auxiliar no desenvolvimento do projeto aqui descrito.
 
-*<b>Avaliar viabilidade financeira</b>: Esta atividade consiste em avaliar o impacto financeiro que a aquisição terá no projeto e determinar a viabilidade da mesma. Esta atividade é de responsabilidade da equipe de gerência de projeto.
+<b>Avaliar viabilidade financeira</b>: Esta atividade consiste em avaliar o impacto financeiro que a aquisição terá no projeto e determinar a viabilidade da mesma. Esta atividade é de responsabilidade da equipe de gerência de projeto.
 
-*<b>Indicar outro produto viável</b>: Esta atividade se faz necessária nos casos onde a viabilidade do produto solicitado não esteja dentro do orçamento e/ou não se dispõe-se de recursos financeiros suficientes para aquisição do mesmo no momento, assim um outro produto poderá ser adquirido para suprir a necessidade. Esta atividade é de responsabilidade da equipe de projeto. 
+<b>Indicar outro produto viável</b>: Esta atividade se faz necessária nos casos onde a viabilidade do produto solicitado não esteja dentro do orçamento e/ou não se dispõe-se de recursos financeiros suficientes para aquisição do mesmo no momento, assim um outro produto poderá ser adquirido para suprir a necessidade. Esta atividade é de responsabilidade da equipe de projeto. 
 
-*<b>Avaliar qualificações dos fornecedores</b>: Esta atividade consiste em avaliar as qualificações dos fornecedores para determinar quais estarão aptos a fornecer os bens e/ou serviços solicitados. Os critérios de avaliação estão descritos na seção 4 deste plano.
+<b>Avaliar qualificações dos fornecedores</b>: Esta atividade consiste em avaliar as qualificações dos fornecedores para determinar quais estarão aptos a fornecer os bens e/ou serviços solicitados. Os critérios de avaliação estão descritos na seção 4 deste plano.
 
-*<b>Arquivar Solicitação</b>: Esta atividade consiste em arquivar a solicitação em casos onde não será possível realizar a aquisição do bem e/ou serviço solicitado.
+<b>Arquivar Solicitação</b>: Esta atividade consiste em arquivar a solicitação em casos onde não será possível realizar a aquisição do bem e/ou serviço solicitado.
 
-*<b>Realizar aquisição</b>: Nesta atividade o bem e/ou serviço é adquirido junto ao fornecedor mais bem qualificado seguindo os critérios estabelecidos no tópico quatro deste manual onde se estabelecem os critérios de avaliação das qualificações dos fornecedores.
+<b>Realizar aquisição</b>: Nesta atividade o bem e/ou serviço é adquirido junto ao fornecedor mais bem qualificado seguindo os critérios estabelecidos no tópico quatro deste manual onde se estabelecem os critérios de avaliação das qualificações dos fornecedores.
 
-*<b>Atualizar planilha de custos</b>: Nesta atividade a planilha de custos do projeto será atualizada acrescentando os gastos oriundos da aquisição.
+<b>Atualizar planilha de custos</b>: Nesta atividade a planilha de custos do projeto será atualizada acrescentando os gastos oriundos da aquisição.
 
 
 ## 4. Critérios de avaliação das atividades
 ### 4.1 critérios de viabilidade financeira
-    A viabilidade financeira é estabelecida em concordância com as regras estabelecidas a seguir.
+
+A viabilidade financeira é estabelecida em concordância com as regras estabelecidas a seguir.
 
 	-Disponibilidade de capital para a gerência de aquisições
 	-Não comprometimento de todos os recursos financeiros existentes
 	-Impacto no custo do projeto
 
 ### 4.2 Critérios de qualificação dos fornecedores
-    Levando em consideração a ISO 9001:2000 onde deve-se considerar os fornecedores cujas suas    capacidades em fornecer produtos e/ou serviços de acordo com a solicitação realizada levando em conta:
+
+Levando em consideração a ISO 9001:2000 onde deve-se considerar os fornecedores cujas suas    capacidades em fornecer produtos e/ou serviços de acordo com a solicitação realizada levando em conta:
     
 		-Reputação do fornecedor;
 		-Principais clientes;
 		-Preços;
 		-Qualidade do bem ou serviço oferecido;
 		-Tempo de entrega.
+
 ## 5. Gerenciamento de mudanças
 Quando uma possível mudança for identificada, será determinada a que parte interessada do projeto é responsável por ela, para que a mesma faça uma análise referente ao impacto que esta mudança terá sobre o projeto e o motivo que a gerou, depois será feito uma análise de viabilidade da aquisição e caso a mesma seja viavel, será feito uma reavaliação do orçamento e dos custos para determinar se ela será aplicada ou não. 
 
