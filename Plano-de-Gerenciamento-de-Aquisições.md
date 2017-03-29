@@ -14,7 +14,7 @@
 [2. Processo de aquisição](#2-Processo-de-aquisição)   
 [3. Descrição das atividades do processo](#3-Descrição-das-atividades-do-processo)   
 [4. Critérios de avaliação das atividades](#4-critérios-de-avaliação-das-atividades)   
-[5. Gerenciamento de mudanças](#5-Gerenciamento-de-mudancas)   
+[5. Gerenciamento de mudanças](#5-gerenciamento-de-mudancas)   
 [6. Observações importantes](#6-observações-importantes)   
 [7. Referências Bibliográficas](#7-referencias-bibliograficas)
 
@@ -78,6 +78,6 @@ Quando uma possível mudança for identificada, será determinada a que parte in
 ## 6. Observações importantes
 Todos os bens e/ou serviços adquiridos antes da criação deste plano não seguem nenhum critério de aquisição, pois foram adquiridos antes da criação deste.
 
-## 6. Referências Bibliográficas
+## 7. Referências Bibliográficas
 
 *PMI. Um guia do conhecimento em gerenciamento de projetos. Guia PMBOK 5a. ed. - EUA: Project Management Institute, 2013.
