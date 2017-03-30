@@ -4,7 +4,7 @@
 |:---------:|:------:|:-------------:|:-------:|
 |24/03/2017 |  0.1   | Introdução    | Vinicius Carvalho |
 |26/03/2017 |  0.2   | Gerenciamento de Qualidade    | Vinicius Carvalho |
-
+|30/03/2017 |  0.3   | Elaboração dos processos de qualidade dos artefatos e código| Caio Nunes |
 -----
 
 [1. Introdução](#1-introdução)  
@@ -35,8 +35,25 @@ O Plano de gerenciamento da qualidade define requisitos e padrões da qualidade 
 Gerenciar a qualidade do projeto requer um plano de qualidade aprovado englobando os principais processos de qualidade definidos abaixo. O plano de qualidade é desenvolvido e aprovado durante a fase de planejamento do projeto para confirmar requisitos e padrões da qualidade aplicáveis ao projeto e as suas entregas e gerenciar os processos de projeto aprovados.
 
 #### 2.1 Qualidade dos artefatos
+![Processo de qualidade dos artefatos](images/QualidadeArtefatos.png "Processo de Qualidade dos Artefatos")
+
+* __Elaborar artefato :__ Essa atividade consiste no desenvolvimento de um novo artefato a ser elaborado ou refatorado/refeito, de acordo com a necessidade, sendo efetuada pela equipe de desenvolvimento ou pelos gestores.
+
+* __Revisar artefato :__ Essa atividade consiste na revisão do artefato gerado, pela equipe de gestão.
+
+* __Validar com Stakeholder :__ Essa atividade consiste na validação do artefato com os stakeholders, para identificar se existem inconsistências e problemas em relação ao artefato.
+
 
 #### 2.2 Qualidade do código
+![Processo de qualidade do Código](images/QualidadeCodigo.png "Processo de Qualidade dos Artefatos")
+
+* __Coleta das métricas :__ Essa atividade consiste na coleta das métricas do código produzido, através das ferramentas definidas neste plano.
+
+* __Elaborar relatório de coleta :__ Essa atividade consiste na análise das métricas coletadas e elaboração de um relatório referente a esta análise.
+
+* __Analisar relatório :__ Essa atividade consiste na análise do relatório elaborado para enfatizar os pontos de melhoria do código.
+
+* __Definir atividades de refatoração e propor melhorias :__ Essa atividade consiste na definição das atividades de refatoração dos pontos identificados no relatório, e proposta de melhorias para impedir novos erros.
 
 #### 2.3 Garantia de qualidade do projeto
 A cada ciclo concluído do projeto serão observados as lições aprendidas e o valor que cada processo agregou na qualidade das entregas e na melhoria dos indicadores monitorados. Os processos serão revisitados e monitorados a fim de garantir sua eficiência e evitar desvios das metas estipuladas. Para isto, o processo de melhoria contínua baseia-se o ciclo PDCA (Plan-Do-Check-Act).
