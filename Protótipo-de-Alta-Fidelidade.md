@@ -12,7 +12,7 @@ O protótipo foi desenvolvido utilizando da ferramenta Marvelapp. E econtrase di
 ## 3. Protótipos
 
 ### 3.1 Página Inicial
-
+![Home](https://raw.githubusercontent.com/wiki/fga-gpp-mds/Grupo---7-GPP-MDS/images/index.png)
 
 ### 3.2 Página de Cadastro
 ![Sing Up](https://raw.githubusercontent.com/wiki/fga-gpp-mds/Grupo---7-GPP-MDS/images/singup.png)
@@ -31,3 +31,4 @@ O protótipo foi desenvolvido utilizando da ferramenta Marvelapp. E econtrase di
 
 
 ### 3.6 Página de exibição da Sala
+![Sala](https://raw.githubusercontent.com/wiki/fga-gpp-mds/Grupo---7-GPP-MDS/images/sala.png)
