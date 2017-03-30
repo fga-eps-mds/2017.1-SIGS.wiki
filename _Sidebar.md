@@ -18,4 +18,4 @@
 #### Desenvolvimento do _Software_
 * [Documento de Visão](https://github.com/fga-gpp-mds/Grupo---7-GPP-MDS/wiki/Documento-de-Vis%C3%A3o)
 * [Documento de Arquitetura](https://github.com/fga-gpp-mds/Grupo---7-GPP-MDS/wiki/Documento-de-Arquitetura)
-
+* [Protótipo de Alta Fidelidade](https://github.com/fga-gpp-mds/Grupo---7-GPP-MDS/wiki/Protótipo-de-Alta-Fidelidade)
