@@ -73,10 +73,10 @@ Realizar as 4 funções de gerenciamento de conta do usuário, sendo elas, cadas
 | Nome completo | String (100 caracteres)         | Sim             | Não   |
 | Senha         | Password (de 6 a 20 caracteres) | Sim             | Não   |
 
-[RN1] A senha deve conter no mínimo uma letra maiúscula, deve conter letras e números e não pode conter caracteres especiais (*$#@). 
-[RN2] O nome deve conter no mínimo 3 caracteres.
-[RN3] O CPF deve conter exatamente 11 caracteres.
-[RN4] O email deve conter no mínimo 10 caracteres. 
+* [RN1] A senha deve conter no mínimo uma letra maiúscula, deve conter letras e números e não pode conter caracteres especiais (*$#@). 
+* [RN2] O nome deve conter no mínimo 3 caracteres.
+* [RN3] O CPF deve conter exatamente 11 caracteres.
+* [RN4] O email deve conter no mínimo 10 caracteres. 
 
 ## Fluxo Principal:
 
@@ -184,7 +184,6 @@ Realizar as 4 funções de gerenciamento de conta do usuário, sendo elas, cadas
 | 30/03/2017 | 1.0    | Revisão                                    | Ateldy Brasil   |
 
 ## Descrição:
-
 	Essa especificação de caso de uso trata sobre a ação de logar em uma sessão no sistema. Para utilizar o sistema os usuários deverão efetuar o login no mesmo, ou seja, os usuários devem se identificar com o seu nome de usuário e senha previamente cadastrados. Dessa forma o sistema valida a autenticação do usuário.
 	Os usuários, previamente cadastrados, devem acessar o sistema pelo endereço eletrônico (url) em um navegador de um computador com acesso à internet. Então os usuários devem identificar a área de login no sistema e preencher os campos nome de usuário e senha corretamente para que possam logar no sistema. Após ocorrer a verificação pelo sistema dos dados informados pelo usuário e, estando correta as informações, o usuário é logado no sistema sendo encaminhado para a tela principal do mesmo onde uma mensagem de boas-vindas é exibida. É possível também acessar a área restrita de visualização de salas.
 
@@ -195,11 +194,9 @@ Realizar as 4 funções de gerenciamento de conta do usuário, sendo elas, cadas
 * Secretaria de Prefeitura
 
 ## Precondição:
-
 	Acessar o sistema por um navegador web de um computador com acesso a internet. Para se logar o usuário deverá estar cadastrado no sistema.
 
 ## Pós-Condição:
-
 	Após o usuário informar o Nome de Usuário e Senha corretamente e clicar em enviar, o sistema define o estado do usuário em questão como logado, o que permite o usuário acessar a área restrita de Visualizar Salas para usuários devidamente cadastrados e logados redirecionando o usuário para a tela principal do sistema emitindo uma mensagem de boas-vindas.
 
 ## Regra de Negócio (Campos e Validação):
