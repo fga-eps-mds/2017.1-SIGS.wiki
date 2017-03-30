@@ -9,16 +9,36 @@
 |**29/03/17**|  Bruno Matias Casas | 0.3 | Diagrama de caso de uso |
 |**29/03/17**| Wallacy Braz | 0.3 | MVC no Ruby on Rails |
 |**29/03/17**| Wallacy Braz | 0.4 | Representação da Arquitetura|
+|**29/03/17**|  Bruno Matias Casas | 0.5 | Descrição dos Casos de Uso |
+|**29/03/17**| Wallacy Braz |0.6| Introdução|
 -----
 
-[1. Introdução](#1-introdução)
-[2. Representação da Arquitetura](#2-representação-da-arquitetura)
-[3. Metas e Restrições de Arquitetura](#3-metas-e-restrições-de-arquitetura)
-[4. Visão de Casos de Uso](#4-visão-de-casos-de-uso)
-[5. Visão Lógica](#5-visão-lógica)
+[1. Introdução](#1-introdução)<br>
+[2. Representação da Arquitetura](#2-representação-da-arquitetura)<br>
+[3. Metas e Restrições de Arquitetura](#3-metas-e-restrições-de-arquitetura)<br>
+[4. Visão de Casos de Uso](#4-visão-de-casos-de-uso)<br>
+[5. Visão Lógica](#5-visão-lógica)<br>
 
 -----
+## 1. Introdução
 
+## 1.1   Finalidade
+
+Este documento apresenta uma visão geral abrangente da arquitetura do sistema e utiliza uma série de visões arquiteturais diferentes para ilustrar os diversos aspectos do sistema. Sua intenção é capturar e transmitir as decisões significativas do ponto de vista da arquitetura que foram tomadas em relação ao sistema.
+
+## 1.2   Escopo
+
+O presente documento limita-se a fornecer uma visão estrutural segundo a arquitetura que será utilizada pelo sistema . Nele, poderão ser visualizados os seguintes tipos de visões estruturais: A visão de caso de Uso, de Lógica, de Processo, de Implantação e finalmente de Implementação.  Além disso, buscará descrever as camadas segundo sua contextualização dentro da estrutura arquitetural. 
+
+### 1.3 Definições, Acrônimos e Abreviações
+
+<ul>
+	<li>MVC(Model View Controller): Arquitetura de software utilizado em sistemas que desejam separar a modelagem de dados, interface e processamento de requisições em camadas independentes.</li>
+	<li>SAA(Secretaria de administração acadêmica) : Unidade acadêmica da Universidade de Brasília - UNB, responsável por administrar a admissão de de estudantes.</li>
+	<li>Active View: Biblioteca do framework ruby, responsável por implementar o tratamento de requisições da view</li>
+	<li>Active Controller: Biblioteca do framework ruby que implementa toda a camada Controller.</li>
+	<li>Active Record: Biblioteca do framework ruby on rails que implementa operações da camada Model.</li>
+</ul>
 
 ## 2. Representação da Arquitetura
 
@@ -34,33 +54,61 @@ O referido sistema fará uso do modelo arquitetural MVC. Nele a arquitetura é d
 
 ### 4.1.1 	Coordenador
 
-O Coordenador pode logar no sistema, manter cadastro e solicitar alocações.
+O Coordenador pode manter sessão, manter cadastro e solicitar alocações.
 
 ### 4.1.2 	SAA
 
-O SAA pode logar no sistema, manter cadastro e gerenciar alocações.
+O SAA pode manter sessão, manter cadastro e gerenciar alocações.
 
 ### 4.1.3 	Secretaria de prefeitura
 
-A secretaria pode logar no sistema, manter cadastro, aprovar cadastro e confirmar solicitação
+A secretaria pode manter sessão, manter cadastro, aprovar cadastro, confirmar solicitação, manter sala,manter curso, manter disciplina e manter prédio.
 
-### 4.2    Diagrama de caso de uso
+### 4.2   Diagrama de caso de uso
 
 ![UFSCar_SAS](https://raw.githubusercontent.com/wiki/fga-gpp-mds/Grupo---7-GPP-MDS/images/UseCase_Diagram_3.0.png)
+
+### 4.3  Descrição dos Casos de Uso
+
+<b>UC01 - Manter usuário:</b><br>
+Esse caso de uso permite com que todos os usuários possam se cadastrar, editar, remover e visualizar seus dados.
+<br><b>UC02 - Manter sessão:</b><br>
+Esse caso de uso permite que todos os usuários possam se logar e deslogar do sistema.
+<br><b>UC03 - Visualizar Salas:</b><br>
+Esse caso de uso permite a todos os usuários logados no sistema  visualizarem as  
+salas já alocadas a determinada disciplina e seus horários e dias referentes.
+<br><b>UC04 - Solicitar Alocação:</b><br>
+Esse caso de uso permite o coordenador solicitar disciplinas contendo seus atributos principais a fim de ser organizadas no processamento do software e alocadas parcialmente para serem aprovadas pela secretaria da prefeitura.
+<br><b>UC05 - Confirmar Alocação:</b><br>
+Esse caso de uso permite com que a secretaria da prefeitura possa confirmar um fluxo processado de todas as solicitações dos coordenadores dos cursos.
+<br><b>UC06 - Aprovar cadastro:</b><br>
+Esse caso de uso permite com que a secretaria da prefeitura possa aprovar uma solicitação de cadastro feita por um usuário.
+<br><b>UC07 - Manter disciplina:</b><br>
+Esse caso de uso permite com que a secretaria da prefeitura possa cadastrar, editar, remover e visualizar uma disciplina no sistema.
+<br><b>UC08 - Manter curso:</b><br>
+Esse caso de uso permite com que a secretaria da prefeitura possa cadastrar, editar, remover e visualizar um curso no sistema.
+<br><b>UC09 - Manter prédio:</b><br>
+Esse caso de uso permite com que a secretaria da prefeitura possa cadastrar, editar, remover e visualizar um prédio no sistema.
+<br><b>UC10 - Manter sala:</b><br>
+Esse caso de uso permite com que a secretaria da prefeitura possa cadastrar, editar, remover e visualizar uma sala no sistema.
+<br><b>UC11 - Gerenciar alocações:</b><br>
+Esse caso de uso permite ao usuário desalocar uma sala de uma disciplina,  alocar disciplinas em salas vazias e alterar qualquer instância de alocação.
+
+
 
 ## 5. Visão Lógica
 
 
 ### 5.1 Visão Geral
 
-O padrão arquitetural MVC separa a aplicação em três camadas: Model, View e Controller. Dentro da arquitetura essas camadas são implementadas por meio de três pacotes principais, de mesmo nome. Além destes se encontram pacotes de configurações. Nesta arquitetura, tanto a modelagem de dados, a interação do usuário e o processamento de requisições é designada a cada uma das camadas, Model, View e Controller respectivamente. A justificativa em separar a aplicação entre estes pacotes reside na fácil manutenibilidade, de forma que alterações feitas no layout da aplicação não alteram a modelagem de dados, e vice-versa. 
+O padrão arquitetural MVC separa a aplicação em três camadas: Model, View e Controller. Dentro da arquitetura essas camadas são implementadas por meio de três pacotes principais, de mesmo nome. Além destes se encontram pacotes de configurações. Nesta arquitetura, tanto a modelagem de dados, a interação do usuário e o processamento de requisições é designada a cada uma das camadas, Model, View e Controller respectivamente. A justificativa em separar a aplicação entre estes pacotes reside na fácil manutenibilidade, de forma que alterações feitas no layout da aplicação não alteram a modelagem de dados, e vice-versa.
 A camada Model, o ‘M’ do MVC, fica responsável por realizar a modelagem das entidades às quais o sistema deseja guardar dados. Apesar dela possuir todos os recursos relativos à a manipulação dos dados, ela não tem autonomia para executá-los.
 A View é a camada de interação com o usuário, responsável pela representação visual da Model. O acesso a Model é realizado através da Controller.
-A Controller deve fazer a ligação entre a View e a Model, de maneira que receba as requisições do usuário e relacione a uma Model, retornando os dados à uma View. Ela deve tomar decisões de qual Model usar e quê pedidos foram solicitados a ela. 
+A Controller deve fazer a ligação entre a View e a Model, de maneira que receba as requisições do usuário e relacione a uma Model, retornando os dados à uma View. Ela deve tomar decisões de qual Model usar e quê pedidos foram solicitados a ela.
 
 ### 5.2 MVC no Ruby on Rails
 
-O dado sistema utilizará a arquitetura MVC utilizando o Framework Ruby on Rails. Este framework fornece todas as ferramentas necessárias à produção, manutenção e implementação de uma aplicação web. Ela segue uma hierarquia de pacotes bem determinada e se baseia em três bibliotecas principais: Active Record, Active View e Action Controller. 
+O dado sistema utilizará a arquitetura MVC utilizando o Framework Ruby on Rails. Este framework fornece todas as ferramentas necessárias à produção, manutenção e implementação de uma aplicação web. Ela segue uma hierarquia de pacotes bem determinada e se baseia em três bibliotecas principais: Active Record, Active View e Action Controller.
 
 ### 5.2.1 Estrutura de pacotes - Ruby on Rails
 
@@ -73,6 +121,3 @@ Em uma estrutura comum, os pacotes de uma aplicação Ruby on Rails se comportam
 	<li>db: Pacote que guarda configurações específicas referentes ao banco de dados.</li>
 	<li>log: Arquivos de log.</li>
 <ul/>
-
-
-
