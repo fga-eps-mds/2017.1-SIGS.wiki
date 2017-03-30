@@ -367,15 +367,15 @@ O produto irá sistematizar o processo de alocação de salas referente às disc
 
 <table>
   <tr>
-    <td>**Alto**</td>
+    <td><b>Alto</b></td>
     <td>Requisito fundamental para o sistema.</td>
   </tr>
   <tr>
-    <td>**Intermediário**</td>
+    <td><b>Intermediário</b></td>
     <td>Requisito importante, mas não é fundamental para o funcionamento do sistema.</td>
   </tr>
   <tr>
-    <td>**Baixo**</td>
+    <td><b>Baixo</b></td>
     <td>Requisito não fundamental e pouco usado no sistema.</td>
   </tr>
 </table>
