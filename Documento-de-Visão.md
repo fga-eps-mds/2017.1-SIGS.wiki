@@ -25,13 +25,14 @@
 |**26/03/17**|  Bruno Matias Casas | 0.19  | Revisão das Restrições |
 |**30/03/17**|  Daniel Marques | 1.0  | Adição de Requisitos Não Funcionais |
 |**30/03/17**|  Daniel Marques | 1.1  | Adições em Restrições e correções de markdown em Requisitos Não Funcionais |
+|**30/03/17**|  Daniel Marques | 1.2  | Adição de Requisitos Funcionais |
 -----
 
 [1. Introdução](#1-introdução)   
 [2. Posicionamento](#2-posicionamento)   
 [3. Descrições dos Envolvidos e dos Usuários](#3-descrições-dos-envolvidos-e-dos-usuários)   
 [4. Visão Geral do Produto](#4-visão-geral-do-produto)   
-[5. Recursos do Produto](#5-recursos-do-produto)   
+[5. Requisitos Funcionais](#5-requisitos-funcionais)   
 [6. Restrições](#6-restrições)   
 [7. Requisitos Não Funcionais](#7-requisitos-não-funcionais)
 
@@ -358,20 +359,44 @@ O produto irá sistematizar o processo de alocação de salas referente às disc
 ### 4.2 Resumo dos Recursos
 
 | Código |Recurso | Benefício|
-| ------ |--------|----------|
-| R01 ||Sistematização do processo de alocação de salas.| Agiliza o processo de alocação de salas para disciplinas, um processo que  atualmente é feito de maneira mecânica, com a utilização de ferramentas como planilhas. Além disso, evita choque de horários entre disciplinas, adequação da capacidade das salas e  também grandes distâncias entre disciplinas de um mesmo curso.  |
-| R02 ||Fornecer um panorama da atual situação das salas referentes às suas respectivas alocações.|Permite uma maior organização uma vez que que o sistema garantirá que não haja nenhum tipo de inconsistência em relação às salas e horários.|
+|:------:|--------|----------|
+| R01 | Sistematização do processo de alocação de salas.| Agiliza o processo de alocação de salas para disciplinas, um processo que  atualmente é feito de maneira mecânica, com a utilização de ferramentas como planilhas. Além disso, evita choque de horários entre disciplinas, adequação da capacidade das salas e  também grandes distâncias entre disciplinas de um mesmo curso. |
+| R02 | Fornecer um panorama da atual situação das salas referentes às suas respectivas alocações.|Permite uma maior organização uma vez que que o sistema garantirá que não haja nenhum tipo de inconsistência em relação às salas e horários. |
 
 ## 5. Requisitos Funcionais
 
-| Código | Requisito Funcional | Descrição |
-| ------ | ------------------- | --------- |
-| RF01 | Manter Usuário | Essa funcionalidade permite ao coordenador criar, alterar, remover e visualizar da dados sua conta. |
-| RF02 | Aprovar Cadastro | Essa funcionalidade permite o administrador aprovar o cadastro de cada coordenador que deseja se cadastrar no sistema.|
-| RF03 | Logar no Sistema | Essa funcionalide permite o usuário logar no sistema, com diferentes perfis e permissões. |
-| R01RF04 | Visualizar Sala | Essa funcionalidade permite que um usuário visualize a disponibilidade de todas as salas desejadas.
-| R01RF05 | Solicitar Alocação | Essa funcionalidade permite o coordenador do curso ou o SAA pré-agendar a alocação de uma sala, em um certo horário para uma devida disciplina, monitoria, projeto e alguns eventos. |
-| R01RF06 | Confirmar Alocação | Essa funcionalidade permite o administrador confirmar uma solicitação de alocação de sala, feita por um coordenador ou pelo SAA. |
+<table>
+  <tr>
+    <td>**Alto**</td>
+    <td>Requisito fundamental para o sistema.</td>
+  </tr>
+  <tr>
+    <td>**Intermediário**</td>
+    <td>Requisito importante, mas não é fundamental para o funcionamento do sistema.</td>
+  </tr>
+  <tr>
+    <td>**Baixo**</td>
+    <td>Requisito não fundamental e pouco usado no sistema.</td>
+  </tr>
+</table>
+
+| Código | Requisito Funcional | Depende | Descrição |
+|:------:| ------------------- |:-------:| --------- |
+| RF01 | O sistema deve permitir o usuário se cadastrar. |  | Alta |
+| RF02 | O sistema deve permitir o usuário logar-se, com diferentes perfis e permissões. | RF01 | Alta |
+| RF03 | O sistema deve permitir o usuário alterar seus dados da conta. | RF02 | Alta |
+| RF04 | O sistema deve permitir o usuário remover sua conta. | RF02 | Alta |
+| RF05 | O sistema deve permitir o usuário visualizar seus dados da conta. | RF02 | Alta |
+| RF06 | O sistema deve permitir o usuário visualizar a disponibilidade de todas as salas. | RF02 | Alta |
+| RF07 | O sistema deve permitir o usuário coordenador solicitar a alocação de sala em um determinado horário para uma certa disciplina. | RF02 | Alta |
+| RF08 | O sistema deve permitir o administrador confirmar a solicitação de alocação de sala feita pelo usuário coordenador. | RF07 | Alta |
+| RF09 | O sistema deve processar as solicitações de alocação de sala e propor a melhor sala para essa solicitação. | RF07 | Alta |
+| RF10 | O sistema deve evitar o choque de horários numa sala entre as disciplinas. | RF09 | Alta |
+| RF11 | O sistema deve permitir o administrador aprovar o cadastro do usuário Coordenador ou SAA. | RF02 | Alta |
+| RF12 | O sistema deve permitir o administrador adicionar, alterar, visualizar e excluir curso. | RF02 | Alta |
+| RF13 | O sistema deve permitir o administrador adicionar, alterar, visualizar e excluir disciplina de um curso. | RF10 | Alta |
+| RF14 | O sistema deve permitir o administrador adicionar, alterar, visualizar e excluir prédio. | RF02 | Alta |
+| RF15 | O sistema deve permitir o administrador adicionar, alterar, visualizar e excluir sala. | RF14 | Alta |
 
 ## 6. Restrições
 
