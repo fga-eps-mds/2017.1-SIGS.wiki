@@ -23,6 +23,8 @@
 |**26/03/17**|  Daniel Marques | 0.17  | Revisão de Recursos do Produto e Restrições |
 |**26/03/17**|  Daniel Marques | 0.18  | Adição de Outros Requisitos do Produto |
 |**26/03/17**|  Bruno Matias Casas | 0.19  | Revisão das Restrições |
+|**30/03/17**|  Daniel Marques | 1.0  | Adição de Requisitos Não Funcionais |
+|**30/03/17**|  Daniel Marques | 1.1  | Adições em Restrições e correções de markdown em Requisitos Não Funcionais |
 -----
 
 [1. Introdução](#1-introdução)   
@@ -31,7 +33,7 @@
 [4. Visão Geral do Produto](#4-visão-geral-do-produto)   
 [5. Recursos do Produto](#5-recursos-do-produto)   
 [6. Restrições](#6-restrições)   
-[7. Outros Requisitos do Produto](#6-outros-requisitos-do-produto)
+[7. Requisitos Não Funcionais](#7-requisitos-não-funcionais)
 
 -----
 ## 1. Introdução
@@ -373,22 +375,53 @@ O produto irá sistematizar o processo de alocação de salas referente às disc
 
 ## 6. Restrições
 
-O sistema só funcionará com uma conexão de rede de internet e mantido em um servidor Rails. Além disso a utilização do sistema é restrito somente aos coordenadores de cada curso e membros de sua prefeitura da Universidade  de Brasília - UnB. A documentação do sistema será  escrita em sua maioria na língua portuguesa, assim restringindo o entendimento da documentação só para pessoas com conhecimento na língua.
+* O cadastro do usuário coordenador ou SAA deve ser aprovada pelo administrador.
 
-## 7. Outros Requisitos do Produto
+* A alocação de sala feita pelo coordenador deve ser aprovada pelo administrador.
 
-### 7.1 Requisitos do Sistema
+* O sistema só funcionará com uma conexão de rede de internet e mantido em um servidor Rails.
 
-O sistema deve estar hospedado em um servidor da mesma linguagem de programação e versão do software e ter acesso a uma rede estável para a conexão com os usuários. Para acessar a página do servidor é necessário o usuário ter um navegador de internet e conexão com a internet.
+* A parte funcional designada a alocação de sala  é restrito aos coordenadores de cada curso, membros da prefeitura da Universidade de Brasília - UnB e da secretaria da mesma.
+
+* A documentação do sistema será escrita em sua maioria na língua portuguesa, assim restringindo o entendimento da documentação só para pessoas com conhecimento na língua.
+
+
+## 7. Requisitos Não Funcionais
+
+### 7.1 Requisito do Sistema
+
+* O sistema deve estar hospedado em um servidor da mesma linguagem de programação e versão do software, e também ter acesso a uma rede estável para a conexão com os usuários.
+
+* Para acessar a página do servidor é necessário o usuário ter um navegador de internet e conexão com a internet.
 
 ### 7.2 Requisito de Desempenho
 
-O sistema deve ter o tempo de execução e resposta de acordo com a qualidade da conexão de internet, sendo assim, a velocidade de rede irá impactar diretamente o sistema em todas as suas funcionalidades.
+* O sistema deve ter o tempo de execução e resposta de acordo com a qualidade da conexão de internet, sendo assim, a velocidade de rede irá impactar diretamente o sistema em todas as suas funcionalidades.
 
-### 7.3 Requisitos de Design
+### 7.3 Requisito de Design
 
-O sistema deve ter um interface organizada e intuitiva suficiente para o uso adequado, tendo também cores indicadoras para diferenciar as distâncias entre salas e ícones para diferenciar cada funcionalidade.
+* O sistema deve ter uma interface organizada e intuitiva suficiente para o uso adequado, tendo também cores indicadoras para diferenciar as distâncias entre salas e ícones para diferenciar cada funcionalidade.
 
 ### 7.4 Requisito de Confiabilidade
 
-O sistema deve evitar o choque de horários de uma determinada sala entre disciplinas, tendo como dependência as informações trazidas pela solicitação da alocação de sala.
+* O sistema deve evitar o choque de horários de uma determinada sala entre disciplinas, tendo como dependência as informações trazidas pela solicitação da alocação de sala.
+
+### 7.5 Requisito de Arquitetura
+
+* O sistema deve seguir a arquitetura MVC (Model View Controller) do Ruby on Rails.
+
+### 7.6 Requisito de Usabilidade
+
+* O sistema deve ser responsivo com a interação com o usuário, principalmente na parte de formulário e validações, exibindo mensagens de instruções para as devidas correções e preenchimentos.
+
+### 7.7 Requisito de Suportabilidade
+
+* O sistema deve ser compatível com as versões de navegadores Google Chrome, Mozilla Firefox e Internet Explorer que são compatíveis com HTML5, CSS3 e JavaScript.
+
+### 7.8 Requisito de Segurança
+
+* Apenas o administrador poderá aprovar o cadastro dos usuários do tipo coordenador, SAA e também do administrador, e assim como confirmar as solicitações de alocação de salas feitas pelo coordenador.
+
+* Apenas o usuário de perfil coordenador poderá solicitar alocação de sala no sistema.
+
+* Apenas o usuário do tipo SAA  poderá alocar salas durante o semestre para outros eventos que ocorrerão.
