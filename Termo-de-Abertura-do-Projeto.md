@@ -6,6 +6,7 @@
 |**21/03/17**| João Paulo Busche    | 0.2  | Adição da Introdução, Riscos, Cronograma e Restrições|
 |**25/03/17**| João Paulo Busche    | 0.3  | Adição da Descrição, Justificativa, Objetivos e Orçamento|
 |**25/03/17**| João Paulo Busche    | 1.0 | Finalização do Termo de Abertura|
+|**25/03/17**| Lucas Andrade        | 1.2 | Revisão Geral |
 
 ## Sumário
 
@@ -23,20 +24,22 @@
 Este documento tem como objetivo delimitar e formalizar o projeto de SIGS (Sistema Inteligente de Gestão de Salas). As informações contidas neste documento propicia uma visão resumida dos riscos, limites e recursos, como também estudar a viabilidade do projeto.
 
 ## 2. Descrição do Projeto
-O SIGS é um projeto que é um _website_ para UnB (Universidade de Brasília). O projeto consiste em uma aplicação _web_, que tem finalidade facilitar e automatizar o sistema de alocação de salas da universidade pelos coordenadores, docentes e demais interessados.
+O SIGS é um projeto que é um _website_ para UnB (Universidade de Brasília). O projeto consiste em uma aplicação _web_, que tem finalidade facilitar e automatizar o sistema de alocação de salas da universidade pelos funcionários da prefeitura, coordenadores e demais interessados.
 
 ## 3. Justificativa e Objetivos do Projeto
-A alocação de salas da UnB nos dias atuais possui muitos problemas, um deles e que toda a alocação é feita manualmente, como também a distância entre as salas de disciplinas de um mesmo curso.
+A alocação de salas da UnB nos dias atuais possui muitos problemas, um deles e que toda a alocação é feita manualmente resultado em muitas salas vazias, professores alocados na mesma sala no mesmo horário. Além disso o atual método de alocação de salas não considera a distância que os alunos vão percorrer entre um horário e outro, gerando transtornos muitas vezes desnecessários
 
 Para resolução deste problemas o projeto tem como objetivo: facilitar o processo de reivindicação de espaços internos na Universidade, reduzir a carga de trabalho manual atualmente realizada nesse processo e otimizar o uso da infraestrutura interna da Universidade.
 
 ## 4. Requisitos de Alto Nível
-O SIGS será uma aplicação _web_, com finalidade de facilitar a alocação de sala na UnB. Dado as necessidades do projeto o _software_ deverá fazer a pré-alocoção pela parte dos coordenadores, após feita essa pré-alocação o sistema deverá alocacar as salas automaticamente de acordo com os críterios estabelecidos.
+O SIGS será uma aplicação _web_, com finalidade de facilitar a alocação de sala na UnB. Dado as necessidades do projeto o _software_ deverá fazer a pré-alocoção pela parte dos coordenadores, após feita essa pré-alocação os funcionários da prefeitura(responsáveis pela alocação) devem confirmar a pré-alocação dos coordenadores e então o sistema deverá alocacar as salas automaticamente de acordo com os críterios estabelecidos.
 
 ## 5. Riscos de Alto Nível
-Os principais riscos do projeto envolve principalmente recursos e capacitação da equipe. Pelo fato do projeto estar envolvido num contexto de duas disciplinas, um dos maiores riscos é a possibilidade de algum membro do grupo desistir de alguma das disciplinas. Outro risco notável relacionado a disciplina é a possibilidade do _software_ não ser entrego, pelo fato da data de entrega ser fixa, sem possibilidade de alteração.
+Os principais riscos do projeto envolve principalmente recursos e capacitação da equipe. Pelo fato do projeto estar envolvido num contexto de duas disciplinas, um dos maiores riscos é a possibilidade de algum membro do grupo desistir de alguma das disciplinas. Nesse contexto a equipe de gerenciamento deve reformular o cronograma e a distribuição das atividades.
 
-Outro risco notável é a possibilidade da comunicação entre a equipe não ser muito eficiente, isto ocorrer pelo fato da equipe ser considerada grande. Outro risco é o fato de certa tecnologias que serão utilizadas no desenvolvimento do _software_ não ser dominadas pelos membros da equipe, gerando dificuldades na construção do mesmo.
+Temos também a possibilidade da comunicação entre a equipe não ser muito eficiente pelo fato da equipe ser considerada grande. Nesse caso cabe a equipe de gerência escolher outro meio de comunicação, que englobe o maior número de membros da equipe
+
+Outro risco é o fato de certa tecnologias que serão utilizadas no desenvolvimento do _software_ não ser dominadas pelos membros da equipe, gerando dificuldades na construção do mesmo. Caso isso aconteça a equipe de gerenciamento deve realziar mais treinamentos com a equipe de desenvolvimento.
 
 ## 6. Resumo do Cronograma
 O cronograma do projeto coincide com o da disciplina de _Gerência de Projetos e Portfólios de Software_. Dessa maneira tem seu início no dia 14 de março e fim no dia 30 de junho, quando se apresenta e entrega o produto derivado do projeto realizado. Entretanto, no dia 21 de abril, devido aos requisitos da disciplina é apresentado uma versão funcional da aplicação. Assim, o cronograma pode ser dividido em dois períodos: o primeiro de 40 dias em que se estabelece uma visão tradicional sobre as atividades às serem realizadas, e o segundo de 64 dias em que se adota uma perspectiva ágil no desenvolver do projeto, totalizando 104 dias de projeto.
