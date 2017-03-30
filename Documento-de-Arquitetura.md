@@ -12,11 +12,11 @@
 |**29/03/17**|  Bruno Matias Casas | 0.5 | Descrição dos Casos de Uso |
 -----
 
-[1. Introdução](#1-introdução)
-[2. Representação da Arquitetura](#2-representação-da-arquitetura)
-[3. Metas e Restrições de Arquitetura](#3-metas-e-restrições-de-arquitetura)
-[4. Visão de Casos de Uso](#4-visão-de-casos-de-uso)
-[5. Visão Lógica](#5-visão-lógica)
+[1. Introdução](#1-introdução)<br>
+[2. Representação da Arquitetura](#2-representação-da-arquitetura)<br>
+[3. Metas e Restrições de Arquitetura](#3-metas-e-restrições-de-arquitetura)<br>
+[4. Visão de Casos de Uso](#4-visão-de-casos-de-uso)<br>
+[5. Visão Lógica](#5-visão-lógica)<br>
 
 -----
 
@@ -43,7 +43,7 @@ O SAA pode logar no sistema, manter cadastro e gerenciar alocações.
 
 ### 4.1.3 	Secretaria de prefeitura
 
-A secretaria pode logar no sistema, manter cadastro, aprovar cadastro e confirmar solicitação
+A secretaria pode logar no sistema, manter cadastro, aprovar cadastro, confirmar solicitação, manter sala,manter curso, manter disciplina e manter predio.
 
 ### 4.2   Diagrama de caso de uso
 
@@ -53,26 +53,26 @@ A secretaria pode logar no sistema, manter cadastro, aprovar cadastro e confirma
 
 <b>UC01 - Manter usuário:</b><br>
 Esse caso de uso permite com que todos os usuários possam se cadastrar, editar, remover e visualizar seus dados.
-<b>UC02 - Manter sessão:</b><br>
+<br><b>UC02 - Manter sessão:</b><br>
 Esse caso de uso permite que todos os usuários possam se logar e deslogar do sistema.
-<b>UC03 - Visualizar Salas:</b><br>
+<br><b>UC03 - Visualizar Salas:</b><br>
 Esse caso de uso permite a todos os usuários logados no sistema  visualizarem as  
 salas já alocadas a determinada disciplina e seus horários e dias referentes.
-<b>UC04 - Solicitar Alocação:</b><br>
+<br><b>UC04 - Solicitar Alocação:</b><br>
 Esse caso de uso permite o coordenador solicitar disciplinas contendo seus atributos principais a fim de ser organizadas no processamento do software e alocadas parcialmente para serem aprovadas pela secretaria da prefeitura.
-<b>UC05 - Confirmar Alocação:</b><br>
+<br><b>UC05 - Confirmar Alocação:</b><br>
 Esse caso de uso permite com que a secretaria da prefeitura possa confirmar um fluxo processado de todas as solicitações dos coordenadores dos cursos.
-<b>UC06 - Aprovar cadastro:</b><br>
+<br><b>UC06 - Aprovar cadastro:</b><br>
 Esse caso de uso permite com que a secretaria da prefeitura possa aprovar uma solicitação de cadastro feita por um usuário.
-<b>UC07 - Manter disciplina:</b><br>
+<br><b>UC07 - Manter disciplina:</b><br>
 Esse caso de uso permite com que a secretaria da prefeitura possa cadastrar, editar, remover e visualizar uma disciplina no sistema.
-<b>UC08 - Manter curso:</b><br>
+<br><b>UC08 - Manter curso:</b><br>
 Esse caso de uso permite com que a secretaria da prefeitura possa cadastrar, editar, remover e visualizar um curso no sistema.
-<b>UC09 - Manter prédio:</b><br>
+<br><b>UC09 - Manter prédio:</b><br>
 Esse caso de uso permite com que a secretaria da prefeitura possa cadastrar, editar, remover e visualizar um prédio no sistema.
-<b>UC10 - Manter sala:</b><br>
+<br><b>UC10 - Manter sala:</b><br>
 Esse caso de uso permite com que a secretaria da prefeitura possa cadastrar, editar, remover e visualizar uma sala no sistema.
-<b>UC11 - Gerenciar alocações:</b><br>
+<br><b>UC11 - Gerenciar alocações:</b><br>
 Esse caso de uso permite ao usuário desalocar uma sala de uma disciplina,  alocar disciplinas em salas vazias e alterar qualquer instância de alocação.
 
 
