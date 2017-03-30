@@ -17,7 +17,7 @@
 Este documento tem como objetivo demonstrar como será o gerenciamento dos custos do projeto Sistema Inteligente de Alocação de Sala (SIGS). Os topicos desse documento será artefatos necessários, estimativas de custos, controle de custos e regras de medição.
 
 ## 2. Artefatos Necessários
-As estimativas e controle dos custos terão a EAP, o escopo e o cronograma. Este artefatos, produzidos previamente, serão necessários para estimar e comparar estimativas com os resultados obtidos, gerando consistência  nessas atividades.
+As estimativas e controle dos custos terão como base a EAP, o escopo e o cronograma. Este artefatos, produzidos previamente, serão necessários para estimar e comparar estimativas com os resultados obtidos, gerando consistência  nessas atividades.
 
 ## 3. Estimativas de Custos
 
