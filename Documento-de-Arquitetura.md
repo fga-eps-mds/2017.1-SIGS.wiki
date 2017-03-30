@@ -22,15 +22,15 @@
 -----
 ## 1. Introdução
 
-##1.1   Finalidade
+## 1.1   Finalidade
 
 Este documento apresenta uma visão geral abrangente da arquitetura do sistema e utiliza uma série de visões arquiteturais diferentes para ilustrar os diversos aspectos do sistema. Sua intenção é capturar e transmitir as decisões significativas do ponto de vista da arquitetura que foram tomadas em relação ao sistema.
 
-##1.2   Escopo
+## 1.2   Escopo
 
 O presente documento limita-se a fornecer uma visão estrutural segundo a arquitetura que será utilizada pelo sistema . Nele, poderão ser visualizados os seguintes tipos de visões estruturais: A visão de caso de Uso, de Lógica, de Processo, de Implantação e finalmente de Implementação.  Além disso, buscará descrever as camadas segundo sua contextualização dentro da estrutura arquitetural. 
 
-###1.3 Definições, Acrônimos e Abreviações
+### 1.3 Definições, Acrônimos e Abreviações
 
 <ul>
 
