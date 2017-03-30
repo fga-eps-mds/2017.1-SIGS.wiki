@@ -9,6 +9,7 @@
 |**29/03/17**|  Bruno Matias Casas | 0.3 | Diagrama de caso de uso |
 |**29/03/17**| Wallacy Braz | 0.3 | MVC no Ruby on Rails |
 |**29/03/17**| Wallacy Braz | 0.4 | Representação da Arquitetura|
+|**29/03/17**|  Bruno Matias Casas | 0.5 | Descrição dos Casos de Uso |
 -----
 
 [1. Introdução](#1-introdução)
@@ -44,23 +45,51 @@ O SAA pode logar no sistema, manter cadastro e gerenciar alocações.
 
 A secretaria pode logar no sistema, manter cadastro, aprovar cadastro e confirmar solicitação
 
-### 4.2    Diagrama de caso de uso
+### 4.2   Diagrama de caso de uso
 
 ![UFSCar_SAS](https://raw.githubusercontent.com/wiki/fga-gpp-mds/Grupo---7-GPP-MDS/images/UseCase_Diagram_3.0.png)
+
+### 4.3  Descrição dos Casos de Uso
+
+<b>UC01 - Manter usuário:</b>
+Esse caso de uso permite com que todos os usuários possam se cadastrar, editar, remover e visualizar seus dados.
+<b>UC02 - Manter sessão:</b>
+Esse caso de uso permite que todos os usuários possam se logar e deslogar do sistema.
+<b>UC03 - Visualizar Salas:</b>
+Esse caso de uso permite a todos os usuários logados no sistema  visualizarem as  
+salas já alocadas a determinada disciplina e seus horários e dias referentes.
+<b>UC04 - Solicitar Alocação:</b>
+Esse caso de uso permite o coordenador solicitar disciplinas contendo seus atributos principais a fim de ser organizadas no processamento do software e alocadas parcialmente para serem aprovadas pela secretaria da prefeitura.
+<b>UC05 - Confirmar Alocação:</b>
+Esse caso de uso permite com que a secretaria da prefeitura possa confirmar um fluxo processado de todas as solicitações dos coordenadores dos cursos.
+<b>UC06 - Aprovar cadastro:</b>
+Esse caso de uso permite com que a secretaria da prefeitura possa aprovar uma solicitação de cadastro feita por um usuário.
+<b>UC07 - Manter disciplina:</b>
+Esse caso de uso permite com que a secretaria da prefeitura possa cadastrar, editar, remover e visualizar uma disciplina no sistema.
+<b>UC08 - Manter curso:</b>
+Esse caso de uso permite com que a secretaria da prefeitura possa cadastrar, editar, remover e visualizar um curso no sistema.
+<b>UC09 - Manter prédio:</b>
+Esse caso de uso permite com que a secretaria da prefeitura possa cadastrar, editar, remover e visualizar um prédio no sistema.
+<b>UC10 - Manter sala:</b>
+Esse caso de uso permite com que a secretaria da prefeitura possa cadastrar, editar, remover e visualizar uma sala no sistema.
+<b>UC11 - Gerenciar alocações:</b>
+Esse caso de uso permite ao usuário desalocar uma sala de uma disciplina,  alocar disciplinas em salas vazias e alterar qualquer instância de alocação.
+
+
 
 ## 5. Visão Lógica
 
 
 ### 5.1 Visão Geral
 
-O padrão arquitetural MVC separa a aplicação em três camadas: Model, View e Controller. Dentro da arquitetura essas camadas são implementadas por meio de três pacotes principais, de mesmo nome. Além destes se encontram pacotes de configurações. Nesta arquitetura, tanto a modelagem de dados, a interação do usuário e o processamento de requisições é designada a cada uma das camadas, Model, View e Controller respectivamente. A justificativa em separar a aplicação entre estes pacotes reside na fácil manutenibilidade, de forma que alterações feitas no layout da aplicação não alteram a modelagem de dados, e vice-versa. 
+O padrão arquitetural MVC separa a aplicação em três camadas: Model, View e Controller. Dentro da arquitetura essas camadas são implementadas por meio de três pacotes principais, de mesmo nome. Além destes se encontram pacotes de configurações. Nesta arquitetura, tanto a modelagem de dados, a interação do usuário e o processamento de requisições é designada a cada uma das camadas, Model, View e Controller respectivamente. A justificativa em separar a aplicação entre estes pacotes reside na fácil manutenibilidade, de forma que alterações feitas no layout da aplicação não alteram a modelagem de dados, e vice-versa.
 A camada Model, o ‘M’ do MVC, fica responsável por realizar a modelagem das entidades às quais o sistema deseja guardar dados. Apesar dela possuir todos os recursos relativos à a manipulação dos dados, ela não tem autonomia para executá-los.
 A View é a camada de interação com o usuário, responsável pela representação visual da Model. O acesso a Model é realizado através da Controller.
-A Controller deve fazer a ligação entre a View e a Model, de maneira que receba as requisições do usuário e relacione a uma Model, retornando os dados à uma View. Ela deve tomar decisões de qual Model usar e quê pedidos foram solicitados a ela. 
+A Controller deve fazer a ligação entre a View e a Model, de maneira que receba as requisições do usuário e relacione a uma Model, retornando os dados à uma View. Ela deve tomar decisões de qual Model usar e quê pedidos foram solicitados a ela.
 
 ### 5.2 MVC no Ruby on Rails
 
-O dado sistema utilizará a arquitetura MVC utilizando o Framework Ruby on Rails. Este framework fornece todas as ferramentas necessárias à produção, manutenção e implementação de uma aplicação web. Ela segue uma hierarquia de pacotes bem determinada e se baseia em três bibliotecas principais: Active Record, Active View e Action Controller. 
+O dado sistema utilizará a arquitetura MVC utilizando o Framework Ruby on Rails. Este framework fornece todas as ferramentas necessárias à produção, manutenção e implementação de uma aplicação web. Ela segue uma hierarquia de pacotes bem determinada e se baseia em três bibliotecas principais: Active Record, Active View e Action Controller.
 
 ### 5.2.1 Estrutura de pacotes - Ruby on Rails
 
@@ -73,6 +102,3 @@ Em uma estrutura comum, os pacotes de uma aplicação Ruby on Rails se comportam
 	<li>db: Pacote que guarda configurações específicas referentes ao banco de dados.</li>
 	<li>log: Arquivos de log.</li>
 <ul/>
-
-
-
