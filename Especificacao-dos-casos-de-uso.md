@@ -1,7 +1,8 @@
 # Especificação de Caso de Uso
 ## UC01 - Manter Usuário 
 
-###Histórico da Revisão
+### Histórico da Revisão
+
 |    Data    | Versão |                    Descrição                    |              Autor             |
 |:----------:|:------:|:-----------------------------------------------:|:------------------------------:|
 | 27/03/2017 | 0.1    | Descrição, Atores, Pré-Condição e Pós-Condição. | Daniel Marques                 |
@@ -10,8 +11,7 @@
 | 29/03/2017 | 0.4    | Fluxo Alternativo e Mensagens                   | Daniel Marques                 |
 | 30/03/2017 | 1.0    | Revisão                                         | Ateldy Brasil                  |
 
-
-##Descrição:
+## Descrição:
 Realizar as 4 funções de gerenciamento de conta do usuário, sendo elas, cadastro no sistema, alteração dos dados, visualização dos dados e  exclusão da conta. 
 
 **Cadastro:** para utilizar as funcionalidades do sistema é necessário estar cadastrado no sistema.
@@ -27,7 +27,7 @@ Realizar as 4 funções de gerenciamento de conta do usuário, sendo elas, cadas
 * SAA.
 * Secretaria da Prefeitura.
 
-##Precondição:
+## Precondição:
 **Cadastro:** é essencial enviar o formulário de dados da pessoa física para o sistema.  Após os dois tipos de usuário Coordenador e SAA enviarem o formulário de cadastro, é necessário ter a aprovação do usuário Secretaria da Prefeitura para ter o cadastro concluído com êxito.
 
 **Alteração:** para realizar essa função é necessário estar cadastrado e logado no banco de dados do sistema.
@@ -36,7 +36,7 @@ Realizar as 4 funções de gerenciamento de conta do usuário, sendo elas, cadas
 
 **Exclusão:** para realizar essa função é necessário estar cadastrado, logado no banco de dados do sistema e haver no mínimo duas ou mais contas do mesmo tipo, ou seja, o Coordenador só poderá excluir sua conta se houver mais uma conta do tipo Coordenador do mesmo curso designado.
 
-##Pós-Condição:
+## Pós-Condição:
 
 **Cadastro:** Abrir a página de login inicial.
 
@@ -46,9 +46,10 @@ Realizar as 4 funções de gerenciamento de conta do usuário, sendo elas, cadas
 
 **Exclusão:** Abrir página de login inicial. Abrir a janela com as funcionalidades do sistema que o usuário pode realizar.
 
-##Regra de Negócio (Campos e Validação):
+## Regra de Negócio (Campos e Validação):
 
-###Cadastro:
+### Cadastro:
+
 |      Campo      |             Formato             | Obrigatoriedade |                     Valor                    |
 |:---------------:|:-------------------------------:|:---------------:|:--------------------------------------------:|
 | Nome completo   | String (100 caracteres)         | Sim             | Não                                          |
@@ -59,7 +60,7 @@ Realizar as 4 funções de gerenciamento de conta do usuário, sendo elas, cadas
 | Senha           | Password (de 6 a 20 caracteres) | Sim             | Não                                          |
 | Confirmar Senha | Password (de 6 a 20 caracteres) | Sim             | Não                                          |
 
-###Alteração:
+### Alteração:
 |      Campo      |             Formato             | Obrigatoriedade | Valor |
 |:---------------:|:-------------------------------:|:---------------:|:-----:|
 | Nome completo   | String (100 caracteres)         | Sim             | Não   |
@@ -67,7 +68,7 @@ Realizar as 4 funções de gerenciamento de conta do usuário, sendo elas, cadas
 | Senha           | Password (de 6 a 20 caracteres) | Sim             | Não   |
 | Confirmar Senha | Password (de 6 a 20 caracteres) | Sim             | Não   |
 
-###Exclusão:
+### Exclusão:
 |     Campo     |             Formato             | Obrigatoriedade | Valor |
 |:-------------:|:-------------------------------:|:---------------:|:-----:|
 | Nome completo | String (100 caracteres)         | Sim             | Não   |
@@ -78,9 +79,9 @@ Realizar as 4 funções de gerenciamento de conta do usuário, sendo elas, cadas
 [RN3] O CPF deve conter exatamente 11 caracteres.
 [RN4] O email deve conter no mínimo 10 caracteres. 
 
-##Fluxo Principal:
+## Fluxo Principal:
 
-###Cadastro:
+### Cadastro:
 * O usuário acessa a página de login do sistema.
 * O sistema solicita nome completo, email, CPF, tipo de conta, curso, registro de funcionário, senha e confirmar senha ao ator Coordenador ou SAA.
 * O usuário informa seu nome completo, email, CPF, o tipo de conta desejado, o curso, o registro de funcionário, senha e confirmação senha.
@@ -89,7 +90,7 @@ Realizar as 4 funções de gerenciamento de conta do usuário, sendo elas, cadas
 * O sistema exibe que o usuário deve esperar a aprovação do administrador.
 * O administrador irá aprovar o cadastro do ator Coordenador ou SAA.
 
-###Alteração:
+### Alteração:
 * O usuário acessa sua página de perfil.
 * O usuário acessa a opção de alterar seus dados.
 * O usuário altera os dados respeitando as regras de negócio RN01, RN02 e RN04.
@@ -97,51 +98,51 @@ Realizar as 4 funções de gerenciamento de conta do usuário, sendo elas, cadas
 * O sistema salva as alterações no usuário.
 * O sistema redireciona o usuário para a página inicial.
 
-###Visualização: 
+### Visualização: 
 * O usuário acessa sua página de perfil.
 * O usuário visualiza seus dados.
 * O usuário clica para voltar para a página inicial.
 * O sistema retorna para a página inicial.
 
-###Exclusão:
+### Exclusão:
 * O usuário acessa sua página de perfil.
 * O usuário seleciona a opção de excluir seu cadastro.
 * [M4]
 * O sistema exclui o usuário.
 * O sistema retorna para a página inicial apresentando a mensagem de sucesso.
 
-##Fluxo Alternativo:
+## Fluxo Alternativo:
 
-###Cadastro:
-###Fluxo alternativo 1:
+### Cadastro:
+### Fluxo alternativo 1:
 * O usuário acessa a página de login do sistema.
 * O sistema solicita nome completo, email, cpf, tipo de conta, curso, registro de funcionário, senha e confirmar senha ao ator Coordenador ou SAA.
 * O usuário não preenche algum ou nenhum campo obrigatório;
 * O usuário clica em Enviar;
 * O sistema irá validar os campos preenchidos.
 * O sistema irá detectar erro no formulário; 
-[M1]
+* [M1]
 
-###Fluxo alternativo 2:
+### Fluxo alternativo 2:
 * O usuário acessa a página de login do sistema.
 * O sistema solicita nome completo, email, cpf, tipo de conta, curso, registro de funcionário, senha e confirmar senha ao ator Coordenador ou SAA.
 * O usuário preenche de forma errônea algum campo obrigatório;
 * O usuário clica em Enviar;
 * O sistema irá validar os campos preenchidos.
 * O sistema irá detectar erro no formulário;
-[M2]
+* [M2]
 
-###Fluxo alternativo 3:
+### Fluxo alternativo 3:
 * O usuário acessa a página de login do sistema.
 * O sistema solicita nome completo, email, cpf, tipo de conta, curso, registro de funcionário, senha e confirmar senha ao ator Coordenador ou SAA.
 * O usuário preenche o  formulário corretamente.
 * O usuário clica em Enviar;
 * O sistema irá validar os campos preenchidos.
 * O sistema irá detectar duplicidade de cpf;
-[M3]
+* [M3]
 
-###Alteração:
-###Fluxo alternativo 1:
+### Alteração:
+### Fluxo alternativo 1:
 * O usuário acessa sua página de perfil.
 * O usuário acessa a opção de alterar seus dados.
 * O usuário omiti algum campo em branco;
@@ -150,7 +151,7 @@ Realizar as 4 funções de gerenciamento de conta do usuário, sendo elas, cadas
 * O sistema irá detectar erro no formulário; 
 * [M1]
 
-###Fluxo alternativo 2:
+### Fluxo alternativo 2:
 * O usuário acessa sua página de perfil.
 * O usuário acessa a opção de alterar seus dados.
 * O usuário preenche de forma errônea qualquer campo;
@@ -159,12 +160,12 @@ Realizar as 4 funções de gerenciamento de conta do usuário, sendo elas, cadas
 * O sistema irá detectar erro no formulário; 
 * [M2]
 
-###Exclusão:
-###Fluxo alternativo 1:
+### Exclusão:
+### Fluxo alternativo 1:
 * O usuário acessa sua página de perfil.
 * O usuário seleciona a opção de excluir seu cadastro.
 
-##Mensagem: 
+## Mensagem: 
 * [Um campo específico, com identificador das mensagens que serão apresentadas pelo sistema]
 * [M1] Preencha os campos <nome dos campos> que são obrigatórios.
 * [M2] Este(s) campos foram preenchidos de forma errônea.
