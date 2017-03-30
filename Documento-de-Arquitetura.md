@@ -7,6 +7,8 @@
 |**29/03/17**|  Bruno Matias Casas     | 0.1  |   Visão de Casos de Uso - Atores                        |  
 |**29/03/17**|  Wallacy Braz | 0.2 | Visão Lógica|
 |**29/03/17**|  Bruno Matias Casas | 0.3 | Diagrama de caso de uso |
+|**29/03/17**| Wallacy Braz | 0.3 | MVC no Ruby on Rails |
+|**29/03/17**| Wallacy Braz | 0.4 | Representação da Arquitetura|
 -----
 
 [1. Introdução](#1-introdução)
@@ -16,6 +18,14 @@
 [5. Visão Lógica](#5-visão-lógica)
 
 -----
+
+
+## 2. Representação da Arquitetura
+
+O referido sistema fará uso do modelo arquitetural MVC. Nele a arquitetura é dividido entre três camadas. A primeira camada, Model, fica responsável pela modelagem de dados e por todas as interações relacionados aos dados. Já a segunda camada, a View, tem por objetivo tornar possível a interface do usuário com o sistema. Por último, a Controller é responsável por tratar as requisições do usuário e passar para as outras camadas, como é possível visualizar no seguinte diagrama:
+
+
+![MVC Ruby on Rails](https://raw.githubusercontent.com/wiki/fga-gpp-mds/Grupo---7-GPP-MDS/images/mvc_ruby_on_rails_flowchart.jpg)
 
 
 ## 4. Visão de Casos de Uso
@@ -40,8 +50,8 @@ A secretaria pode logar no sistema, manter cadastro, aprovar cadastro e confirma
 
 ## 5. Visão Lógica
 
-<<<<<<< HEAD
-### 5.2 Visão Geral
+
+### 5.1 Visão Geral
 
 O padrão arquitetural MVC separa a aplicação em três camadas: Model, View e Controller. Dentro da arquitetura essas camadas são implementadas por meio de três pacotes principais, de mesmo nome. Além destes se encontram pacotes de configurações. Nesta arquitetura, tanto a modelagem de dados, a interação do usuário e o processamento de requisições é designada a cada uma das camadas, Model, View e Controller respectivamente. A justificativa em separar a aplicação entre estes pacotes reside na fácil manutenibilidade, de forma que alterações feitas no layout da aplicação não alteram a modelagem de dados, e vice-versa. 
 A camada Model, o ‘M’ do MVC, fica responsável por realizar a modelagem das entidades às quais o sistema deseja guardar dados. Apesar dela possuir todos os recursos relativos à a manipulação dos dados, ela não tem autonomia para executá-los.
@@ -65,9 +75,4 @@ Em uma estrutura comum, os pacotes de uma aplicação Ruby on Rails se comportam
 <ul/>
 
 
-=======
-O padrão arquitetural MVC separa a aplicação em três camadas: Model, View e Controller. Dentro da arquitetura essas camadas são implementadas por meio de três pacotes principais, de mesmo nome. Além destes se encontram pacotes de configurações. Nesta arquitetura, tanto a modelagem de dados, a interação do usuário e o processamento de requisições é designada a cada uma das camadas, Model, View e Controller respectivamente. A justificativa em separar a aplicação entre estes pacotes reside na fácil manutenibilidade, de forma que alterações feitas no layout da aplicação não alteram a modelagem de dados, e vice-versa.
-A camada Model, o ‘M’ do MVC, fica responsável por realizar a modelagem das entidades às quais o sistema deseja guardar dados. Apesar dela possuir todos os recursos relativos à a manipulação dos dados, ela não tem autonomia para executá-los.
-A View é a camada de interação com o usuário, responsável pela representação visual da Model. O acesso a Model é realizado através da Controller.
-A Controller deve fazer a ligação entre a View e a Model, de maneira que receba as requisições do usuário e relacione a uma Model, retornando os dados à uma View. Ela deve tomar decisões de qual Model usar e quê pedidos foram solicitados a ela.
->>>>>>> cf9b4e5ef9e23c6246478ff95b096225e7ef66cd
+
