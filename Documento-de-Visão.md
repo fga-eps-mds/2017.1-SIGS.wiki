@@ -380,7 +380,7 @@ O produto irá sistematizar o processo de alocação de salas referente às disc
   </tr>
 </table>
 
-| Código | Requisito Funcional | Depende | Descrição |
+| Código | Requisito Funcional | Depende | Prioridade |
 |:------:| ------------------- |:-------:| --------- |
 | RF01 | O sistema deve permitir o usuário se cadastrar. |  | Alta |
 | RF02 | O sistema deve permitir o usuário logar-se, com diferentes perfis e permissões. | RF01 | Alta |
