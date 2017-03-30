@@ -10,6 +10,7 @@
 |**29/03/17**| Wallacy Braz | 0.3 | MVC no Ruby on Rails |
 |**29/03/17**| Wallacy Braz | 0.4 | Representação da Arquitetura|
 |**29/03/17**|  Bruno Matias Casas | 0.5 | Descrição dos Casos de Uso |
+|**29/03/17**| Wallacy Braz |0.6| Introdução|
 -----
 
 [1. Introdução](#1-introdução)<br>
@@ -19,7 +20,26 @@
 [5. Visão Lógica](#5-visão-lógica)<br>
 
 -----
+## 1. Introdução
 
+##1.1   Finalidade
+
+Este documento apresenta uma visão geral abrangente da arquitetura do sistema e utiliza uma série de visões arquiteturais diferentes para ilustrar os diversos aspectos do sistema. Sua intenção é capturar e transmitir as decisões significativas do ponto de vista da arquitetura que foram tomadas em relação ao sistema.
+
+##1.2   Escopo
+
+O presente documento limita-se a fornecer uma visão estrutural segundo a arquitetura que será utilizada pelo sistema . Nele, poderão ser visualizados os seguintes tipos de visões estruturais: A visão de caso de Uso, de Lógica, de Processo, de Implantação e finalmente de Implementação.  Além disso, buscará descrever as camadas segundo sua contextualização dentro da estrutura arquitetural. 
+
+###1.3 Definições, Acrônimos e Abreviações
+
+<ul>
+
+	<li>MVC(Model View Controller): Arquitetura de software utilizado em sistemas que desejam separar a modelagem de dados, interface e processamento de requisições em camadas independentes.</li>
+	<li>SAA(Secretaria de administração acadêmica) : Unidade acadêmica da Universidade de Brasília - UNB, responsável por administrar a admissão de de estudantes.</li>
+	<li>Active View: Biblioteca do framework ruby, responsável por implementar o tratamento de requisições da view.</li>
+	<li>Active Controller: Biblioteca do framework ruby que implementa toda a camada Controller.</li>
+	<li>Active Record: Biblioteca do framework ruby on rails que implementa operações da camada Model.</li>
+</ul>
 
 ## 2. Representação da Arquitetura
 
@@ -35,15 +55,15 @@ O referido sistema fará uso do modelo arquitetural MVC. Nele a arquitetura é d
 
 ### 4.1.1 	Coordenador
 
-O Coordenador pode logar no sistema, manter cadastro e solicitar alocações.
+O Coordenador pode manter sessão, manter cadastro e solicitar alocações.
 
 ### 4.1.2 	SAA
 
-O SAA pode logar no sistema, manter cadastro e gerenciar alocações.
+O SAA pode manter sessão, manter cadastro e gerenciar alocações.
 
 ### 4.1.3 	Secretaria de prefeitura
 
-A secretaria pode logar no sistema, manter cadastro, aprovar cadastro, confirmar solicitação, manter sala,manter curso, manter disciplina e manter predio.
+A secretaria pode manter sessão, manter cadastro, aprovar cadastro, confirmar solicitação, manter sala,manter curso, manter disciplina e manter prédio.
 
 ### 4.2   Diagrama de caso de uso
 
