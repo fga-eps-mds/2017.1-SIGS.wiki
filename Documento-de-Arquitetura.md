@@ -33,7 +33,6 @@ O presente documento limita-se a fornecer uma visão estrutural segundo a arquit
 ### 1.3 Definições, Acrônimos e Abreviações
 
 <ul>
-
 	<li>MVC(Model View Controller): Arquitetura de software utilizado em sistemas que desejam separar a modelagem de dados, interface e processamento de requisições em camadas independentes.</li>
 	<li>SAA(Secretaria de administração acadêmica) : Unidade acadêmica da Universidade de Brasília - UNB, responsável por administrar a admissão de de estudantes.</li>
 	<li>Active View: Biblioteca do framework ruby, responsável por implementar o tratamento de requisições da view</li>
