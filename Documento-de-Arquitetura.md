@@ -51,28 +51,28 @@ A secretaria pode logar no sistema, manter cadastro, aprovar cadastro e confirma
 
 ### 4.3  Descrição dos Casos de Uso
 
-<b>UC01 - Manter usuário:</b>
+<b>UC01 - Manter usuário:</b><br>
 Esse caso de uso permite com que todos os usuários possam se cadastrar, editar, remover e visualizar seus dados.
-<b>UC02 - Manter sessão:</b>
+<b>UC02 - Manter sessão:</b><br>
 Esse caso de uso permite que todos os usuários possam se logar e deslogar do sistema.
-<b>UC03 - Visualizar Salas:</b>
+<b>UC03 - Visualizar Salas:</b><br>
 Esse caso de uso permite a todos os usuários logados no sistema  visualizarem as  
 salas já alocadas a determinada disciplina e seus horários e dias referentes.
-<b>UC04 - Solicitar Alocação:</b>
+<b>UC04 - Solicitar Alocação:</b><br>
 Esse caso de uso permite o coordenador solicitar disciplinas contendo seus atributos principais a fim de ser organizadas no processamento do software e alocadas parcialmente para serem aprovadas pela secretaria da prefeitura.
-<b>UC05 - Confirmar Alocação:</b>
+<b>UC05 - Confirmar Alocação:</b><br>
 Esse caso de uso permite com que a secretaria da prefeitura possa confirmar um fluxo processado de todas as solicitações dos coordenadores dos cursos.
-<b>UC06 - Aprovar cadastro:</b>
+<b>UC06 - Aprovar cadastro:</b><br>
 Esse caso de uso permite com que a secretaria da prefeitura possa aprovar uma solicitação de cadastro feita por um usuário.
-<b>UC07 - Manter disciplina:</b>
+<b>UC07 - Manter disciplina:</b><br>
 Esse caso de uso permite com que a secretaria da prefeitura possa cadastrar, editar, remover e visualizar uma disciplina no sistema.
-<b>UC08 - Manter curso:</b>
+<b>UC08 - Manter curso:</b><br>
 Esse caso de uso permite com que a secretaria da prefeitura possa cadastrar, editar, remover e visualizar um curso no sistema.
-<b>UC09 - Manter prédio:</b>
+<b>UC09 - Manter prédio:</b><br>
 Esse caso de uso permite com que a secretaria da prefeitura possa cadastrar, editar, remover e visualizar um prédio no sistema.
-<b>UC10 - Manter sala:</b>
+<b>UC10 - Manter sala:</b><br>
 Esse caso de uso permite com que a secretaria da prefeitura possa cadastrar, editar, remover e visualizar uma sala no sistema.
-<b>UC11 - Gerenciar alocações:</b>
+<b>UC11 - Gerenciar alocações:</b><br>
 Esse caso de uso permite ao usuário desalocar uma sala de uma disciplina,  alocar disciplinas em salas vazias e alterar qualquer instância de alocação.
 
 
