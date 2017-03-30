@@ -7,7 +7,7 @@
 |**25/03/17**| João Paulo Busche    | 0.3  | Adição da Descrição, Justificativa, Objetivos e Orçamento|
 |**25/03/17**| João Paulo Busche    | 1.0 | Finalização do Termo de Abertura|
 
-### Sumário
+## Sumário
 
 [1. Introdução](https://github.com/fga-gpp-mds/Grupo---7-GPP-MDS/wiki/Termo-de-Abertura-do-Projeto#1-introdu%C3%A7%C3%A3o)  
 [2. Descrição do Projeto](https://github.com/fga-gpp-mds/Grupo---7-GPP-MDS/wiki/Termo-de-Abertura-do-Projeto#2-descri%C3%A7%C3%A3o-do-projeto)  
