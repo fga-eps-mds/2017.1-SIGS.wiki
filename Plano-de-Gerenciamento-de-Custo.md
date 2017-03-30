@@ -28,5 +28,6 @@ A medição dos custos será realizada  pelo Gerenciamento do Valor Agregado (GV
 
 * A Variação de Custos (CV) é dada pela subtração do Valor Agregado (EV) pelo Custo Real (AC).
 <p align = "center"> CV = EV - AC
+
 * O Índice de Desempenho de Custo (CPI) é dado pela divisão do Valor Agregado (EV) pelo Custo Real (AC).
 <p align = "center"> CPI = EV / AC
