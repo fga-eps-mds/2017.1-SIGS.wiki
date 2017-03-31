@@ -5,6 +5,7 @@ Data       | Responsável          |Versão   | Mudança realizada              
 |------------|----------------------|---|--------------------------------------------------- |
 |30-03-2017| Bruno Matias Casas | 0.1 | TC02-1 Formulário de login correto|
 |30-03-2017| Bruno Matias Casas | 0.2 | TC02-2 Formulário possui campos incorretos|
+|30-03-2017| Bruno Matias Casas | 0.3 | TC02-3 Cadastro ainda não validado|
 
 
 ## TC02-1 : Formulário de login correto
@@ -29,6 +30,7 @@ O usuário entra com CPF e senha, logo em seguida clica em entrar.
 
 O usuário se encontra na página principal do sistema.
 
+
 ## TC02-2 : Formulário possui campos incorretos
 
 ### Descrição
@@ -46,6 +48,29 @@ O usuário entra ou com CPF ou senha incorretos, logo em seguida clica em entrar
 ### Resultados esperados
 
 É mostrado uma mensagem ao usuário dizendo que ou CPF ou senha estão incorretos.
+
+### Pós-condições
+
+O usuário se encontra na mesma página de login.
+
+
+## TC02-3 : Cadastro ainda não validado
+
+### Descrição
+
+Testa a condição na qual o usuário insere dados durante o preechimento do formulário e sua validação de cadastro ainda não foi confirmada.
+
+### Pré-condições
+
+O usuário deve estar na página de login.
+
+### Inputs do teste
+
+O usuário entra ou com CPF e senha de acordo com seu cadastro parcial, logo em seguida clica em entrar.
+
+### Resultados esperados
+
+É mostrado uma mensagem ao usuário dizendo que sua solicitação de cadastro ainda está em avaliação.
 
 ### Pós-condições
 
