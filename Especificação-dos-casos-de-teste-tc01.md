@@ -1,6 +1,6 @@
-#Teste de caso TC01 do UC01 - Manter usuário
+# Teste de caso TC01 do UC01 - Manter usuário
 
-##Histórico de Revisão
+## Histórico de Revisão
 Data       | Responsável          |Versão   | Mudança realizada                                  |  
 |------------|----------------------|---|--------------------------------------------------- |
 |30-03-2017| Wallacy  Braz | 0.1 | TC01-1 Formulário de cadastro correto adicionado|
@@ -124,7 +124,7 @@ Usuário é redirecionado para página de visualização de dados, onde é possu
 
 Usuário se encontra na pagina de visualização de dados.
 
-## TC01-5 : Usuário exclui cadastro
+## TC01-6 : Usuário exclui cadastro
 
 ### Descrição
 
