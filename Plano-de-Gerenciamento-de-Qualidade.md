@@ -70,11 +70,21 @@ Desta forma, além de promovermos a melhoria contínua dos processos, também bu
 ### 3. Frequência da Análise de Qualidade
 
 ### 4. Ferramentas
+As ferramentas de qualidades serão utilizadas para verificação das métricas definidas por este plano, sendo executadas de acordo com a frequência de análise também definidas.
+
+#### 4.1 Rubocop
+O foco desta ferramenta é localizar más práticas de programação, com base no Ruby Style Guide, um guia de recomendação de boas práticas de programação ruby. As métricas utilizadas pelo rubocop são adaptáveis ao projeto, tendo então algumas de suas práticas adaptadas a Stylesheet do projeto.
+
+#### 4.2 Breakman
+O foco desta ferramenta é localizar possíveis vulnerabilidades de segurança no código. Devido ao escopo do projeto ter diferentes níveis de autorização para utilização do sistema, é interessante verificar estes problemas e corrigir na medida do possível.
+
+#### 4.3 Rubycritic
+O foco desta ferramenta é identificar e mensurar métricas pré-definidas. Ela será executada ao fim de cada iteração/sprint afim de identificar pontos de melhorias do código.
 
 ### 5. Métricas de Código
-Métricas são sistemas de mensuração que quantificam uma tendência, comportamento ou variável de negócio, permitindo medir e avaliar o desempenho de qualquer ação. 
+Métricas são sistemas de mensuração que quantificam uma tendência, comportamento ou variável de negócio, permitindo medir e avaliar o desempenho de qualquer ação.
 
-| Métricas | Descrição | 
+| Métricas | Descrição |
 |:--------:|:---------:|
 | Cobertura de Testes | Valor percentual que mede quanto do código é coberto pelos testes automatizados. |
 | Flog | Estima a Complexidade Ciclomática do código. |
