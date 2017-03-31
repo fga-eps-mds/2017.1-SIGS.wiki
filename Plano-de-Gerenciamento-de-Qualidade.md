@@ -5,6 +5,7 @@
 |24/03/2017 |  0.1   | Introdução    | Vinicius Carvalho |
 |26/03/2017 |  0.2   | Gerenciamento de Qualidade    | Vinicius Carvalho |
 |30/03/2017 |  0.3   | Elaboração dos processos de qualidade dos artefatos e código| Caio Nunes |
+|30/03/2017 |  0.4   | Métricas    | Vinicius Carvalho |
 -----
 
 [1. Introdução](#1-introdução)  
@@ -70,7 +71,19 @@ Desta forma, além de promovermos a melhoria contínua dos processos, também bu
 
 ### 4. Ferramentas
 
-### 5. Métricas
+### 5. Métricas de Código
+Métricas são sistemas de mensuração que quantificam uma tendência, comportamento ou variável de negócio, permitindo medir e avaliar o desempenho de qualquer ação. 
+
+| Métricas | Descrição | 
+|:--------:|:---------:|
+| Cobertura de Testes | Valor percentual que mede quanto do código é coberto pelos testes automatizados. |
+| Flog | Estima a Complexidade Ciclomática do código. |
+| Flay | Procura por duplicações de código e similaridades estruturais. |
+| Churn  | Quantifica o número de vezes que um arquivo sofreu alterações.  |
+| Checkstyle  | Checa se o código fonte está de acordo com as regras de codificação da linguagem.  |
+| Falhas de Segurança  | Localização de potenciais falhas de segurança no código.  |
+
+Estas métricas serão avaliadas durante a fase de codificação do projeto. Mais especificações das métricas e indicadores estão especificadas no plano GQM.
 
 ### 6. Referências Bibliográficas
 * PMI. Um guia do conhecimento em gerenciamento de projetos. Guia PMBOK 5a. ed. - EUA: Project Management Institute, 2013.
