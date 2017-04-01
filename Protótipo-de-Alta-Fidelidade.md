@@ -5,7 +5,7 @@ Documento destinado a apresentação dos Protótipos de Alta Fidelidade, os quai
 
 ## 2. Protótipo de Alta Fidelidade
 
-O protótipo foi desenvolvido utilizando da ferramenta Marvelapp. E econtrase disponível no link:
+O protótipo foi desenvolvido utilizando da ferramenta Marvelapp. E encontra-se disponível no link:
 [SIGS](https://marvelapp.com/58139c4)
 
 
