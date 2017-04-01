@@ -9,6 +9,7 @@
 | 28/03/2017 | 0.3    | Fluxo Principal.                                | Daniel Marques e Carlos Aragon |
 | 29/03/2017 | 0.4    | Fluxo Alternativo e Mensagens                   | Daniel Marques                 |
 | 30/03/2017 | 1.0    | Revisão                                         | Ateldy Brasil                  |
+| 01/04/2017 | 1.1    | Fluxo principal cadastro                        | Carlos Aragon                  |
 
 ## Descrição:
 Realizar as 4 funções de gerenciamento de conta do usuário, sendo elas, cadastro no sistema, alteração dos dados, visualização dos dados e  exclusão da conta.
@@ -59,6 +60,7 @@ Realizar as 4 funções de gerenciamento de conta do usuário, sendo elas, cadas
 | Senha           | Password (de 6 a 20 caracteres) | Sim             | Não                                          |
 | Confirmar Senha | Password (de 6 a 20 caracteres) | Sim             | Não                                          |
 
+
 ### Alteração:
 |      Campo      |             Formato             | Obrigatoriedade | Valor |
 |:---------------:|:-------------------------------:|:---------------:|:-----:|
@@ -77,13 +79,15 @@ Realizar as 4 funções de gerenciamento de conta do usuário, sendo elas, cadas
 * [RN2] O nome deve conter no mínimo 3 caracteres.
 * [RN3] O CPF deve conter exatamente 11 caracteres.
 * [RN4] O email deve conter no mínimo 10 caracteres.
+* [RN5] Cada curso pode ter somente um coordenador ativo.
+* [RN6] O campo curso só está ativo para contas do tipo coordenador.
 
 ## Fluxo Principal:
 
 ### Cadastro:
 * O usuário acessa a página de login do sistema.
-* O sistema solicita nome completo, email, CPF, tipo de conta, curso, registro de funcionário, senha e confirmar senha ao ator Coordenador ou SAA.
-* O usuário informa seu nome completo, email, CPF, o tipo de conta desejado, o curso, o registro de funcionário, senha e confirmação senha.
+* O sistema solicita ao usuário o preenchimento  dos campos.
+* O usuário preenche os campos solicitados.
 * O sistema irá validar os campos preenchidos.
 * Os dados serão cadastrados no banco de dados.
 * O sistema exibe que o usuário deve esperar a aprovação do administrador.
