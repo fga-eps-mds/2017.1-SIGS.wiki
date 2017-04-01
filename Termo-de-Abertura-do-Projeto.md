@@ -61,7 +61,7 @@ Em relação aos recursos tecnológicos, consideramos um aluguel de uma casa no 
 * **Internet (25 MB/s):** R$ 115,90/mês x 4 meses = R$ 463,60
 * **Custo Total Recursos Tecnológicos:**  2000,00 + 23.400,00 + 463,60 = R$ 25.863,60
 
-Por fim, para se obter o custo total do projeto, basta somar os custos com recursos humanos e equipamentos e serviços:
+Por fim, para se obter o custo total do projeto, basta somar os custos com recursos humanos e dos custos com recursos tecnológicos:
 * **Recursos Humanos:** R$ 35.645,40
 * **Recursos Tecnológicos:** R$ 25.863,60
 * **Custo Total do Projeto:** 36.563,40 + 25.863,60  = R$ 62.427,00
