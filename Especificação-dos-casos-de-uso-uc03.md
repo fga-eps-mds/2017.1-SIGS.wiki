@@ -82,4 +82,3 @@ Após o usuário enviar o formulário de cadastro, é necessário ter a aprovaç
 * [M1] Preencha os campos <nome dos campos> que são obrigatórios.
 * [M2] Este(s) campos foram preenchidos de forma errônea.
 * [M3] O campo CPF já foi cadastrado.
-* [M4] Tem certeza que deseja excluir?
