@@ -23,9 +23,7 @@ O usuário solicitante que possuir seu cadastro aprovado pelo usuário Administr
 
 |      Campo      |             Formato             | Obrigatoriedade |                     Valor                    |
 |:---------------:|:-------------------------------:|:---------------:|:--------------------------------------------:|
-| Perfil de Usuário  | String (100 caracteres)         | Sim             | Administrador
-Coordenador
-SAA     |
+| Perfil de Usuário  | String (100 caracteres)         | Sim             | Administrador Coordenador SAA     |
 
 ## Fluxo Principal:
 * Selecionar Gerenciar Usuários.
