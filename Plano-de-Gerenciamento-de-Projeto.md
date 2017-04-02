@@ -4,7 +4,7 @@
 |------------|----------------------|---|--------------------------------------------------- |
 |**21/03/2017**| Gesiel Freitas e Vinicius Pinheiro    | 0.1  | Estrutura inicial e criação dos tópicos (1, 2, 3, 6)|
 |**29/03/2017**| Lucas Andrade      | 0.2     | Adicionando objetivo do PMBOK no projeto     |
-|**01/04/2017**| Vinicius Pinheiro      | 0.23    | Tópicos 3, 4 e atualização do tópico 5     |
+|**01/04/2017**| Vinicius Pinheiro      | 0.3    | Tópicos 3, 4 e atualização do tópico 5     |
 
 # 1. Introdução
 Este documento apresenta o Plano de gerenciamento de projeto do alocação de salas, todas as informações contidas neste documento fazem referências a este projeto e tem por objetivo apresentar o ciclo de vida, as linhas de Base e os links dos planos de gerenciamento desenvolvidos.
