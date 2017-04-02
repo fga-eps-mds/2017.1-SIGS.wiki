@@ -1,4 +1,4 @@
-# Teste de caso TC02 do UC02 - Manter sessão
+# Caso de teste TC02 - Manter sessão
 
 ## Histórico de Revisão
 Data       | Responsável          |Versão   | Mudança realizada                                  |  
