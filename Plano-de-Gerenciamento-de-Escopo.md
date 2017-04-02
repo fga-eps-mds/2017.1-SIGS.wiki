@@ -96,7 +96,7 @@ Para aprovação de uma entrega seja aceita e aprovada é levado em conta o proc
 
 Caso por alguma razão sejam identificados problemas ou inconsistências ou mesmo necessidades de mudanças no escopo a mesma deverá seguir o processo descrito abaixo.
 
-[Gerenciamento Mudanças Escopo](https://raw.githubusercontent.com/wiki/fga-gpp-mds/Grupo---7-GPP-MDS/images/gerenciamento_mudancas_escopo.png)
+![Gerenciamento Mudanças Escopo](https://raw.githubusercontent.com/wiki/fga-gpp-mds/Grupo---7-GPP-MDS/images/gerenciamento_mudancas_escopo.png)
 
 [Clique aqui para ampliar a imagem](https://raw.githubusercontent.com/wiki/fga-gpp-mds/Grupo---7-GPP-MDS/images/gerenciamento_mudancas_escopo.png)
 
