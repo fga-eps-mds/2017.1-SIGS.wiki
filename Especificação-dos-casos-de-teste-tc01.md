@@ -1,4 +1,4 @@
-# Teste de caso TC01 do UC01 - Alteração, Visualização e Exclusão de Usuário
+# Caso de teste TC01 - Alteração, Visualização e Exclusão de Usuário
 
 ## Histórico de Revisão
 Data       | Responsável          |Versão   | Mudança realizada                                  |  
