@@ -1,59 +1,16 @@
-# Teste de caso TC01 do UC01 - Manter usuário
+# Teste de caso TC01 do UC01 - Alteração, Visualização e Exclusão de Usuário
 
 ## Histórico de Revisão
 Data       | Responsável          |Versão   | Mudança realizada                                  |  
 |------------|----------------------|---|--------------------------------------------------- |
-|30-03-2017| Wallacy  Braz | 0.1 | TC01-1 Formulário de cadastro correto adicionado|
-|30-03-2017| Wallacy Braz | 0.2 | TC01-2 Campos inválidos|
-|30-03-2017| Wallacy Braz | 0.3 | TC01-3 Alteração correta nos dados |
-|30-03-2017| Wallacy Braz | 0.3 | TC01-4 Entrada inválida de dados - alteração |
-|30-03-2017| Wallacy Braz | 0.4 | TC01-5 Visualização de dados |
-|30-03-2017| Wallacy Braz | 0.5 | TC01-6 Exclusão de cadastro |
+|30/03/2017| Wallacy  Braz | 0.1 | TC01-1 Formulário de cadastro correto adicionado|
+|30/03/2017| Wallacy Braz | 0.2 | TC01-2 Campos inválidos|
+|30/03/2017| Wallacy Braz | 0.3 | TC01-3 Alteração correta nos dados |
+|30/03/2017| Wallacy Braz | 0.3 | TC01-4 Entrada inválida de dados - alteração |
+|30/03/2017| Wallacy Braz | 0.4 | TC01-5 Visualização de dados |
+|30/03/2017| Wallacy Braz | 0.5 | TC01-6 Exclusão de cadastro |
+|01/04/2017| Wallacy Braz | 1.0 | Refatoração |
 
-## TC01-1 : formulário de cadastro correto
-
-### Descrição
-
-Testa a condição na qual o usuário insere dados válidos durante o processo de cadastro
-
-### Pré-condições
-
-O usuário deve estar na página de cadastro.
-
-### Inputs do teste
-
-O usuário entra com nome completo, CPF, e-mail, tipo de conta, curso, senha e confirmar senha. logo em seguida clicar em confirmar cadastro.
-
-### Resultados esperados
-
-É mostrado uma mensagem ao usuário dizendo que ele deve aguardar a confirmação do administrador de sistema.
-
-### Pós-condições
-
-O usuário se encontra na página logon do sistema.
-
-
-## TC01-2 : formulário possui campos inválidos
-
-### Descrição
-
-Testa a condição na qual o usuário insere dados inválidos durante o preechimento do formulário.
-
-### Pré-condições
-
-O usuário deve estar na página de cadastro.
-
-### Inputs do Teste
-
-O usuário deixa de preencher pelo menos um campo obrigatório dentre nome completo, CPF, e-mail, tipo de conta, curso, senha, confirmar senha, e clica em confirmar cadastro.
-
-### Resultados esperados
-
-O sistema exibe uma mensagem notificando ao usuário de qual campo ele preencheu incorreto ou deixou vazio.
-
-### Pós-condições
-
-O usuário está na página de preechimento do formulário de cadastro.
 
 
 ## TC01-3 : Usuário altera dados
@@ -122,7 +79,7 @@ Usuário é redirecionado para página de visualização de dados, onde é possu
 
 ### Pós-condições
 
-Usuário se encontra na pagina de visualização de dados.
+Usuário se encontra na página de visualização de dados.
 
 ## TC01-6 : Usuário exclui cadastro
 
