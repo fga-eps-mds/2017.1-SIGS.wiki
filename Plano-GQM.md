@@ -88,12 +88,12 @@ O.1 - Qualidade do produto
 
 |Métrica|M.1.1.6 - Falhas de Segurança |
 |---|---|
-|**Objetivo da Medição**||
-|**Descrição**||
+|**Objetivo da Medição**| Garantir a segurança do software. Contribuir para redução de vulnerabilidades em sistemas complexos.|
+|**Descrição**| Esta medição atuará sobre a vulnerabilidade de código. A ferramenta auxilia a analisar esteticamente o código do aplicativo Rails para encontrar problemas de segurança em qualquer estágio de desenvolvimento.|
 |**Fórmula**|Não se aplica|
 |**Escala da Medição**|Racional|
-|**Coleta**|Responsável: Equipe de gerência.<br/> Periodicidade ou Evento: A cada interação. <br/>Ferramenta: Breakman|
-|**Procedimentos**| Será feito o uso da ferramenta no último commit para obter os dados. Será mantido junto com as outras métricas numa tabela para acompanhar o software.|
-|**Análise e indicadores**| |
-|**Providências**|Um tamanho muito grande dessa métrica pode indicar que métodos estão muito grandes, tente quebra-lo em métodos menores. Caso a métrica esteja acima do esperado, na primeira semana a equipe de desenvolvimento deve ser alertada e apontada para possíveis materiais de ajuda. Se continuar por uma segunda semana, a equipe de gerência de interferir, participando da manutenção do código.|
+|**Coleta**|Responsável: Equipe de gerência.<br/> Periodicidade ou Evento: A cada iteração. <br/>Ferramenta: Brakeman|
+|**Procedimentos**| Será feito o uso da ferramenta no último commit para obter os dados. Será apresentado um relatório de todos os problemas de segurança encontrados pela ferramenta.|
+|**Análise e indicadores**| A ferramenta Brakeman oferece as seguintes diretrizes:<br/><br/> **Alto**: Muito provável que entrada do usuário seja usada de forma insegura. <br/> **Médio**:Uso inseguro de uma variável, podendo ou não ser entrada do usuário. <br/>**Fraca**:Normalmente significa que a entrada do usuário foi indiretamente usada de uma maneira potencialmente insegura. <br/><br/> O considerado ideal para este projeto é o indicador **Alta**. |
+|**Providências**| Mitigação de vulnerabilidades.|
 
