@@ -12,6 +12,7 @@
 |**29/03/17**|  Bruno Matias Casas | 0.5 | Descrição dos Casos de Uso |
 |**29/03/17**| Wallacy Braz |0.6| Introdução|
 |**02/04/17**| Bruno Matias Casas |0.7| Refatoração - Descrição dos Casos de Uso |
+|**04/04/17**| Bruno Matias Casas |1.0| Refatoração - Descrição dos Casos de Uso |
 -----
 
 [1. Introdução](#1-introdução)<br>
@@ -55,15 +56,15 @@ O referido sistema fará uso do modelo arquitetural MVC. Nele a arquitetura é d
 
 ### 4.1.1 	Coordenador
 
-O Coordenador pode manter sessão, manter usuário e solicitar alocação no sistema.
+O Coordenador pode manter sessão, visualizar, editar e excluir usuário e solicitar alocação no sistema.
 
 ### 4.1.2 	SAA
 
-O SAA pode manter sessão, manter usuário, visualizar alocações e gerar relatório no sistema.
+O SAA pode manter sessão, visualizar, editar e excluir usuário, visualizar alocações, gerar relatório no sistema e solicitar realocação.
 
 ### 4.1.3 	Secretaria de prefeitura
 
-A secretaria pode manter sessão, manter usuário, aprovar cadastro, gerenciar alocação, manter disciplina, manter curso, gerenciar período de alocação, gerenciar usuário, importar sala e manter sala no sistema.
+A secretaria pode manter sessão, visualizar, editar e excluir usuário, aprovar cadastro, gerenciar alocação, manter disciplina, manter curso, gerenciar período de alocação, gerenciar usuário, importar sala e manter sala no sistema.
 
 ### 4.1.3    Usuário comum
 
@@ -75,41 +76,42 @@ O sistema pode gerar uma alocação parcial no sistema.
 
 ### 4.2   Diagrama de caso de uso
 
-![UFSCar_SAS](https://raw.githubusercontent.com/wiki/fga-gpp-mds/Grupo---7-GPP-MDS/images/UseCase_Diagram5.0.png)
+![UFSCar_SAS](https://raw.githubusercontent.com/wiki/fga-gpp-mds/Grupo---7-GPP-MDS/images/UseCase_Diagram6.0.png)
 
 ### 4.3  Descrição dos Casos de Uso
 
-<b>UC01 - Manter usuário:<b/><br>
-Esse caso de uso permite com que todos os usuários com o cadastro aprovado, possam se cadastrar, editar, remover e visualizar seus dados.
-<br><b>UC02 - Manter sessão:<b/><br>
+<b>UC01 - Visualizar, editar e excluir usuário:</b><br>
+Esse caso de uso permite com que todos os usuários com o cadastro aprovado, possam editar, remover e visualizar seus dados.
+<br><b>UC02 - Manter sessão:</b><br>
 Esse caso de uso permite a todos os usuários com o cadastro aprovado, possam se logar e deslogar do sistema.
-<br><b>UC03 - Visualizar Alocação:<b/><br>
+<br><b>UC03 - Visualizar Alocação:</b><br>
 Esse caso de uso permite ao SAA visualizarem as salas já alocadas a determinada disciplina e seus horários e dias referentes.
-<br><b>UC04 - Solicitar Alocação:<b/><br>
+<br><b>UC04 - Solicitar Alocação:</b><br>
 Esse caso de uso permite o coordenador solicitar disciplinas contendo seus atributos principais a fim de ser organizadas no processamento do software e alocadas parcialmente para serem aprovadas pela secretaria da prefeitura.
-<br><b>UC05 - Confirmar Alocação:<b/><br>
+<br><b>UC05 - Confirmar Alocação:</b><br>
 Esse caso de uso permite com que a secretaria da prefeitura possa confirmar um fluxo processado de todas as solicitações dos coordenadores dos cursos.
-<br><b>UC06 - Aprovar cadastro:<b/><br>
+<br><b>UC06 - Aprovar cadastro:</b><br>
 Esse caso de uso permite com que a secretaria da prefeitura possa aprovar uma solicitação de cadastro feita por um usuário.
-<br><b>UC07 - Manter disciplina:<b/><br>
+<br><b>UC07 - Manter disciplina:</b><br>
 Esse caso de uso permite com que a secretaria da prefeitura possa cadastrar, editar, remover e visualizar uma disciplina no sistema.
-<br><b>UC08 - Manter curso:<b/><br>
+<br><b>UC08 - Manter curso:</b><br>
 Esse caso de uso permite com que a secretaria da prefeitura possa cadastrar, editar, remover e visualizar um curso no sistema.
-<br><b>UC09 - Manter sala:<b/><br>
+<br><b>UC09 - Manter sala:</b><br>
 Esse caso de uso permite com que a secretaria da prefeitura possa cadastrar, editar, remover e visualizar uma sala no sistema.
-<br><b>UC10 - Gerenciar alocação:<b/><br>
+<br><b>UC10 - Gerenciar alocação:</b><br>
 Esse caso de uso permite a secretaria da prefeitura desalocar uma sala de uma disciplina,  alocar disciplinas em salas vazias e alterar qualquer instância de alocação.
-<br><b>UC11 - Gerar alocação parcial:<b/><br>
+<br><b>UC11 - Gerar alocação parcial:</b><br>
 Esse caso de uso permite ao sistema gerar uma alocação parcial das salas baseado na solicitação dos coordenadores.
-<br><b>UC12 - Gerenciar usuário:<b/><br>
+<br><b>UC12 - Gerenciar usuário:</b><br>
 Esse caso de uso permite a secretaria da prefeitura remover cadastro ou alterar dados de usuários.
-<br><b>UC13 - Gerenciar período de alocação:<b/><br>
+<br><b>UC13 - Gerenciar período de alocação:</b><br>
 Esse caso de uso permite a secretaria da prefeitura gerenciar período de alocação de salas.
-<br><b>UC14  - Importar sala:<b/><br>
+<br><b>UC14  - Importar sala:</b><br>
 Esse caso de uso permite a secretaria da prefeitura importar uma planilha de salas para o sistema.
-<br><b>UC15 - Gerar relatório:<b/><br>
+<br><b>UC15 - Gerar relatório:</b><br>
 Esse caso de uso permite ao SAA gerar relatórios referente a alocação de sala.
-
+<br><b>UC15 - Solicitar realocação:</b><br>
+Esse caso de uso permite ao SAA solicitar uma realocação,com o fim de uma disciplina ja alocada ser realocada em outra sala.
 
 
 
