@@ -110,7 +110,7 @@ Esse caso de uso permite a secretaria da prefeitura gerenciar período de aloca�
 Esse caso de uso permite a secretaria da prefeitura importar uma planilha de salas para o sistema.
 <br><b>UC15 - Gerar relatório:</b><br>
 Esse caso de uso permite ao SAA gerar relatórios referente a alocação de sala.
-<br><b>UC15 - Solicitar realocação:</b><br>
+<br><b>UC16 - Solicitar realocação:</b><br>
 Esse caso de uso permite ao SAA solicitar uma realocação,com o fim de uma disciplina ja alocada ser realocada em outra sala.
 
 
