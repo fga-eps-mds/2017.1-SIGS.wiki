@@ -6,6 +6,8 @@
 |26/03/2017 |  0.2   | Gerenciamento de Qualidade    | Vinicius Carvalho |
 |30/03/2017 |  0.3   | Elaboração dos processos de qualidade dos artefatos e código| Caio Nunes |
 |30/03/2017 |  0.4   | Métricas    | Vinicius Carvalho |
+|31/03/2017 | 0.5    | Descrição das ferramentas| Caio Nunes |
+|03/03/2017| 1.0     | Revisão do documento de qualidade| Caio Nunes, Vinicius Carvalho |
 -----
 
 [1. Introdução](#1-introdução)  
@@ -27,13 +29,13 @@
 
 ### 1. Introdução
 
-O gerenciamento de qualidade tem como objetivo assegurar o projeto satisfaça as necessidades do cliente e envolve todas as atividades do projeto por todo seu ciclo de vida. Qualidade está relacionada à conformidade com os requisitos e adequação ao uso. Logo, a qualidade é definida pelo cliente. Este documento tem por objetivo descrever o planejamento e gerenciamento de qualidade que irá ocorrer durante a execução do projeto.
+O gerenciamento de qualidade tem como objetivo assegurar que o projeto satisfaça as necessidades do cliente durante todo seu ciclo de vida. Qualidade está relacionada à conformidade com os requisitos e adequação ao uso. Logo, a qualidade é definida pelo cliente. Este documento tem por objetivo descrever o planejamento e gerenciamento de qualidade que irá ocorrer durante a execução do projeto.
 
 #### 1.1 Objetivo do documento
-O Plano de gerenciamento da qualidade define requisitos e padrões da qualidade aplicáveis ao projeto e as suas entregas e descreve como será verificado a conformidade das entregas respeitando a política de qualidade da empresa.
+O plano de gerenciamento de qualidade define requisitos e padrões aplicáveis ao projeto e as suas entregas, descrevendo como será verificado a conformidade das mesmas e respeitando a política de qualidade definida pela empresa.
 
 ### 2. Gerenciamento de qualidade
-Gerenciar a qualidade do projeto requer um plano de qualidade aprovado englobando os principais processos de qualidade definidos abaixo. O plano de qualidade é desenvolvido e aprovado durante a fase de planejamento do projeto para confirmar requisitos e padrões da qualidade aplicáveis ao projeto e as suas entregas e gerenciar os processos de projeto aprovados.
+Gerenciar a qualidade do projeto requer um plano de qualidade aprovado,englobando os principais processos definidos abaixo. Este plano é desenvolvido e aprovado durante a fase de planejamento do projeto.
 
 #### 2.1 Qualidade dos artefatos
 ![Processo de qualidade dos artefatos](images/QualidadeArtefatos.png "Processo de Qualidade dos Artefatos")
@@ -57,7 +59,7 @@ Gerenciar a qualidade do projeto requer um plano de qualidade aprovado engloband
 * __Definir atividades de refatoração e propor melhorias :__ Essa atividade consiste na definição das atividades de refatoração dos pontos identificados no relatório, e proposta de melhorias para impedir novos erros.
 
 #### 2.3 Garantia de qualidade do projeto
-A cada ciclo concluído do projeto serão observados as lições aprendidas e o valor que cada processo agregou na qualidade das entregas e na melhoria dos indicadores monitorados. Os processos serão revisitados e monitorados a fim de garantir sua eficiência e evitar desvios das metas estipuladas. Para isto, o processo de melhoria contínua baseia-se o ciclo PDCA (Plan-Do-Check-Act).
+A cada ciclo concluído do projeto serão observados as lições aprendidas e o valor que cada processo agregou na qualidade das entregas e na melhoria dos indicadores monitorados. Os processos serão revisitados e monitorados a fim de garantir sua eficiência e evitar desvios das metas estipuladas. Para isto, o processo de melhoria contínua baseia-se o ciclo PDCA (_Plan-Do-Check-Act_).
 
 O ciclo PDCA consiste em quatro fases, conforme a seguir:
 * Plan (Planejamento) – responsável por estabelecer metas e objetivos para serem alcançados e padronização dos procedimentos que serão utilizados;
@@ -68,6 +70,8 @@ O ciclo PDCA consiste em quatro fases, conforme a seguir:
 Desta forma, além de promovermos a melhoria contínua dos processos, também buscaremos a satisfação gradativa do cliente.
 
 ### 3. Frequência da Análise de Qualidade
+A análise de qualidade de código é um processo contínuo. Sendo assim, a cada artefato que precise ser elaborado, ao fim de cada iteração que contemple desenvolvimento,ao final de cada sprint, os processos de qualidade de artefatos e de código serão seguidos, para assegurar que o plano de qualidade seja seguido e que o produto final atenda às espectativas do cliente de maneira efetiva.
+
 
 ### 4. Ferramentas
 As ferramentas de qualidades serão utilizadas para verificação das métricas definidas por este plano, sendo executadas de acordo com a frequência de análise também definidas.
@@ -79,7 +83,7 @@ O foco desta ferramenta é localizar más práticas de programação, com base n
 O foco desta ferramenta é localizar possíveis vulnerabilidades de segurança no código. Devido ao escopo do projeto ter diferentes níveis de autorização para utilização do sistema, é interessante verificar estes problemas e corrigir na medida do possível.
 
 #### 4.3 Rubycritic
-O foco desta ferramenta é identificar e mensurar métricas pré-definidas. Ela será executada ao fim de cada iteração/sprint afim de identificar pontos de melhorias do código.
+O foco desta ferramenta é identificar e mensurar métricas pré-definidas. Ela será executada ao fim de cada iteração/sprint a fim de identificar pontos de melhorias do código.
 
 ### 5. Métricas de Código
 Métricas são sistemas de mensuração que quantificam uma tendência, comportamento ou variável de negócio, permitindo medir e avaliar o desempenho de qualquer ação.
@@ -93,7 +97,7 @@ Métricas são sistemas de mensuração que quantificam uma tendência, comporta
 | Checkstyle  | Checa se o código fonte está de acordo com as regras de codificação da linguagem.  |
 | Falhas de Segurança  | Localização de potenciais falhas de segurança no código.  |
 
-Estas métricas serão avaliadas durante a fase de codificação do projeto. Mais especificações das métricas e indicadores estão especificadas no plano GQM.
+Estas métricas serão avaliadas durante a fase de codificação do projeto, e as especificações das métricas e indicadores se encontram no [plano GQM](https://github.com/fga-gpp-mds/Grupo---7-GPP-MDS/wiki/Plano-GQM).
 
 ### 6. Referências Bibliográficas
 * PMI. Um guia do conhecimento em gerenciamento de projetos. Guia PMBOK 5a. ed. - EUA: Project Management Institute, 2013.

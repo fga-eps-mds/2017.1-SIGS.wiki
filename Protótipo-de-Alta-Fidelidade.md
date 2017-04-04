@@ -5,30 +5,25 @@ Documento destinado a apresentação dos Protótipos de Alta Fidelidade, os quai
 
 ## 2. Protótipo de Alta Fidelidade
 
-O protótipo foi desenvolvido utilizando da ferramenta Marvelapp. E encontra-se disponível no link:
-[SIGS](https://marvelapp.com/58139c4)
+O protótipo foi desenvolvido utilizando HTML, CSS e JavaScript e encontra-se disponível 
+[aqui](https://raw.githubusercontent.com/wiki/fga-gpp-mds/Grupo---7-GPP-MDS/prototipo_html.zip). Após realizar o download, descompacte o arquivo e no diretório *SIGS* abra o arquivo *index.html* no navegador web.
 
 
 ## 3. Protótipos
 
-### 3.1 Página Inicial
-![Home](https://raw.githubusercontent.com/wiki/fga-gpp-mds/Grupo---7-GPP-MDS/images/index.png)
+### 3.1 Página de Entrada / Login
+![Home](https://raw.githubusercontent.com/wiki/fga-gpp-mds/Grupo---7-GPP-MDS/images/proto-login.jpg)
 
 ### 3.2 Página de Cadastro
-![Sing Up](https://raw.githubusercontent.com/wiki/fga-gpp-mds/Grupo---7-GPP-MDS/images/singup.png)
+![Sing Up](https://raw.githubusercontent.com/wiki/fga-gpp-mds/Grupo---7-GPP-MDS/images/proto-cadastro.jpg)
 
 
-### 3.3 Página de Login
-![Login](https://raw.githubusercontent.com/wiki/fga-gpp-mds/Grupo---7-GPP-MDS/images/login.png)
+### 3.3 Página Home (usuário logado)
+![Login](https://raw.githubusercontent.com/wiki/fga-gpp-mds/Grupo---7-GPP-MDS/images/proto-home.jpg)
 
 
-### 3.4 Página de Gerência de Usuários
-![User Manager](https://raw.githubusercontent.com/wiki/fga-gpp-mds/Grupo---7-GPP-MDS/images/user_manager.png)
+### 3.4 Página Meus Dados
+![Approve Registration](https://raw.githubusercontent.com/wiki/fga-gpp-mds/Grupo---7-GPP-MDS/images/proto-minha_conta.jpg)
 
-
-### 3.5 Página de Aprovação de Cadastros
-![Approve Registration](https://raw.githubusercontent.com/wiki/fga-gpp-mds/Grupo---7-GPP-MDS/images/approve_registration.png)
-
-
-### 3.6 Página de exibição da Sala
-![Sala](https://raw.githubusercontent.com/wiki/fga-gpp-mds/Grupo---7-GPP-MDS/images/sala.png)
+### 3.5 Página de Gerência de Usuários
+![User Manager](https://raw.githubusercontent.com/wiki/fga-gpp-mds/Grupo---7-GPP-MDS/images/proto-usuarios.jpg)
