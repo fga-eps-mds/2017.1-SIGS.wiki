@@ -4,6 +4,7 @@
 | :---: | :---: | --- | :---: |
 | 02/04/2017 | 1.0 | Elaboração do Documento | Vinícius Carvalho |
 | 05/04/2017 | 1.1 | Justificativa de Métricas | Vinícius Carvalho |
+| 05/04/2017 | 1.2 | Contextualização das Questões | Vinícius Carvalho |
 
 # GQM (Goal, Question, Metric)
 
@@ -22,7 +23,14 @@ O.1 - Qualidade do produto
 ------------------------------------
 
 ## QUESTÕES
-
+<p align="justify">
+O abstraction sheet facilita a comunicação entre a equipe de GQM e a equipe de projeto
+durante o processo e a revisão do plano GQM representando uma visão simplificada do plano
+GQM. O conhecimento adquirido durante uma entrevista é documentado em um abstraction
+sheet. Para completar a compreensão com respeito a uma meta GQM, o conhecimento
+resultando de varias entrevistas com respeito à meta é resumido em um abstraction sheet.
+Conflitos e inconsistências que surgem juntando a informação tem que ser resolvidos em
+follow-up interviews.</p>
 |||
 |:---:|:---:|
 |**Foco na qualidade** <br/> **- Q.1.1** O produto apresenta uma boa manutenibilidade? <br/>|**Fatores de variação** <br/> - A produtividade não atender a expectativa; <br/> - Conhecimento da equipe limitado;|
