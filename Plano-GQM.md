@@ -14,7 +14,7 @@ O.1 - Qualidade do produto
 
 <p align="justify">Dado que o sistema proposto deverá abranger as localidades da Universidade de Brasília e seus funcionários utilizaram o sistema posteriormente. O software em produção será mantido pela equipe do CPD - Centro de Informática da UnB, existe a necessidade de fazer um software com alta manutenibilidade, para que o cliente não tenha problemas em preservá-lo. Isto é, um produto de software documentado, altamente padronizado e com bons indicadores de orientação a objeto. Maior foco será na parte de padronização de código (Folha de estilo) e bons indicadores de orientação a objeto, que serão evidenciados neste plano. Desta forma, o objetivo do GQM é:</p>
 
-|**Analisar**          |código|
+|**Analisar**|código|
 |:---:|:---:|
 |**Com o propósito de**|melhorar|
 |**Com respeito a**    |Manutenibilidade do software|
@@ -31,6 +31,7 @@ sheet. Para completar a compreensão com respeito a uma meta GQM, o conhecimento
 resultando de varias entrevistas com respeito à meta é resumido em um abstraction sheet.
 Conflitos e inconsistências que surgem juntando a informação tem que ser resolvidos em
 follow-up interviews.</p>
+
 |||
 |:---:|:---:|
 |**Foco na qualidade** <br/> **- Q.1.1** O produto apresenta uma boa manutenibilidade? <br/>|**Fatores de variação** <br/> - A produtividade não atender a expectativa; <br/> - Conhecimento da equipe limitado;|
