@@ -3,6 +3,7 @@
 | Data | Versão | Descrição | Autor(es) |
 | :---: | :---: | --- | :---: |
 | 02/04/2017 | 1.0 | Elaboração do Documento | Vinícius Carvalho |
+| 05/04/2017 | 1.1 | Justificativa de Métricas | Vinícius Carvalho |
 
 # GQM (Goal, Question, Metric)
 
@@ -29,7 +30,8 @@ O.1 - Qualidade do produto
 
 ## MÉTRICAS
 
-<p align="justify">Para análise das métricas,  </p>
+<p align="justify">Essa seção descreve as métricas que serão aplicadas ao projeto como padrão de qualidade.<br/>Para cada métrica será dada uma descrição do que é a métrica, seus respectivos indicadores interpretativos, os resultados esperados para o projeto e as melhorias propostas para reverter quadros desfavoráveis, isto é, possíveis medidas que a equipe deve tomar para obter índices positivos quando estes estiverem comprometidos.
+</p>
 
 |Métrica|M.1.1.1 - Cobertura de teste|
 |---|---|
@@ -46,45 +48,44 @@ O.1 - Qualidade do produto
 |---|---|
 |**Objetivo da Medição**|Garantir a manutenibilidade do código, garantindo que o cliente será capaz de evoluir o código.|
 |**Descrição**|Complexidade ciclomática é o número de caminhos independentes dentro do grafo de nós dentro do sistema. Cada nó é um bloco de código sequencial do sistema.<br/>De forma resumida e sucinta, complexidade ciclomática equivale ao número de desvios (ou estruturas condicionais) mais 1. Como a coleta consiste em contar o número de condicionais, a métrica também é chamada de complexidade condicional. Ela indica o número de testes que o fragmento de software precisa ter para cobrir todos caminhos linearmente independentes de execução.[5]|
-|**Fórmula**||
+|**Fórmula**|V(G) = e - n + p<br/>Onde V(G) é a complexidade ciclomática, n = vértice, e = aresta, p = componentes conectados<br/> A média estão é feita, M(V(G)), dando a complexidade ciclomática média por método.|
 |**Escala da Medição**|Racional|
 |**Coleta**|Responsável: Equipe de gerência.<br/> Periodicidade ou Evento: A cada iteração. <br/>Ferramenta: Rubycritic|
 |**Procedimentos**| Será feito o uso da ferramenta no último commit para obter os dados. Será mantido junto com as outras métricas numa tabela para acompanhar o software.|
-|**Análise**| |
+|**Análise**|De acordo com a ferramenta, baseado em conhecimentos empíricos: <br/> 0 a 19 - Nível aceitável <br/> 20 a 60 - Refatoração de método <br/>61 e acima - Muito complexa (perigo)  |
 |**Providências**|Como a métrica de complexidade ciclomática verifica o numero de caminhos independentes no código, é necessário diminuir o número de estruturas que causem isso. Loops, Condicionais e recursividades. Caso a métrica esteja acima do esperado, na primeira semana a equipe de desenvolvimento deve ser alertada e apontada para possíveis materiais de ajuda. Se continuar por uma segunda semana, a equipe de gerência de interferir, participando da manutenção do código.|
 
 |Métrica|M.1.1.3 - Duplicações de Código (Flay)|
 |---|---|
-|**Objetivo da Medição**||
-|**Descrição**||
-|**Fórmula**||
+|**Objetivo da Medição**| Garantir o reaproveitamento de código, reduzindo duplicação de código idêntico ou semelhante.|
+|**Descrição**| A análise estática também pode identificar código idêntico e semelhante. A ferramenta procura árvores de sintaxe grandes e idênticas e também usa correspondência fuzzy para detectar código que difere apenas pelos identificadores e constantes específicos usados.|
+|**Fórmula**|Quantidade de sintaxes idênticas ou semelhantes presentes no código.|
 |**Escala da Medição**|Racional|
 |**Coleta**|Responsável: Equipe de gerência.<br/> Periodicidade ou Evento: A cada iteração. <br/>Ferramenta: Rubycritic|
 |**Procedimentos**| Será feito o uso da ferramenta no último commit da interação para obter os dados. Será mantido junto com as outras métricas numa tabela para acompanhar a evolução do software.|
-|**Análise dos indicadores**| |
+|**Análise dos indicadores**| Os resultados devem apresentar índices abaixo de 25, o que indica um código com pouquíssima duplicação de código e potencialmente manutenível.|
 |**Providências**| Como a métrica de conexões aferente se refere a acoplamento, então esta deve ser tratada diminuindo o número de classes que conversão com a classe em questão. Talvez isso se dê por uma falta de coesão, ou seja, informações que deveriam estar juntas estão em lugares diferentes. Caso a métrica esteja acima do esperado, na primeira semana a equipe de desenvolvimento deve ser alertada e apontada para possíveis materiais de ajuda. Se continuar por uma segunda semana, a equipe de gerência de interferir, participando da manutenção do código.|
 
 |Métrica|M.1.1.4 - Quantidade de Alterações (Churn)|
 |---|---|
-|**Objetivo da Medição**||
-|**Descrição**| |
-|**Fórmula**||
+|**Objetivo da Medição**|Monitorar alterações de arquivos de origem.|
+|**Descrição**| Contagem do número de vezes que uma classe foi modificada no seu histórico de controle de versão. |
+|**Fórmula**|Número de alterações no arquivo.|
 |**Escala da Medição**|Racional|
 |**Coleta**|Responsável: Equipe de gerência.<br/> Periodicidade ou Evento: A cada iteração. <br/>Ferramenta: Rubycritic|
 |**Procedimentos**| Será feito o uso da ferramenta no último commit para obter os dados. Será mantido junto com as outras métricas numa tabela para acompanhar o software.|
-|**Análise**||
-|**Providências**|Caso o indicador esteja acima do esperado, na primeira semana a equipe de desenvolvimento deve ser alertada e apontada para possíveis materiais de ajuda. Se continuar por uma segunda semana, a equipe de gerência de interferir, participando da manutenção do código.|
+|**Análise**| Verificada no indicador I.1|
 
 |Métrica|M.1.1.5 - Checkstyle|
 |---|---|
-|**Objetivo da Medição**||
-|**Descrição**||
+|**Objetivo da Medição**|Garantir a manutenibilidade do código.|
+|**Descrição**|Analisador estático de código para checar se o código fonte está de acordo com as regras de codificação na linguagem especificada. Auxilia nas boas práticas de programação na qual melhora-se a qualidade do código, re-usabilidade, clareza, entre outros fatores.|
 |**Fórmula**|Não se aplica|
 |**Escala da Medição**|Racional|
 |**Coleta**|Responsável: Equipe de gerência.<br/>Periodicidade ou Evento: A cada interação.<br/> Ferramenta: Rubocop|
 |**Procedimentos**| Será feito o uso da ferramenta no último commit para obter os dados. Será mantido junto com as outras métricas numa tabela para acompanhar o software.|
-|**Análise dos indicadores**||
-|**Providências**|  Coesão é um principio que diz que diz que informações conexas devem estar juntas. Para corrigir o problema, provavelmente o agrupamento de informações das classes devem ser mudadas de lugar, até mesmo criando outra classe. Caso a métrica esteja acima do esperado, na primeira semana a equipe de desenvolvimento deve ser alertada e apontada para possíveis materiais de ajuda. Se continuar por uma segunda semana, a equipe de gerência de interferir, participando da manutenção do código.|
+|**Análise dos indicadores**|Indicação de trechos não condizentes com a convenção da linguagem.|
+|**Providências**|  Refatoração do código com o objetivo de seguir as regras e a convenção da linguagem.|
 
 |Métrica|M.1.1.6 - Falhas de Segurança |
 |---|---|
@@ -96,4 +97,17 @@ O.1 - Qualidade do produto
 |**Procedimentos**| Será feito o uso da ferramenta no último commit para obter os dados. Será apresentado um relatório de todos os problemas de segurança encontrados pela ferramenta.|
 |**Análise e indicadores**| A ferramenta Brakeman oferece as seguintes diretrizes:<br/><br/> **Alto**: Muito provável que entrada do usuário seja usada de forma insegura. <br/> **Médio**:Uso inseguro de uma variável, podendo ou não ser entrada do usuário. <br/>**Fraca**:Normalmente significa que a entrada do usuário foi indiretamente usada de uma maneira potencialmente insegura. <br/><br/> O considerado ideal para este projeto é o indicador **Alta**. |
 |**Providências**| Mitigação de vulnerabilidades.|
+
+
+---------------------------------
+|Indicador|I.1 - Turbulência |
+|---|---|
+|**Objetivo**| Verificar partes de código que necessitam d refatoração.|
+|**Descrição**| A relação de Churn e Complexidade nos apresenta os arquivos que estão gerando mais dificuldades para o projeto e para os desenvolvedores.|
+|**Fórmula**|Churn x Complexidade|
+|**Escala da Medição**|Racional|
+|**Coleta**|Responsável: Equipe de gerência.<br/> Periodicidade ou Evento: A cada iteração. <br/>Ferramenta: Turbulence|
+|**Procedimentos**| Será feito o uso da ferramenta no último commit para obter os dados. Será apresentado um relatório de todos os problemas de segurança encontrados pela ferramenta.|
+|**Análise e indicadores**| A ferramenta oferece um gráfico, e a partir da análise dessa figura, utiliza-se as seguintes diretrizes:<br/><br/>**Superior direito** - Classes com alta complexidade e alto churn. Essas são boas prioridades para a refatoração porque seus problemas de manutenção estão afetando os desenvolvedores em uma base regular.<br/>**Superior esquerdo** - Classes com alta complexidade e baixo churn. Um adaptador para conectar-se a um sistema de terceiros complexo pode acabar aqui. É complicado, mas se ninguém tem de trabalhar (ou depurar) esse código, provavelmente vale a pena deixá-lo como está por enquanto.<br/>**Inferior esquerdo** - Classes com baixo churn e baixa complexidade. O melhor tipo de aulas a ter. A maior parte do seu código deve estar neste quadrante.<br/>**Inferior direito** - Classes com baixa complexidade e alto churn. As definições de configuração são um exemplo prototípico. Feito certo, não há muito para refator aqui. |
+|**Providências**| Refatoração do código.|
 
