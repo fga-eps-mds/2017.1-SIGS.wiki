@@ -82,7 +82,7 @@ Atualmente a Universidade de Brasília enfrenta a dificuldade de adequar a deman
 
 <table>
   <tr><th> O problema de         </th><td> realizar a gestão de espaços físicos da UnB manualmente</td></tr>
-  <tr><th> afeta                 </th><td> os membros responsáveis da Prefeitura </td></tr>
+  <tr><th> afeta                 </th><td> os membros responsáveis da Prefeitura e o Coordenadores de Curso</td></tr>
   <tr><th> cujo impacto é        </th><td> um processo de alocação lento e exaustivo</td></tr>
   <tr><th> uma boa solução seria </th><td> automatizar os pedidos de alocação e verificação de disponibilidade e recursos do espaço físico. </td></tr>
 </table>
@@ -128,9 +128,9 @@ Atualmente a Universidade de Brasília enfrenta a dificuldade de adequar a deman
 
 |    Nome    |      Descrição      |                                   Responsabilidades                                  |       Envolvido      |
 |:----------:|:-------------------:|:------------------------------------------------------------------------------------:|:--------------------:|
-| Administrador | Operador do sistema no âmbito da Prefeitura | Reservar, avaliar, homologar e adequar as reservas de salas.| Prefeitura do Campus |
-| Coordenador | Coordenador de um dado curso na universidade | Solicitar a pré-reserva das salas de acordo com as necessidades de cada disciplina | Symone Rodrigues Jardim |
-| SAA | Órgão de execução diretamente vinculado à Vice-Reitoria | Solicitar a pré-reserva das salas para eventos, projetos e monitorias   | Usuário |
+| Assistente Administrativo | Operador do sistema no âmbito da Prefeitura | Responsável pela alocação de salas nos espaços comuns da faculdade. | Symone Rodrigues Jardim |
+| Coordenação | Coordenadores de Curso e seus respectivos assistentes | Responsável pela alocação de salas no espaço do próprio Departamento do Curso e solicitação de reservas no espaço comum da Universidade. | Symone Rodrigues Jardim |
+| Usuário Comum | Usuário sem acesso ao sistema | Solicitar o cadastro ao sistema | Symone Rodrigues Jardim |
 
 
 ### 3.3 Perfis dos Envolvidos
@@ -278,50 +278,38 @@ Atualmente a Universidade de Brasília enfrenta a dificuldade de adequar a deman
 
 ### 3.4 Perfil dos Usuários
 
-#### 3.4.1 Administrador
+#### 3.4.1 Assistente Administrativo
 
-| **Representante** | < Representante da Prefeitura > |
+| **Representante** | Symone Rodrigues Jardim |
 |-----------------------|--------------------------------------------------------------------------------------------------------------------------------------------------|
-| **Descrição** | Responsável atual pelo processo de alocação e gerenciamento das salas dentro do Campus Darcy Ribeiro. |
-| **Tipo** | < Consultar grau de instrução das pessoas responsáveis pela alocação de salas na Prefeitura > |
-| **Responsabilidades** | Homologar as reservas de salas e adequar os mapas das mesmas de acordo com a necessidade do campus. |
+| **Descrição** | Responsável atual pelo processo de alocação e gerenciamento das salas comuns dentro do Campus Darcy Ribeiro. |
+| **Tipo** | Assistente Administrativo que atua na Prefeitura da Universidade |
+| **Responsabilidades** | Gerenciar a reserva de salas no espaço comum da Universiade, avaliando e aprovando as solicitações de cada Coordenador de curso.  |
 | **Critérios de Sucesso**  | Obter um software resultante capaz de automatizar o processo de alocação de salas, prevenindo choques de horários e longas distâncias entre salas do mesmo curso. |
 | **Envolvimento** | Usuário final do sistema. |
 | **Produtos Liberados** | - Relação de disponibilidade das salas; <br> - Informações técnicas de cada sala; <br> - Relatório de Disciplinas Alocadas com suas respectivas salas.|
 | **Comentários** | |
 
-#### 3.4.2 Coordenador
+#### 3.4.2 Coordenação
 
 | **Representante** | Symone Rodrigues Jardim |
 |-----------------------|--------------------------------------------------------------------------------------------------------------------------------------------------|
-| **Descrição** | Responsável pela listagem das disciplinas de seu respectivo curso, contendo a relaçao de demanda, horários e necessidades de cada disciplina.|
-| **Tipo** | Mestres e Doutores que lecionam na universidade e atuam no cargo de Coordenador de Curso. |
-| **Responsabilidades** | Fornecer as informações de cada turma necessárias para realizar a alocação da disciplina no sistema.|
+| **Descrição** | Responsável pela alocação das salas próprias de um curso. |
+| **Tipo** | Mestres e Doutores que lecionam na universidade e atuam no cargo de Coordenador de Curso, além de seus respectivos assistentes. |
+| **Responsabilidades** | Fornecer as informações necessárias para a alocação de cada turma, caso necessário, solicitar a reserva de salas no espaço comum da faculdade.|
 | **Critérios de Sucesso**  | Obter um software resultante capaz de automatizar o processo de alocação de salas, prevenindo choques de horários e longas distâncias entre salas do mesmo curso. |
 | **Envolvimento** | Usuário final do sistema. |
 | **Produtos Liberados** | Solicitação contendo as informações necessárias para alocar as disciplinas do seu respectivo curso. |
-| **Comentários** | |
-
-#### 3.4.3 SAA
-
-| **Representante** | Maria Luiza de Souza Rodrigues |
-|-----------------------|--------------------------------------------------------------------------------------------------------------------------------------------------|
-| **Descrição** | Orgão executivo vinculado a Vice-Reitoria, ao qual compete o controle das atividades acadêmicas realizadas da Universidade. |
-| **Tipo** | Secretários |
-| **Responsabilidades** | Realizar a reserva de salas quanto às solicitações para projetos, monitoria e eventos externos à Universidade. |
-| **Critérios de Sucesso** | Obter um software resultante capaz de indicar e reservar as salas disponíveis no sistema. |
-| **Envolvimento** | Usuário final do sistema. |
-| **Produtos Liberados** | Gerado documento de confirmação de reserva. |
-| **Comentários**| |
+| **Comentários** |  |
 
 ### 3.5 Principais Necessidades dos Usuários ou dos Envolvidos
 
 | Necessidade | Prioridade | Preocupação | Solução Atual | Solução Proposta |
 | ----------- | ---------- | ----------- | ------------- | ---------------- |
-| Reservar Sala | |  Choque de horário entre disciplinas; Curso prioritário sob determinadas salas; Período de expiração da reserva para evitar a inutilização dos espaços físicos; Disciplinas comuns podem ter mais de um curso associado a mesma turma. | Verificação manual do mapa de sala elaborado para o semestre. | Categorizar as salas entre disponíveis e ocupadas, de forma que as salas já ocupadas em determinado horário não sejam dispostas para o usuário escolher. |
+| Reservar Sala | |  Choque de horário entre disciplinas; Curso prioritário sob determinadas salas; Período de expiração da reserva para evitar a inutilização dos espaços físicos; Disciplinas comuns podem ter mais de um curso associado a mesma turma. | Verificação manual do mapa de sala elaborado para o semestre. | - Categorizar as salas entre disponíveis e ocupadas, de forma que as salas já ocupadas em determinado horário não sejam dispostas para o usuário escolher; <br> - Controle temporal sobre o período letivo; <br> - Permitir ao Coordenador associar cursos diferentes a uma determinada turma, além do seu próprio.|
 | Minimizar a distância percorrida pelo aluno entre as trocas de sala |  | Manter as aulas de um mesmo curso, preferencialmente, a no máximo 1km de distância das outras aulas do mesmo curso. | Não possui | Agrupar as salas com base em seus respctivos prédios e departamentos, além de segregar o espaço comum da faculdade em Norte e Sul, de forma que um dado curso ofereça todas as suas disciplinas somente em uma dessas regiões. |
-| Notificar a Prefeitura quando houver uma troca de sala |  | Caso o professor opte por utilizar uma sala diferente da alocada para ele, o mesmo deve notificar a Prefeitura para que a sala originalmente alocada seja disponibilizada no sistema e evite a inutilização da mesma durante o semestre. | Não possui | O sistema deverá fornecer a possibilidade de solicitar troca de sala. |
-| Sinalização de salas inapropriadas ou dificultosas para o uso. |  | Informar as condições e recursos dispostos na sala para evitar transtornos e a troca desnecessária de salas. | Não Possui | Disponibilizar ao usuário <Definir o usuario com a Cliente> um formulário para informar as condições de uso da sala. |
+| Realizar trocas de salas |  | Caso haja a necessiade, deve ser possível realizar mudanças no quadro de alocações. | Não possui | O sistema deverá fornecer a possibilidade de realocar uma turma em outra sala a escolha do usuário. |
+| Descrição dos recursos contidos em cada Sala |  | Informar as condições e recursos dispostos na sala para garantir, já na alocação, que uma sala contemple as necessidades de uma dada Disciplina. | Não Possui | Disponibilizar ao usuário a possibilidade de descrever cada sala. |
 
 
 ### 3.6 Alternativas e Concorrência
