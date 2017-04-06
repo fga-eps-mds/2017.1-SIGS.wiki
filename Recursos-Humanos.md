@@ -3,7 +3,7 @@
 |Data|Versão|Descrição|Autor(es)|
 |----|------|---------|---------|
 |04/04/2017|0.1|Criação do documento|Caio Felipe|
-
+|05/04/2017|0.2|Revisões do documento|Caio Felipe|
 
 ## Sumário
 
