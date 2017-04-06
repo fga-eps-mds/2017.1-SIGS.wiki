@@ -9,7 +9,8 @@
 ## Sumário
 
 [1. Introdução](#1-introdução)   
-[2. Papéis e Responsabilidades](#2-papéis-e-responsabilidades) [3. Distribuição da Gestão](#3-distribuição-da-gestão)  
+[2. Papéis e Responsabilidades](#2-papéis-e-responsabilidades)  
+[3. Distribuição da Gestão](#3-distribuição-da-gestão)  
 [4. Treinamentos](#4-treinamentos)   
 [5. Acompanhamento](#5-acompanhamento)   
 [6. Referências](#6-referências)
@@ -18,7 +19,7 @@
 Este documento tem como objetivo gerenciar os recursos humanos relacionados ao projeto desenvolvido entre as disciplinas de Gestão de Projeto e Portfólio (GPP) e Métodos de Desenvolvimento de _Software_ (MDS), discorrendo sobre os papéis e responsabilidades dos mesmos.
 
 ## 2. Papéis e Responsabilidades
-De acordo com o escopo proveniente das disciplinas, onde o projeto está sendo realizado (GPP e MDS), são elencados papéis para os 12 membros da equipe de projeto seguindo o perfil da disciplina ao qual pertencem. Neste caso, temos 2 papéis: Desenvolvedor e Gerente de Projeto.
+De acordo com o escopo proveniente das disciplinas, onde o projeto está sendo realizado (GPP e MDS), são elencados papéis para os 12 membros da equipe de projeto seguindo o perfil da disciplina ao qual pertencem. Neste caso, temos 2 papéis: Desenvolvedor e Gerente de Projeto. Os membros definidos para cada um dos papéis podem ser encontrados no documento de [Recursos Humanos](https://github.com/fga-gpp-mds/Grupo---7-GPP-MDS/wiki/Recursos-Humanos).
 
 ### 2.1 Desenvolvedor
 
@@ -59,13 +60,13 @@ Atribuição à qual compete executar o monitoramente e controle dos riscos do p
 Atribuição à qual compete manter a relação entre os interessados, apresentando informações do andamento do projeto e contribuindo para que o interesse se mantenha.
 
 ### 3.7 Controlar comunicação
-Atribuição à qual compete garantir a boa comunicação entre os interessados, a partir dos meios de comunicação definidos no [Plano de Gerenciamento de Comunicação]((https://github.com/fga-gpp-mds/Grupo---7-GPP-MDS/wiki/Plano-de-Gerenciamento-de-Comunicação).
+Atribuição à qual compete garantir a boa comunicação entre os interessados, a partir dos meios de comunicação definidos no [Plano de Gerenciamento de Comunicação](https://github.com/fga-gpp-mds/Grupo---7-GPP-MDS/wiki/Plano-de-Gerenciamento-de-Comunicação).
 
 ## 4. Treinamentos
 Para alcançar os objetivos propostos pelo projeto, a equipe de gerência deve proporcionar aos desenvolvedores treinamentos, para garantir a capacitação e nivelamento da equipe nas tecnologias selecionadas. O [Plano de Treinamento](https://github.com/fga-gpp-mds/Grupo---7-GPP-MDS/wiki/Plano-de-Treinamento) lista datas e conteúdo de cada um dos treinamentos a serem ministrados pelos gerentes.
 
 ## 5. Acompanhamento
-Para execução do monitoramento e controle dos recurso humanos individualmente, serão utilizadas as planilhas de horas de trabalho, a planilha de frequência em reuniões, e a utilização dos softwares definidos no [Plano de Gerenciamento de Comunicação]((https://github.com/fga-gpp-mds/Grupo---7-GPP-MDS/wiki/Plano-de-Gerenciamento-de-Comunicação).
+Para execução do monitoramento e controle dos recurso humanos individualmente, serão utilizadas as planilhas de horas de trabalho, a planilha de frequência em reuniões, e a utilização dos softwares definidos no [Plano de Gerenciamento de Comunicação](https://github.com/fga-gpp-mds/Grupo---7-GPP-MDS/wiki/Plano-de-Gerenciamento-de-Comunicação).
 
 ## 6. Referências
 PMI. Um guia do conhecimento em gerenciamento de projetos. Guia PMBOK® 5a. ed. – EUA: Project Management Institute, 2013.
