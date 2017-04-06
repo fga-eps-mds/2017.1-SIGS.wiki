@@ -8,8 +8,8 @@
 ## Sumário
 
 [1. Introdução](#1-introdução)   
-[2. Papéis](#2-papéis-e-responsabilidades)
-[3. Atribuições e Responsáveis](#4-atribuições-e-responsáveis)
+[2. Papéis](#2-papéis-e-responsabilidades)  
+[3. Atribuições e Responsáveis](#3-atribuições-e-responsáveis)  
 [4. Referências](#5-referências)
 
 ## 1. Introdução
