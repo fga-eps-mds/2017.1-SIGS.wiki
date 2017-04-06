@@ -42,7 +42,7 @@ Este documento tem como objetivo descrever os recursos humanos relacionados ao p
 
 ## 3. Atribuições e Responsáveis
 
-|Atribuição|Gestor|                          
+|Atribuição|Responsável|                          
 |-------|----------|           
 |Realizar controle de qualidade|Caio Felipe Dias Nunes|           
 |Validar e controlar Escopo|Gesiel dos Santos Freitas|
