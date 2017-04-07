@@ -76,6 +76,7 @@ O Auxiliar do departamento pode fazer tudo que um coordenador faz no sistema.
 
 ### 4.3  Descrição dos Casos de Uso
 
+<<<<<<< HEAD
 <b>UC01 - Visualizar, editar e excluir usuário</b>
 
 Esse caso de uso permite que todos os usuários com cadastro aprovado  possam editar, remover e visualizar seus dados.

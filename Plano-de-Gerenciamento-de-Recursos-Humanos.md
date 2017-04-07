@@ -4,30 +4,24 @@
 |----|------|---------|---------|
 |18/03/2017|0.1|Criação do documento|Caio Felipe|
 |20/03/2017|0.2|Correções ortográficas e adição de "Competências"|Caio Felipe|
+|05/04/2017|0.3|Correções gerais no documento, inserção do tópico de "Acompanhamento"|Caio Felipe|
 
 ## Sumário
 
 [1. Introdução](#1-introdução)   
-[2. Papéis e Responsabilidades](#2-papéis-e-responsabilidades)   
-[3. Treinamentos](#3-treinamentos)   
+[2. Papéis e Responsabilidades](#2-papéis-e-responsabilidades)  
+[3. Distribuição da Gestão](#3-distribuição-da-gestão)  
+[4. Treinamentos](#4-treinamentos)   
+[5. Acompanhamento](#5-acompanhamento)   
+[6. Referências](#6-referências)
 
 ## 1. Introdução
 Este documento tem como objetivo gerenciar os recursos humanos relacionados ao projeto desenvolvido entre as disciplinas de Gestão de Projeto e Portfólio (GPP) e Métodos de Desenvolvimento de _Software_ (MDS), discorrendo sobre os papéis e responsabilidades dos mesmos.
 
 ## 2. Papéis e Responsabilidades
-De acordo com o escopo proveniente das disciplinas, onde o projeto está sendo realizado (GPP e MDS), são elencados papéis para os 12 membros da equipe de projeto (6 GPP, 7 MDS) seguindo o perfil da disciplina ao qual pertencem. Neste caso, temos 2 papéis: Desenvolvedor e Gerente de Projeto.
+De acordo com o escopo proveniente das disciplinas, onde o projeto está sendo realizado (GPP e MDS), são elencados papéis para os 12 membros da equipe de projeto seguindo o perfil da disciplina ao qual pertencem. Neste caso, temos 2 papéis: Desenvolvedor e Gerente de Projeto. Os membros definidos para cada um dos papéis podem ser encontrados no documento de [Recursos Humanos](https://github.com/fga-gpp-mds/Grupo---7-GPP-MDS/wiki/Recursos-Humanos).
 
 ### 2.1 Desenvolvedor
-
-|Membros|Disciplina|                                  
-|-------|----------|           
-|Ateldy Borges Brasil Filho| MDS |           
-|Bruno Matias Casas|MDS|
-|Carlos Enrique Rodrigues Aragon|MDS|
-|Daniel Marques Rangel|MDS|
-|Francisco Wallacy Coutinho Braz|MDS|
-|Iasmim Santos Mendes|MDS|
-|Rodrigo Dadamos Lopes da Silva|MDS|
 
 |Responsabilidade|Competências|
 |----------------|-----------|
@@ -37,14 +31,6 @@ De acordo com o escopo proveniente das disciplinas, onde o projeto está sendo r
 
 ### 2.2 Gerente de Projeto
 
-|Membros|Disciplina|                                  
-|-------|----------|           
-|Caio Felipe Dias Nunes| GPP |           
-|Gesiel dos Santos Freitas|GPP|
-|João Paulo Busche da Cruz|GPP|
-|Vinicius da Silva Carvalho|GPP|
-|Vinicius Pinheiro da Silva Corrêa|GPP|
-
 |Responsabilidade|Competências|
 |----------------|------------|
 |Planejar,monitorar e controlar o andamento do projeto| Realizar treinamentos de capacitação da equipe|
@@ -52,5 +38,35 @@ De acordo com o escopo proveniente das disciplinas, onde o projeto está sendo r
 |Garantir a qualidade do produto final|Auxiliar na adaptação da equipe às possíveis mudanças|
 |Lidar com os riscos|
 
-## 3. Treinamentos
+## 3. Distribuição da Gestão
+Dentro do papel de Gerente de Projeto, foram definidas atribuições específicas para cada um dos gerentes:
+
+### 3.1 Validar e Controlar o escopo
+Compete ao gerente de projeto controlar o escopo definido para que este esteja de acordo com contexto da disciplina, sendo validado com o cliente até onde pode ser desenvolvida a solução necessária.
+
+### 3.2 Controlar o cronograma
+Atribução à qual compete o controle sobre prazos previstos, cobranças de atividades que tenham ultrapassado o prazo estipulado e elaboração coerente das datas conforme a necessidade de tempo para cada uma das atividades.
+
+### 3.3 Controlar custos
+Atribuição à qual compete controle sobre o custo do projeto para que não ultrapasse o valor planejado, e auxilie no controle do trabalho realizado de forma a previnir falta ou excesso de trabalho.
+
+### 3.4 Realizar controle de qualidade
+Atribuição à qual compete executar o plano de métricas definido previamente no [Plano de Gerenciamento de Qualidade](https://github.com/fga-gpp-mds/Grupo---7-GPP-MDS/wiki/Plano-de-Gerenciamento-de-Qualidade), afim de assegurar à qualidade do sistema.
+
+### 3.5 Monitorar e controlar riscos
+Atribuição à qual compete executar o monitoramente e controle dos riscos do projeto, definindo suas prioridades e chances de afetar diretamente o projeto.
+
+### 3.6 Monitorar Gerenciamento das Partes Interessadas
+Atribuição à qual compete manter a relação entre os interessados, apresentando informações do andamento do projeto e contribuindo para que o interesse se mantenha.
+
+### 3.7 Controlar comunicação
+Atribuição à qual compete garantir a boa comunicação entre os interessados, a partir dos meios de comunicação definidos no [Plano de Gerenciamento de Comunicação](https://github.com/fga-gpp-mds/Grupo---7-GPP-MDS/wiki/Plano-de-Gerenciamento-de-Comunicação).
+
+## 4. Treinamentos
 Para alcançar os objetivos propostos pelo projeto, a equipe de gerência deve proporcionar aos desenvolvedores treinamentos, para garantir a capacitação e nivelamento da equipe nas tecnologias selecionadas. O [Plano de Treinamento](https://github.com/fga-gpp-mds/Grupo---7-GPP-MDS/wiki/Plano-de-Treinamento) lista datas e conteúdo de cada um dos treinamentos a serem ministrados pelos gerentes.
+
+## 5. Acompanhamento
+Para execução do monitoramento e controle dos recurso humanos individualmente, serão utilizadas as planilhas de horas de trabalho, a planilha de frequência em reuniões, e a utilização dos softwares definidos no [Plano de Gerenciamento de Comunicação](https://github.com/fga-gpp-mds/Grupo---7-GPP-MDS/wiki/Plano-de-Gerenciamento-de-Comunicação).
+
+## 6. Referências
+PMI. Um guia do conhecimento em gerenciamento de projetos. Guia PMBOK® 5a. ed. – EUA: Project Management Institute, 2013.
