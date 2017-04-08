@@ -49,7 +49,7 @@ Os responsáveis por ministrar os treinamentos serão os membros da disciplina d
 |**7** | 25/03/2017                 |08:00 até 12:00   | Front-End       | Gesiel Freitas    |
 |**8** | 28/03/2017                 |18:00 até 20:00   | Reforço Back-End| Lucas Andrade     |
 |**9** | 30/03/2017                 |18:00 até 20:00   | Reforço Back-End| Caio Nunes        |
-|**10** | 01/04/2017                |08:00 até 12:00   | Testes          | João Paulo Busche |
+|**10** | 08/04/2017                |08:00 até 12:00   | Testes          | João Paulo Busche |
 |**11** | 25/04/2017                |18:00 até 20:00   | Metodologia Ágil| Gesiel Freitas    |
 
 ### 6 - Detalhamento dos tópicos dos treinamentos
