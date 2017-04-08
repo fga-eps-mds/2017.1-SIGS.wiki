@@ -22,6 +22,7 @@
 #### Desenvolvimento do _Software_
 * [Documento de Visão](https://github.com/fga-gpp-mds/Grupo---7-GPP-MDS/wiki/Documento-de-Vis%C3%A3o)
 * [Documento de Arquitetura](https://github.com/fga-gpp-mds/Grupo---7-GPP-MDS/wiki/Documento-de-Arquitetura)
+*  [Diagrama de Classe](https://github.com/fga-gpp-mds/2017.1-SIGS/wiki/Diagrama-de-Classe)
 * [Especificação dos Casos de Uso](https://github.com/fga-gpp-mds/2017.1-SIGS/wiki/Especifica%C3%A7%C3%A3o-dos-casos-de-uso)
 * [Especificação dos Casos de Teste](https://github.com/fga-gpp-mds/2017.1-SIGS/wiki/Especifica%C3%A7%C3%A3o-dos-casos-de-teste)
 * [Protótipo de Alta Fidelidade](https://github.com/fga-gpp-mds/Grupo---7-GPP-MDS/wiki/Protótipo-de-Alta-Fidelidade)
