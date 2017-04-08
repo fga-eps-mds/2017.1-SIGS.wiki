@@ -13,6 +13,7 @@
 |**29/03/17**| Wallacy Braz |0.6| Introdução|
 |**02/04/17**| Bruno Matias Casas |0.7| Refatoração - Descrição dos Casos de Uso |
 |**04/04/17**| Bruno Matias Casas |1.0| Refatoração - Descrição dos Casos de Uso |
+|**08/04/17**| Bruno Matias Casas |1.0| Refatoração - Diagrama e Descrição dos Casos de Uso |
 -----
 
 [1. Introdução](#1-introdução)<br>
@@ -60,7 +61,7 @@ O Coordenador pode manter sessão, visualizar, editar e excluir usuário, pode t
 
 ### 4.1.2 Assistente administrativo
 
-O assistente administrativo pode manter sessão, visualizar, editar e excluir usuário, aprovar cadastro, gerenciar alocação, aprovar pré-alocação, gerenciar usuário, manter sala, visualizar alocações e gerar relatórios em relação às alocações no sistema.
+O assistente administrativo pode manter sessão, visualizar, editar e excluir usuário, aprovar cadastro, gerenciar alocação, aprovar pré-alocação, gerenciar usuários, administar salas, visualizar alocações e gerar relatórios em relação às alocações no sistema.
 
 ### 4.1.3 Usuário comum
 
@@ -72,52 +73,48 @@ O Auxiliar do departamento pode fazer tudo que um coordenador faz no sistema.
 
 ### 4.2   Diagrama de caso de uso
 
-![UFSCar_SAS](https://raw.githubusercontent.com/wiki/fga-gpp-mds/Grupo---7-GPP-MDS/images/UseCase_Diagram16.0.png)
+![UFSCar_SAS](https://raw.githubusercontent.com/wiki/fga-gpp-mds/Grupo---7-GPP-MDS/images/UseCase_Diagram17.0.png)
 
 ### 4.3  Descrição dos Casos de Uso
 
-<b>UC01 - Visualizar, editar e excluir usuário</b>
+<b>UC01 - Gerenciar usuário</b>
 
-Esse caso de uso permite que todos os usuários com cadastro aprovado  possam editar, remover e visualizar seus dados.
+Esse caso de uso permite que todos os usuários com cadastro aprovado possam editar, remover e visualizar seus dados, com exceção do assistente administrativo que pode editar remover e visualizar os dados de todos os usuários.
 
 <b>UC02 - Manter sessão:</b>
 
 Esse caso de uso permite que todos os usuários com cadastro aprovado possam logar e deslogar do sistema.
 
-<b>UC03 - Visualizar Alocação:</b>
+<b>UC03 - Visualizar alocação:</b>
 
 Esse caso de uso permite aos usuários logados no sistema visualizarem as salas já alocadas à uma determinada disciplina e seus respectivos dias e horários.
 
-<b>UC04 - Solicitar Alocação:</b>
+<b>UC04 - Solicitar alocação em espaço comum:</b>
 
 Esse caso de uso permite ao coordenador e ao auxiliar do departamento solicitarem alocação de disciplinas, onde iram pré-aloca-las a fim de serem aprovadas pelo assistente administrativo e serem organizadas e alocadas em espaço comum.
 
-<b>UC05 - Aprovar cadastro:</b>
+<b>UC05 - Aprovar cadastro de usuário:</b>
 
 Esse caso de uso permite que o assistente administrativo possa aprovar uma solicitação de cadastro feita por um usuário comum.
 
-<b>UC06 - Gerenciar alocações solicitadas:</b>
+<b>UC06 - Gerenciar solicitadas de espaço comum:</b>
 
 Esse caso de uso permite  ao assistente administrativo desalocar uma sala de uma disciplina, alocar disciplinas em salas vazias e alterar qualquer instância de alocação, após feita uma solicitação pelo coordenador ou auxiliar do departamento.
 
-<b>UC07 - Gerenciar usuário:</b>
-
-Esse caso de uso permite ao assistente administrativo remover cadastro ou alterar dados de usuários.
-
-<b>UC08 - Gerar relatório:</b>
+<b>UC07 - Gerar relatório:</b>
 
 Esse caso de uso permite a todos os usuários logados gerar relatórios referentes à alocação de sala.
 
-<b>UC09 - Gerenciar alocação:</b>
+<b>UC08 - Manter alocações:</b>
 
 Esse caso de uso permite que o coordenador e o auxiliar do departamento
 possam alocar e realocar disciplinas em salas que são ditas do departamento, que pode ser referente ao curso no caso do coordenador.
 
-<b>UC10 -Solicitar cadastro:</b>
+<b>UC09 -Solicitar cadastro de usuário:</b>
 
 Esse caso de uso permite ao usuário comum preencher dados de seu cadastro e  solicitar sua aprovação.
 
-<b>UC11 -Manter sala:</b>
+<b>UC10 -Administar sala:</b>
 
 Esse caso de uso permite ao assistente administrativo adicionar, remover e alterar dados de uma sala.
 
@@ -145,5 +142,5 @@ Em uma estrutura comum, os pacotes de uma aplicação Ruby on Rails se comportam
 	<li>config: Os arquivos de configuração se encontram neste pacote.</li>
 	<li>db: Pacote que guarda configurações específicas referentes ao banco de dados.</li>
 	<li>log: Arquivos de log.</li>
-	<li>test: Essa pacote é responsável por armazenar os arquivos que cuidam dos testes do sistema. 
+	<li>test: Essa pacote é responsável por armazenar os arquivos que cuidam dos testes do sistema.
 <ul/>
