@@ -5,7 +5,12 @@
 # Alocação de Salas
 |#|Termo|Significado|
 |---|---|---|
-||Administrar|Criar, editar e excluir|
+||Manter|Criar, editar, visualizar e excluir|
+||Gerenciar|Visualizar, editar e excluir|
+||Administrar|Editar e visualizar|
 ||DEG|Decanato de Graduação|
 ||UnB|Universidade de Brasília|
-||DIEG|Diretoria de Inovação e |
+||DIEG|Diretoria de Inovação de Ensino e Graduação|
+||SIGS|Sistema Inteligente de Gestão de Sala|
+||MDS|Métodos de Desenvolvimento de Software|
+||GPP|Gestão de Portifólios e Projetos de Software|
