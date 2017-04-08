@@ -8,7 +8,7 @@ O presente documento visa fornecer de uma perspectiva gráfica as entidades que 
 
 Versão 2.1
 
-![classDiagram_2.1](https://raw.githubusercontent.com/wiki/fga-gpp-mds/2017.1-SIGS.wiki/images/classDiagram_2.1.png)
+![classDiagram_2.1](https://raw.githubusercontent.com/wiki/fga-gpp-mds/2017.1-SIGS/images/classDiagram_2.1.png)
 
 ## 3. Histórico de Versões
 
