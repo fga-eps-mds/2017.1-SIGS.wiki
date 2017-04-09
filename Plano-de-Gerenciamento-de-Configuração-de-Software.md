@@ -2,10 +2,11 @@
 
 | Data       | Responsável          |Versão   | Mudança realizada                            |  
 |------------|----------------------|---|--------------------------------------------------- |
-|**16/03/17**|  Vinícius Carvalho   | 0.1  | Criação do Documento de Configuração de Software| 
-|**18/03/17**|  Vinícius Carvalho   | 0.2  | Inserção dos subtópicos "Visão Geral","Finalidade" e "Escopo"| 
+|**16/03/17**|  Vinícius Carvalho   | 0.1  | Criação do Documento de Configuração de Software|
+|**18/03/17**|  Vinícius Carvalho   | 0.2  | Inserção dos subtópicos "Visão Geral","Finalidade" e "Escopo"|
 |**18/03/17**|  Vinícius Carvalho   | 0.3  | Inserção do tópico "Ambiente"                   |
 |**25/03/17**|  Lucas Andrade       | 0.8  | Revisão geral                                   |
+|**09/04/17**|  Vinicius Pinheiro   | 0.9  | Revisão geral                                   |
 
 ## 1 Introdução
 O Plano de Gerência de Configuração do SIGS (Sistema Inteligente de Alocação de Salas) apresenta todas as tarefas do Gerenciamento de configuração e mudanças no projeto, para garantir a sua integridade e manter o domínio das mudanças ocorridas durante o desenvolvimento. Neste documento detalha-se toda a infraestrutura utilizada nesse projeto. São definidos itens como: uma padronização para os documentos, uma ferramenta de controle da instalação da aplicação, preparo do ambiente de desenvolvimento de forma otimizada, integração ferramenta de controle de testes e por fim relatar os resultados da implantação da gerência de configuração de software. Para isso, devem ser seguidas diretrizes apresentadas em tópicos pelo plano de gerência.
@@ -35,7 +36,7 @@ Todos os artefatos devem estar localizados nesta wiki e dentro de sua categoria.
 Dentro dos respectivos períodos para entrega de uma versão estável e executável do software, divididas em _Release_ 1 e _Release_ 2.
 
 ### 2.3 Versão dos Artefatos
-O versionamento dos artefatos será feito por tabela de Histórico de Versão no próprio documento e também pelo próprio Serviço de _Web Hosting_ Compartilhado Github,onde cada alteração deve ser feita diretamente no artefato na wiki. 
+O versionamento dos artefatos será feito por tabela de Histórico de Versão no próprio documento. Os artefatos podem ser desenvolvidos na ferramenta Google Drive, ou diretamente na wiki deste GitHub.
 
 ### 2.4 _Baseline_ do Projeto
 
@@ -43,11 +44,15 @@ A baseline será gerada a cada fim de iteração do projeto, tendo assim um incr
 
 ### 2.5 _Branches_
 Essa seção determina as políticas de _branches_ utilizada no processo.
-
-* Só poderão ser criadas _branches_ relacionadas a casos de usos à serem implementados ou para mudanças no sistema; 
-* O nome da _branch_ deve seguir o modelo `uc<número do caso de uso em dois dígitos>_<nome do caso de uso>` ou `cr<número da _milestone_>_<número da issue>_<nome da _issue_>`.
+* Haverão duas _branches_ principais, a **master** e a **development**;
+* A master manterá a versão entregável do projeto;
+* A _development_ será utilizada para a equipe de gestão avaliar os _commits_ e coletar as métricas;
+* O incremento à master, ocorrerá através de _pull request_ advindo da _development_ e será de responsabilidade exclusiva da equipe de gestão;
+* O incremento à _development_ ocorrerá através de _pull request_ advindo das branches de desenvolvimento, onde a aceitação ou recusa do _pull request_ será de responsabilidade da equipe de gestão;
+* Só poderão ser criadas _branches_ de desenvolvimento apenas se forem relacionadas a casos de usos à serem implementados ou para mudanças no sistema;
+* O nome das _branches_ de desenvolvimento devem seguir o modelo `uc<número do caso de uso em dois dígitos>_<nome do caso de uso>` ou `cr<número da _milestone_>_<número da issue>_<nome da _issue_>`.
 Obs.: Se o nome do caso de uso/mudanças no sistema conter espaços, estes devem ser substituídos por `underline` e todas as letras devem ser minúsculas.
- 
+
 
 ## 3. Controle de Mudança
 
@@ -59,7 +64,7 @@ Após a criação da _milestone_, deve ser criado uma _issue_ para cada solicita
 * Data da Solicitação;
 * Data da Aprovação;
 * Quem aprovou a alteração;
-* Especificação da alteração. 
+* Especificação da alteração.
 
 A _issue_ deve ser ligada a sua _milestone_. O uso da _milestone_ é para agrupar algumas solicitações em um pacote de alterações com prazo de entrega.
 
@@ -79,7 +84,7 @@ O Vagrant é uma ferramenta para a construção de ambientes de desenvolvimento 
 
 Acesse o [Tutorial de Instalação do ambiente](https://github.com/fga-gpp-mds/Grupo---7-GPP-MDS/wiki/Comandos-de-Instala%C3%A7%C3%A3o-do-Ambiente).
 
-### 5.2 Puppet 
+### 5.2 Puppet
 É uma ferramenta livre que usa uma linguagem declarativa para configurar sistemas operacionais. Ele automatiza o processo de entrega de software, permitindo o provisionamento de máquinas físicas ou virtuais, a orquestração, a emissão de relatórios, ou ainda a distribuição de códigos em fase inicial de desenvolvimento, testes, lançamentos ou atualizações.
 
 A automatização da instalação de pacotes foi realizada através do provisionador Puppet, os comandos deste provisionador são escritos em arquivos chamados ''manifests'', com uma linguagem baseada no Ruby. O ''manifest'' utilizado no projeto está exemplificado a seguir, nele é executado um ''update'' do sistema e são instaladas as seguintes dependências: ...
@@ -87,7 +92,7 @@ A automatização da instalação de pacotes foi realizada através do provision
 O puppet na declaração de suas classes tem alguns comandos que podem ser utilizados, os usados aqui foram o exec{}(executa shell code), o package{}(gerencia pacotes), file{}(gerencia arquivos) e service{}(gerencia serviços)
 
 ## 6. Ferramentas
-A tabela abaixo descreve as ferramentas que serão utilizadas no desenvolvimento do projeto XXX.
+A tabela abaixo descreve as ferramentas que serão utilizadas no desenvolvimento do projeto SIGS.
 
 |Ferramenta   |Descrição                                                                             |
 |-------------|--------------------------------------------------------------------------------------|  
@@ -97,7 +102,7 @@ A tabela abaixo descreve as ferramentas que serão utilizadas no desenvolvimento
 |Heroku       | Deploy contínuo                                                                      |
 
 ### 6.1 TravisCI
-O Travis CI proporciona um ambiente de build padrão e um conjunto padrão de etapas para cada linguagem de programação. É possível personalizar qualquer passo neste processo através do arquivo '''.travis.yml'''. O Travis CI usa o arquivo .travis.yml na raiz do repositório para tomar conhecimento sobre o projeto e como  a build deve ser executada. O travis.yml pode ser escrito de forma minimalista ou detalhado. Alguns exemplos de que tipo de informação o arquivo .travis.yml pode ter:
+O Travis CI proporciona um ambiente de build padrão e um conjunto padrão de etapas para cada linguagem de programação. É possível personalizar qualquer passo neste processo através do arquivo ''.travis.yml''. O Travis CI usa o arquivo .travis.yml na raiz do repositório para tomar conhecimento sobre o projeto e como  a build deve ser executada. O travis.yml pode ser escrito de forma minimalista ou detalhado. Alguns exemplos de que tipo de informação o arquivo .travis.yml pode ter:
 * Que linguagem de programação o projeto usa;
 * Quais comandos ou scripts devem ser executados antes de cada compilação (por exemplo, para instalar ou clonar as dependências do projeto);
 * Qual comando é usado para executar o conjunto de testes.
