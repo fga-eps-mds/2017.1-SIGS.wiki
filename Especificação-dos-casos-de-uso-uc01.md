@@ -11,6 +11,7 @@
 | 30/03/2017 | 1.0    | Revisão                                         | Ateldy Brasil                  |
 | 01/04/2017 | 1.1    | Fluxo principal cadastro                        | Carlos Aragon                  |
 | 01/04/2017 | 1.2    | Alteração das funcionalidades do caso de uso    | Carlos Aragon                  |
+| 08/04/2017 | 1.3    | Refatoração do documento    | Daniel Marques                  |
 
 
 ## Descrição:
@@ -24,8 +25,9 @@ Realizar as funções de gerenciamento de conta do usuário, sendo elas alteraç
 
 ## Atores:
 * Coordenador.
-* SAA.
-* Secretaria da Prefeitura.
+* Auxiliar de Departamento
+* Assistente Administrativo
+
 
 ## Precondição:
 Para realizar as operarações de gerenciamento de conta é necessário estar cadastrado e logado no banco de dados do sistema.
@@ -43,10 +45,14 @@ Para realizar as operarações de gerenciamento de conta é necessário estar ca
 ### Alteração:
 |      Campo      |             Formato             | Obrigatoriedade | Valor |
 |:---------------:|:-------------------------------:|:---------------:|:-----:|
-| Nome completo   | String (100 caracteres)         | Sim             | Não   |
+| Nome completo   | String (de 7 a 100 caracteres)         | Sim             | Não   |
 | Email           | String (50 caracteres)          | Sim             | Não   |
 | Senha           | Password (de 6 a 20 caracteres) | Sim             | Não   |
 | Confirmar Senha | Password (de 6 a 20 caracteres) | Sim             | Não   |
+
+* [RN01] O campo Nome Completo deve ter somente letras.
+* [RN02] O e-mail deve ser preenchido somente a parte antes do “@unb.br”.
+
 
 ### Exclusão:
 |     Campo     |             Formato             | Obrigatoriedade | Valor |
@@ -54,63 +60,73 @@ Para realizar as operarações de gerenciamento de conta é necessário estar ca
 | Nome completo | String (100 caracteres)         | Sim             | Não   |
 | Senha         | Password (de 6 a 20 caracteres) | Sim             | Não   |
 
-* [RN1] A senha deve conter no mínimo uma letra maiúscula, deve conter letras e números e não pode conter caracteres especiais (*$#@).
-* [RN2] O nome deve conter no mínimo 3 caracteres.
-* [RN3] O CPF deve conter exatamente 11 caracteres.
-* [RN4] O email deve conter no mínimo 10 caracteres.
+* [RN03] O usuário só poderá realizar a função exclusão se houver mais de um usuário do mesmo tipo.
 
 ## Fluxo Principal:
 
 ### Alteração:
-* O usuário acessa sua página de perfil.
-* O usuário acessa a opção de alterar seus dados.
-* O usuário altera os dados respeitando as regras de negócio RN01, RN02 e RN04.
-* O usuário confirma a alteração.
-* O sistema salva as alterações no usuário.
-* O sistema redireciona o usuário para a página inicial.
+1. O usuário acessa sua página de perfil.
+2. O usuário acessa a página de alteração de seus dados.
+3. O sistema solicita ao usuário o repreenchimento dos campos.
+4. O usuário altera os dados [RN01] [RN02].
+5. O usuário clica em Alterar.
+6. O sistema irá validar os campos do formulário [FA01] [FA02].
+7. O sistema irá validar duplicidade de e-mail no banco de dados [FA03].
+8. O sistema salva as alterações no usuário.
+9. O sistema redireciona o usuário para a página de usuário.
+10. O caso de uso é encerrado.
 
 ### Visualização:
-* O usuário acessa sua página de perfil.
-* O usuário visualiza seus dados.
-* O usuário clica para voltar para a página inicial.
-* O sistema retorna para a página inicial.
+1. O usuário acessa sua página de perfil.
+2. O usuário visualiza seus dados.
+3. O usuário clica para voltar para a página inicial.
+4. O sistema retorna para a página inicial.
+5. O caso de uso é encerrado.
+
 
 ### Exclusão:
-* O usuário acessa sua página de perfil.
-* O usuário seleciona a opção de excluir seu cadastro.
-* [M4]
-* O sistema exclui o usuário.
-* O sistema retorna para a página inicial apresentando a mensagem de sucesso.
+1. O usuário acessa sua página de perfil.
+2. O usuário acessa a página de exclusão da sua conta.
+3. O sistema solicita ao usuário o repreenchimento dos campos.
+4. O usuário digita a frase obrigatória e a senha da sua conta.
+5. O usuário clica em Excluir.
+6. O sistema irá validar os campos do formulário [FA01] [FA02].
+7. O sistema irá validar se há conta única no banco de dados [RN03] [FA03].
+8. O sistema exclui o usuário.
+9. O sistema retorna para a página inicial com [M2].
+10. O caso de uso é encerrado.
+
 
 ## Fluxo Alternativo:
 
 ### Alteração:
-### Fluxo alternativo 1:
-* O usuário acessa sua página de perfil.
-* O usuário acessa a opção de alterar seus dados.
-* O usuário omiti algum campo em branco;
-* O usuário clica em Enviar;
-* O sistema irá validar os campos preenchidos.
-* O sistema irá detectar erro no formulário;
-* [M1]
+#### [FA01] Usuário não preenche algum campo:
+1. O sistema irá detectar que os campos não estão preenchidos.
+2. O sistema retorna para o passo 2 do fluxo principal com [M1].
 
-### Fluxo alternativo 2:
-* O usuário acessa sua página de perfil.
-* O usuário acessa a opção de alterar seus dados.
-* O usuário preenche de forma errônea qualquer campo;
-* O usuário clica em Enviar;
-* O sistema irá validar os campos preenchidos.
-* O sistema irá detectar erro no formulário;
-* [M2]
+#### [FA02] Usuário preenche algum campo incorretamente:
+1. O sistema irá detectar que os campos foram preenchidos de forma incorretamente.
+2. O sistema retorna para o passo 2 do fluxo principal com [M2].
+
+#### [FA03] Usuário informa email já cadastrado:
+1. O sistema irá detectar duplicidade de e-mail no banco de dados.
+2. O sistema retorna para o passo 2 do fluxo principal com [M3].
 
 ### Exclusão:
-### Fluxo alternativo 1:
-* O usuário acessa sua página de perfil.
-* O usuário seleciona a opção de excluir seu cadastro.
+#### [FA01] Usuário não preenche algum campo:
+1. O sistema irá detectar que os campos não estão preenchidos.
+2. O sistema retorna para o passo 2 do fluxo principal com [M1].
+
+#### [FA02] Usuário preenche algum campo incorretamente:
+1. O sistema irá detectar que os campos foram preenchidos de forma incorretamente.
+2. O sistema retorna para o passo 2 do fluxo principal com [M2].
+
+#### [FA03] Usuário tenta excluir a única conta do mesmo tipo:
+1. O sistema detecta que há somente uma conta de usuário no banco de dados.
+2. O sistema retorna para o passo 2 do fluxo principal com [M3].
 
 ## Mensagem:
 * [Um campo específico, com identificador das mensagens que serão apresentadas pelo sistema]
-* [M1] Preencha os campos <nome dos campos> que são obrigatórios.
-* [M2] Este(s) campos foram preenchidos de forma errônea.
-* [M3] O campo CPF já foi cadastrado.
-* [M4] Tem certeza que deseja excluir?
+* [M1] Os campos <nomes de cada campo> devem ser preenchidos.
+* [M2] Os campos <nomes de cada campo> foram preenchidos de forma incorreta.
+* [M3] Há somente uma conta do tipo <nome do tipo de conta>, sendo assim, ela não pode ser excluída.
