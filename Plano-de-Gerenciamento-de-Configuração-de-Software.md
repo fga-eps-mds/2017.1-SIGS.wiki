@@ -47,8 +47,8 @@ Essa seção determina as políticas de _branches_ utilizada no processo.
 * Haverão duas _branches_ principais, a **master** e a **development**;
 * A master manterá a versão entregável do projeto;
 * A _development_ será utilizada para a equipe de gestão avaliar os _commits_ e coletar as métricas;
-* O incremento à master, ocorrerá através de _pull request_ advindo da _development_ e será de responsabilidade exclusiva da equipe de gestão;
-* O incremento à _development_ ocorrerá através de _pull request_ advindo das branches de desenvolvimento, onde a aceitação ou recusa do _pull request_ será de responsabilidade da equipe de gestão;
+* O incremento à master, ocorrerá através de _pull request_ advindo da _branch development_ e será de responsabilidade exclusiva da equipe de gestão;
+* O incremento à _development_ ocorrerá através de _pull request_ advindo das _branches_ de desenvolvimento, onde a aceitação ou recusa do _pull request_ será de responsabilidade da equipe de gestão;
 * Só poderão ser criadas _branches_ de desenvolvimento apenas se forem relacionadas a casos de usos à serem implementados ou para mudanças no sistema;
 * O nome das _branches_ de desenvolvimento devem seguir o modelo `uc<número do caso de uso em dois dígitos>_<nome do caso de uso>` ou `cr<número da _milestone_>_<número da issue>_<nome da _issue_>`.
 Obs.: Se o nome do caso de uso/mudanças no sistema conter espaços, estes devem ser substituídos por `underline` e todas as letras devem ser minúsculas.
