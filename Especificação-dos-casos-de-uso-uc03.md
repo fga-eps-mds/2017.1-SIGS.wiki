@@ -5,17 +5,18 @@
 |    Data    | Versão |                    Descrição                    |              Autor             |
 |:----------:|:------:|:-----------------------------------------------:|:------------------------------:|
 | 01/04/2017 | 1.0    | Descrição, Atores, Pré-Condição e Pós-Condição. | Carlos Aragon                 |
+| 09/04/2017 | 1.1    | Correção dos atores, fluxo principal, fluxos alternativos, mensagens e regra de negócio. | Daniel Marques                 |
 
 ## Descrição:
 Realizar a solicitação do cadastro de um usuário no sistema.
 
 ## Atores:
-* Coordenador.
-* SAA.
-* Secretaria da Prefeitura.
+* Coordenador
+* Auxiliar de Departamento
+* Assistente Administrativo
 
 ## Precondição:
-É essencial enviar o formulário de dados da pessoa física para o sistema.  
+Não há pré condição.
 
 ## Pós-Condição:
 Após o usuário enviar o formulário de cadastro, é necessário ter a aprovação do usuário Secretaria da Prefeitura para ter o cadastro concluído com êxito.
@@ -24,61 +25,63 @@ Após o usuário enviar o formulário de cadastro, é necessário ter a aprovaç
 
 |      Campo      |             Formato             | Obrigatoriedade |                     Valor                    |
 |:---------------:|:-------------------------------:|:---------------:|:--------------------------------------------:|
-| Nome completo   | String (100 caracteres)         | Sim             | Não                                          |
-| CPF             | String (11 caracteres)          | Sim             | 000.000.000-00                               |
-| Email           | String (50 caracteres)          | Sim             | Não                                          |
-| Tipo de Conta   | Campo de Droplist               | Sim             | Coordenador, SAA ou Secretaria da Prefeitura |
+| Nome completo   | String (de 3 a 100 caracteres)         | Sim             | Não                                          |
+| CPF             | String (exatamente 11 caracteres)          | Sim             | 000.000.000-00                               |
+| Email           | String (de 3 a 50 caracteres)          | Sim             | Não                                          |
+| Tipo de Conta   | Campo de Droplist               | Sim             | Coordenador, Auxiliar de Departamento e Assistente Administrativo |
+| Matrícula       | Integer (exatamente 9 caracteres) | Sim | 000000000 |
 | Curso           | Campo de Droplist               | Coordenador     | Todos os cursos                              |
+| Departamento           | Campo de Droplist               | Auxiliar de Departamento     | Todos os departamentos   |
 | Senha           | Password (de 6 a 20 caracteres) | Sim             | Não                                          |
 | Confirmar Senha | Password (de 6 a 20 caracteres) | Sim             | Não                                          |
 
-* [RN1] A senha deve conter no mínimo uma letra maiúscula, deve conter letras e números e não pode conter caracteres especiais (*$#@).
-* [RN2] O nome deve conter no mínimo 3 caracteres.
-* [RN3] O CPF deve conter exatamente 11 caracteres.
-* [RN4] O email deve conter no mínimo 10 caracteres.
-* [RN5] O campo curso só está ativo para contas do tipo coordenador.
+* [RN01] O CPF deve conter exatamente 11 caracteres e somente números.
+* [RN02] O CPF deve ser único no banco de dados do sistema.
+* [RN03] O campo Curso só estará visível para contas do tipo Coordenador.
+* [RN04] O campo Departamento só estará visível para contas do tipo Auxiliar do Departamento.
+* [RN05] Não pode haver mais de um usuário do tipo Coordenador do mesmo curso.
+
 
 ## Fluxo Principal:
 
-* O usuário acessa a página de cadastro do sistema.
-* O sistema solicita ao usuário o preenchimento  dos campos.
-* O usuário preenche os campos solicitados.
-* O sistema irá validar os campos preenchidos.
-* Os dados serão cadastrados no banco de dados.
-* O sistema exibe que o usuário deve esperar a aprovação do administrador.
-* O administrador irá aprovar o cadastro.
+1. O usuário acessa a página de cadastro do sistema.
+2. O sistema solicita ao usuário o preenchimento dos campos.
+3. O usuário preenche os campos solicitados [RN01] [RN02] [RN03] [RN04].
+4. O usuário clica em Solicitar Cadastro.
+5. O sistema irá validar os campos preenchidos [FA01] [FA02].
+6. O sistema irá validar se há duplicidade de cpf no banco dados [RN02] [FA03].
+7. O sistema irá validar se há a existência de algum usuário do tipo Coordenador do mesmo curso ou usuário do tipo Auxiliar de Departamento do mesmo departamento no banco de dados [RN05] [RN06] [FA04].
+8. O sistema irá cadastrar o usuário no banco de dados.
+9. O sistema exibe que o usuário deve esperar a aprovação do administrador.
+10. O caso de uso é encerrado.
+
 
 
 ## Fluxo Alternativo:
-### Fluxo alternativo 1:
-* O usuário acessa a página de login do sistema.
-* O sistema solicita as informações do usuário.
-* O usuário não preenche algum ou nenhum campo obrigatório;
-* O usuário clica em Enviar;
-* O sistema irá validar os campos preenchidos.
-* O sistema irá detectar erro no formulário;
-* [M1]
+### [FA01] Usuário não preenche algum campo:
+1. O sistema irá detectar que os campos não estão preenchidos.
+2. O sistema retorna para o passo 2 do fluxo principal com [M1].
 
-### Fluxo alternativo 2:
-* O usuário acessa a página de login do sistema.
-* O sistema solicita as informações do usuário.
-* O usuário preenche de forma errônea algum campo obrigatório;
-* O usuário clica em Enviar;
-* O sistema irá validar os campos preenchidos.
-* O sistema irá detectar erro no formulário;
-* [M2]
+### [FA02] Usuário preenche algum campo incorretamente:
+1. O sistema irá detectar que os campos foram preenchidos de forma incorretamente.
+2. O sistema retorna para o passo 2 do fluxo principal com [M2].
 
-### Fluxo alternativo 3:
-* O usuário acessa a página de login do sistema.
-* O sistema solicita as informações do usuário.
-* O usuário preenche o  formulário corretamente.
-* O usuário clica em Enviar;
-* O sistema irá validar os campos preenchidos.
-* O sistema irá detectar duplicidade de cpf;
-* [M3]
+### [FA03] Usuário informa cpf, email ou matrícula já cadastrado:
+1. O sistema irá detectar duplicidade de cpf, email ou matrícula no banco de dados do sistema.
+2. O sistema retorna para o passo 2 do fluxo principal com [M3].
+
+### [FA04] Usuário negligência [RN05]
+1. O sistema irá detectar duplicidade de Coordenador do mesmo curso no banco de dados do sistema.
+2. O sistema retorna para o passo 2 do fluxo principal com [M4].
+
+### [FA05] Usuário negligência [RN06]
+1. O sistema irá detectar duplicidade de Auxiliar de Departamento do mesmo departamento.
+2. O sistema retorna para o passo 2 do fluxo principal com [M5].
 
 ## Mensagem:
 * [Um campo específico, com identificador das mensagens que serão apresentadas pelo sistema]
-* [M1] Preencha os campos <nome dos campos> que são obrigatórios.
-* [M2] Este(s) campos foram preenchidos de forma errônea.
-* [M3] O campo CPF já foi cadastrado.
+* [M1] Os campos <nomes de cada campo> devem ser preenchidos.
+* [M2] Os campos <nomes de cada campo> foram preenchidos de forma incorreta.
+* [M3] O campo(s) <nome dos campos> já foram cadastrados.
+* [M4] Não é possível cadastrar mais de um Coordenador em um mesmo curso.
+* [M5] Não é possível cadastrar mais de um Auxiliar de Departamento em um mesmo departamento.
