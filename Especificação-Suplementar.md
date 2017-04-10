@@ -5,16 +5,17 @@
 |:----------:|:------:|:-------------------------------------------------------------------------------------:|:-------------:|
 | 06/04/2017 | 0.1    | Introdução, Funcionalidade, Usabilidade, Confiabilidade, Desempenho e Suportabilidade | Ateldy Brasil |
 | 08/04/2017 | 1.0    | Restrições de Design, Padrões Aplicáveis                                              | Ateldy Brasil |
-|            |        |                                                                                       |               |
 -----
-[1. Introdução](#1-introdução)   
-[2. Funcionalidade](#2-funcionalidade)   
-[3. Usabilidade](#3-usabilidade)   
+
+[1. Introdução](#1-introdução)  
+[2. Funcionalidade](#2-funcionalidade)  
+[3. Usabilidade](#3-usabilidade)  
 [4. Confiabilidade](#4-confiabilidade)   
 [5. Desempenho](#5-desempenho)   
-[6. Suportabilidade](#6-suportabilidade)   
-[7. Restrições de Design](#7-restrições-de-design)
-[8. Padões Aplicáveis](#8-padrões-aplicáveis)
+[6. Suportabilidade](#6-suportabilidade)  
+[7. Restrições de Design](#7-restrições-de-design)  
+[8. Padrões Aplicáveis](#8-padrões-aplicáveis)
+
 -----
 ## 1. Introdução
 ### 1.1 Finalidade
