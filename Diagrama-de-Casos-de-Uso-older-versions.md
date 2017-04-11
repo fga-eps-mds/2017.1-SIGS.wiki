@@ -1,8 +1,8 @@
 ## 1.0
-![MVC Ruby on Rails](https://raw.githubusercontent.com/wiki/fga-gpp-mds/Grupo---7-GPP-MDS/images/UseCase_Diagrams/UseCase_Diagram2.0.png)
+![MVC Ruby on Rails](https://raw.githubusercontent.com/wiki/fga-gpp-mds/Grupo---7-GPP-MDS/images/UseCase_Diagrams/UseCase_Diagram_2.0.png)
 
 ## 2.0
-![MVC Ruby on Rails](https://raw.githubusercontent.com/wiki/fga-gpp-mds/Grupo---7-GPP-MDS/images/UseCase_Diagrams/UseCase_Diagram3.0.png)
+![MVC Ruby on Rails](https://raw.githubusercontent.com/wiki/fga-gpp-mds/Grupo---7-GPP-MDS/images/UseCase_Diagrams/UseCase_Diagram_3.0.png)
 
 ## 3.0 
 ![MVC Ruby on Rails](https://raw.githubusercontent.com/wiki/fga-gpp-mds/Grupo---7-GPP-MDS/images/UseCase_Diagrams/UseCase_Diagram4.0.png)
