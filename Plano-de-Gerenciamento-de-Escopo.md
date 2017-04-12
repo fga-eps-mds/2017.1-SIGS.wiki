@@ -21,14 +21,13 @@
 
 ## 1. Introdução
 
-Este plano descreve as atividades do projeto relacionadas ao escopo que devem ser realizadas durante todo o processo de desenvolvimento. O escopo tem por característica englobar todos os artefatos (Documentos e códigos) gerados e entregues no projeto.
+Este plano descreve as atividades do projeto relacionadas ao escopo que devem ser realizadas durante todo o processo de desenvolvimento. O escopo tem por característica englobar todos os artefatos (documentos e códigos) gerados e entregues durante projeto.
 
 ## 2. Objetivos gerais e específicos do projeto
 
-<b>Objetivos gerais</b>: Automatizar e tornar fácil o processo de alocação de salas do campus Darcy Ribeiro da Universidade de Brasília.
+__Objetivos gerais__: Automatizar e tornar fácil o processo de alocação de salas do campus Darcy Ribeiro da Universidade de Brasília.
 
-<b>Objetivos Específicos</b>: Criar um software para alocação de salas para o campus Darcy ribeiro da Universidade de Brasília a fim de facilitar a gestão desta atividade executada todo semestre.
-
+__Objetivos Específicos__: Criar um software para alocação de salas para o campus Darcy ribeiro da Universidade de Brasília a fim de facilitar a gestão desta atividade executada todo semestre.
 
 
 ## 3. Processo para definição do escopo do projeto
@@ -41,23 +40,23 @@ A imagem a seguir demonstra o processo de definição do escopo.
 
 Descrição das atividades do processo.
 
-<b>Identificar o escopo</b>: Esta atividade consiste em identificar junto ao cliente o escopo do projeto na visão do cliente.
+__Identificar o escopo__: Esta atividade consiste em identificar junto ao cliente o escopo do projeto na visão do mesmo.
 
-<b>Limitar o escopo</b>: segundo passo é limitar o escopo que pode ser realizado no tempo estabelecido para desenvolvimento do projeto.
-    
-<b>Especificar o escopo</b>: Nesta atividade o escopo identificado na atividade anterior é especificado e documentado para que ambas as partes possam ter uma visão do que será desenvolvido no projeto.
+__Limitar o escopo__: Esta atividade consiste na limitação do escopo que pode ser realizado no tempo estabelecido para desenvolvimento do projeto.
 
-<b>Validar o escopo</b>: Aqui o cliente valida o escopo caso esteja de acordo.
-    
-<b>Estabelecer Prazos para entregas</b>: O último passo é estabelecer os prazos de entregas de artefatos (Documentos e/ou códigos) levando em consideração o escopo validado e aprovado pelo cliente.
+__Especificar o escopo__: Esta atividade consiste na identificação  e especificação do escopo, além da boa documentação do mesmo, para que ambas as partes possam ter uma visão comum do que será desenvolvido no projeto.
+
+__Validar o escopo__: Essa atividade consiste na validação do escopo por parte do cliente, caso esteja de acordo com o levantado.
+
+__Estabelecer prazos para entregas__: Essa atividade consiste no estabelecimento de prazos de entregas de artefatos (documentos e/ou códigos) levando em consideração o escopo validado e aprovado pelo cliente.
 
 
 
 ## 4. Processo para criação, aprovação e manutenção da EAP
 
-Para a criação da EAP(Estrutura Análitica do Projeto) levou-se em conta o nível de conhecimento do cliente sobre desenvolvimento de software para criar uma estrutura onde os termos e os artefatos entregáveis façam sentido e gerem valor para o cliente, outra caracteristicas levantada é a linguagem utilizada para a criação da estrutura onde deve-se utilizar linguagem cotidiana de fácil entendimento para o cliente. 
+Para a criação da EAP(Estrutura Análitica do Projeto) levou-se em conta o nível de conhecimento do cliente sobre desenvolvimento de software para criar uma estrutura onde os termos e os artefatos entregáveis façam sentido e gerem valor para o mesmo. Outra caracteristica levantada é a linguagem utilizada para a criação da estrutura onde deve-se utilizar um linguajar cotidiano e de fácil entendimento para o cliente.
 
-Levando em consideração essas limitações, a EAP foi dividida em duas partes chamadas de fases do projeto, identificadas essas fases determina-se os pacotes e subpacotes que estarão contidos em cada fase, o próximo passo é criar a EAP e no próximo a aprovação da mesma.
+Levando em consideração essas limitações, a EAP foi dividida em duas partes chamadas de fases do projeto. Identificadas essas fases, determina-se os pacotes e subpacotes que estarão contidos em cada uma. O próximo passo é criar a EAP e então, a aprovação da mesma.
 
 ![Processo para criação e aprovação da EAP](https://raw.githubusercontent.com/wiki/fga-gpp-mds/Grupo---7-GPP-MDS/images/criacao_eap.png)
 
@@ -69,47 +68,47 @@ Caso haja alguma mudança no escopo do projeto a EAP será alterada conforme o n
 
 [Clique aqui para ampliar a imagem](https://raw.githubusercontent.com/wiki/fga-gpp-mds/Grupo---7-GPP-MDS/images/mudanca_eap.png)
 
-<b>Gerenciar mudanças</b>: Essa atividade ocorrerá para identificar onde gerou a mudança 
+__Gerenciar mudanças__: Essa atividade consiste na identificação de onde a mudança foi gerada.
 
-<b>Alterar EAP</b>: aplicar as mudanças na EAP.
+__Alterar EAP__: Essa atividade consiste na aplicação das mudanças na EAP.
 
-<b>Aprovar Mudanças</b>: nesta atividade o cliente aprova as mudanças aplicadas na EAP.
+__Aprovar Mudanças__: Esta atividade consiste na aprovação das mudanças aplicadas na EAP por parte do cliente.
 
 
 ## 5. Processo de aceitação das entregas
 
-Para aprovação de uma entrega seja aceita e aprovada é levado em conta o processo abaixo.
- 
+Para que uma entrega seja aceita e aprovada é levado em conta o processo abaixo.
+
 ![Processo para aprovação das entregas](https://raw.githubusercontent.com/wiki/fga-gpp-mds/Grupo---7-GPP-MDS/images/aprovacao_entrega.png)
 
 [Clique aqui para ampliar a imagem](https://raw.githubusercontent.com/wiki/fga-gpp-mds/Grupo---7-GPP-MDS/images/aprovacao_entrega.png)
 
-<b>Aprovação da equipe de gerenciamento</b>: Nesta atividade a equipe de gerenciamento valida a entrega de acordo com os critérios estabelecidos para aceitação do(s) artefato(s) constantes na entrega.
+__Aprovação da equipe de gerenciamento__: Nesta atividade a equipe de gerenciamento valida a entrega de acordo com os critérios estabelecidos para aceitação do(s) artefato(s).
 
-<b>Aplicar mudanças gerência</b>: Nesta atividade caso a equipe de gerência solicite correções em artefatos os responsáveis aplicarão as mudanças para aprovação.
+__Aplicar mudanças gerência__: Nesta atividade caso a equipe de gerência solicite correções em artefatos os responsáveis aplicarão as mudanças para aprovação.
 
-<b>Aprovação dos coachs</b>: Após a equipe de gerenciamento aprovar, os coachs analisaram os artefatos entregues e aprovaram a entrega.
+__Aprovação dos coachs__: Após a equipe de gerenciamento aprovar, os coachs analisarão os artefatos entregues e aprovarão a entrega.
 
-<b>Aplicar mudanças coach</b>: Nesta atividade caso o coach solicite correções em artefatos os responsáveis aplicaram as mudanças para aprovação.
+__Aplicar mudanças coach__: Nesta atividade, caso o coach solicite correções em artefatos, os responsáveis aplicarão as mudanças para aprovação.
 
 
 ## 6. Plano de gerenciamento de mudanças de escopo
 
-Caso por alguma razão sejam identificados problemas ou inconsistências, ou mesmo necessidades de mudanças no escopo, a mesma deverá seguir o processo descrito abaixo.
+Caso por alguma razão sejam identificados problemas, inconsistências, ou mesmo necessidades de mudanças no escopo, a mesma deverá seguir o processo descrito abaixo.
 
 ![Gerenciamento Mudanças Escopo](https://raw.githubusercontent.com/wiki/fga-gpp-mds/Grupo---7-GPP-MDS/images/gerenciamento_mudancas_escopo.png)
 
 [Clique aqui para ampliar a imagem](https://raw.githubusercontent.com/wiki/fga-gpp-mds/Grupo---7-GPP-MDS/images/gerenciamento_mudancas_escopo.png)
 
-<b>Identificar a causa</b>: Esta atividade deverá identificar a causa que originou a necessidade da mudança.
+__Identificar a causa__: Esta atividade deverá identificar a causa que originou a necessidade da mudança.
 
-<b>Analisar Impacto no projeto</b>: Nesta atividade são elencados os impactos que as mudanças deverão causar ao serem aplicadas ao projeto.
+__Analisar Impacto no projeto__: Nesta atividade são elencados os impactos que as mudanças deverão causar ao serem aplicadas ao projeto.
 
-<b>Analisar viabilidade</b>: Nesta atividade é analisado a viabilidade de as mudanças serem aplicadas junto com o cliente.
+__Analisar viabilidade__: Nesta atividade é analisado a viabilidade das mudanças serem aplicadas junto com o cliente.
 
-<b>Aplicar as mudanças</b>: Caso a viabilidade seja aprovada as mudanças serão aplicadas.
+__Aplicar as mudanças__: Essa atividade consiste na aplicação das mudanças,caso a viabilidade seja constatada.
 
-<b>Descartar mudanças</b>: Caso as mesmas sejam inviabilizadas as mudanças serão descartadas.
+__Descartar mudanças__: Caso as mesmas sejam inviabilizadas, as mudanças serão descartadas.
 
 
 ## 7. Referências Bibliográficas
