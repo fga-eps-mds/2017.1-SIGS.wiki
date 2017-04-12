@@ -21,33 +21,33 @@
 [9. Restrições](https://github.com/fga-gpp-mds/Grupo---7-GPP-MDS/wiki/Termo-de-Abertura-do-Projeto#9-restri%C3%A7%C3%B5es)  
 
 ## 1. Introdução
-Este documento tem como objetivo delimitar e formalizar o projeto de SIGS (Sistema Inteligente de Gestão de Salas). As informações contidas neste documento propicia uma visão resumida dos riscos, limites e recursos, como também estudar a viabilidade do projeto.
+Este documento tem como objetivo delimitar e formalizar o projeto __SIGS__ (Sistema Inteligente de Gestão de Salas). As informações contidas neste documento propiciam uma visão resumida dos riscos, limites e recursos, como também apresentam estudo sobre a viabilidade do projeto.
 
 ## 2. Descrição do Projeto
-O SIGS é um projeto que é um _website_ para UnB (Universidade de Brasília). O projeto consiste em uma aplicação _web_, que tem finalidade facilitar e automatizar o sistema de alocação de salas da universidade pelos funcionários da prefeitura, coordenadores e demais interessados.
+O SIGS é um projeto de um _website_ para UnB (Universidade de Brasília). O projeto tem como finalidade facilitar e automatizar o processo de alocação de salas da universidade pelos funcionários da prefeitura, coordenadores e demais interessados.
 
 ## 3. Justificativa e Objetivos do Projeto
-A alocação de salas da UnB nos dias atuais possui muitos problemas, um deles e que toda a alocação é feita manualmente resultado em muitas salas vazias, professores alocados na mesma sala no mesmo horário. Além disso o atual método de alocação de salas não considera a distância que os alunos vão percorrer entre um horário e outro, gerando transtornos muitas vezes desnecessários
+A alocação de salas da UnB atualmente possui muitos problemas, como a alocação sendo feita de modo manual, resultando em muitas salas vazias, professores alocados no mesmo local e no mesmo horário, etc. Além disso o atual processo não considera a distância que os alunos vão percorrer durante a troca de salas,o que gera deslocamentos demasiadamente grandes e transtornos que muitas vezes seriam desnecessários.
 
-Para resolução deste problemas o projeto tem como objetivo: facilitar o processo de reivindicação de espaços internos na Universidade, reduzir a carga de trabalho manual atualmente realizada nesse processo e otimizar o uso da infraestrutura interna da Universidade.
+Para solução deste problemas o projeto tem como objetivo: facilitar o processo de reivindicação de espaços internos na Universidade, reduzir a carga de trabalho manual e otimizar o uso da infraestrutura interna da Universidade.
 
 ## 4. Requisitos de Alto Nível
-O SIGS será uma aplicação _web_, com finalidade de facilitar a alocação de sala na UnB. Dado as necessidades do projeto o _software_ deverá fazer a pré-alocoção pela parte dos coordenadores, após feita essa pré-alocação os funcionários da prefeitura(responsáveis pela alocação) devem confirmar a pré-alocação dos coordenadores e então o sistema deverá alocacar as salas automaticamente de acordo com os críterios estabelecidos.
+O SIGS tem finalidade de facilitar a alocação de sala na UnB. Dado as necessidades do projeto, o _software_ deverá realizar a pré-alocoção pela parte dos coordenadores, a confirmação da mesma pelos funcionários da prefeitura (assistentes administrativos) e então alocar as salas automaticamente de acordo com os critérios estabelecidos.
 
 ## 5. Riscos de Alto Nível
-Os principais riscos do projeto envolve principalmente recursos e capacitação da equipe. Pelo fato do projeto estar envolvido num contexto de duas disciplinas, um dos maiores riscos é a possibilidade de algum membro do grupo desistir de alguma das disciplinas. Nesse contexto a equipe de gerenciamento deve reformular o cronograma e a distribuição das atividades.
+Os principais riscos do projeto envolvem principalmente recursos e capacitação da equipe. Pelo fato do projeto estar envolvido em um contexto de duas disciplinas trabalharem conjuntamente, um dos maiores riscos é a possibilidade de algum membro do grupo desistir de alguma delas. Nesse contexto a equipe de gerenciamento deve reformular o cronograma e a distribuição das atividades.
 
-Temos também a possibilidade da comunicação entre a equipe não ser muito eficiente pelo fato da equipe ser considerada grande. Nesse caso cabe a equipe de gerência escolher outro meio de comunicação, que englobe o maior número de membros da equipe
+Também existe a possibilidade da comunicação entre a equipe não ser muito eficiente pelo fato dela ser considerada grande. Nesse caso cabe a equipe de gerência escolher outro meio de comunicação, que englobe o maior número de membros.
 
-Outro risco é o fato de certa tecnologias que serão utilizadas no desenvolvimento do _software_ não ser dominadas pelos membros da equipe, gerando dificuldades na construção do mesmo. Caso isso aconteça a equipe de gerenciamento deve realziar mais treinamentos com a equipe de desenvolvimento.
+Outro risco é o fato de certa tecnologias que serão utilizadas no desenvolvimento do _software_ não sereme dominadas pelos membros da equipe, gerando dificuldades na construção do mesmo. Caso isso aconteça a equipe de gerenciamento deve realziar mais treinamentos com a equipe de desenvolvimento.
 
 ## 6. Resumo do Cronograma
-O cronograma do projeto coincide com o da disciplina de _Gerência de Projetos e Portfólios de Software_. Dessa maneira tem seu início no dia 14 de março e fim no dia 30 de junho, quando se apresenta e entrega o produto derivado do projeto realizado. Entretanto, no dia 21 de abril, devido aos requisitos da disciplina é apresentado uma versão funcional da aplicação. Assim, o cronograma pode ser dividido em dois períodos: o primeiro de 40 dias em que se estabelece uma visão tradicional sobre as atividades às serem realizadas, e o segundo de 64 dias em que se adota uma perspectiva ágil no desenvolver do projeto, totalizando 104 dias de projeto.
+O cronograma do projeto coincide com o da disciplina de _Gerência de Projetos e Portfólios de Software_. Dessa maneira tem seu início no dia 14 de março e fim no dia 30 de junho, quando é realizada a apresentação e entrega do produto derivado do projeto realizado. Entretanto, no dia 21 de abril, devido aos requisitos da disciplina é apresentada uma versão funcional da aplicação. Assim, o cronograma pode ser dividido em dois períodos: o primeiro de 40 dias em que se estabelece uma visão tradicional sobre as atividades às serem realizadas, e o segundo de 64 dias em que se adota uma perspectiva ágil no desenvolvimento, totalizando 104 dias de projeto.
 
 ## 7. Resumo do Orçamento
 O custo do projeto envolve a soma dos custo de recursos humanos, que se referem as pessoas envolvidas no projeto e seu tempo gasto no mesmo, e dos custos de recursos tecnológicos, que envolve equipamentos utilizados, local de trabalho, e de recursos utilizados no desenvolvimento.
 
-Considerando que o projeto se estende por __15 semanas__ e que cada integrante gaste __12 horas__ por semana, e que de acordo com  [Relatório de Gestão da UnB de 2015](http://www.dpo.unb.br/documentos/Relatorio_Gestao_2015.pdf) o custo da hora de uma aluno de Engenharia de _Software_ seja de aproximadamente __R$ 15,30__, este valor foi obtido a partir do custo por ano de um aluno da Engenharia do Campus UnB Gama (R$ 11.020,00) dividido pelo tempo médio gasto por aluno, tendo em vista o número médio de créditos por ano (48 créditos x 15 horas por crédito). Em ambos os períodos de desenvolvimento, o trabalho semanal estimado é de 2 horas por _coach_ (tempo semanal estimado de uma monitoria da UnB).
+O projeto se estende por __15 semanas__ e cada integrante gastará __12 horas__ por semana.De acordo com o [Relatório de Gestão da UnB de 2015](http://www.dpo.unb.br/documentos/Relatorio_Gestao_2015.pdf), o custo da hora de um aluno de Engenharia de _Software_ é de aproximadamente __R$ 15,30__. Este valor foi obtido a partir do custo por ano de um aluno da Engenharia do Campus UnB Gama (R$ 11.020,00) dividido pelo tempo médio gasto por aluno, tendo em vista o número médio de créditos por ano (48 créditos x 15 horas por crédito). Em ambos os períodos de desenvolvimento, o trabalho semanal estimado é de 2 horas por _coach_ (tempo semana estimado de uma monitoria na UnB).
 
 Tendo em vista que na primeira semana do projeto o grupo contava com 12 integrantes, e a partir da segunda o grupo deverá possuir 13 integrantes, o valor estimado para gasto com recursos humanos é de:
 * **Custo dos _Coachs_:** 2 x 2 x 15 x 15,3 = R$ 918,00
@@ -68,10 +68,10 @@ Por fim, para se obter o custo total do projeto, basta somar os custos com recur
 
 ## 8. Partes Interessadas
 ### 8.1 Cliente
-Symone Rodrigues Jardim: Decana do Curso de Design da UnB e Diretora de Invocação e Estratégia no Ensino de Graduação (DIEG) que administra parte das alocações de sala.
+Symone Rodrigues Jardim: Decana do Curso de Design da UnB e Diretora de Inovação e Estratégia no Ensino de Graduação (DIEG) que administra parte das alocações de sala.
 
 ### 8.2 Equipe de Gerência
-Alunos da disciplina de GPP (Gestão de Portifólios e Projetos de Software), que tem a responsabilidade de planejar, monitorar e controlar o projeto, dessa forma garantindo um equilíbrio e assim o sucesso do projeto. Além disso, tem a responsabilidade de tomar decisões fundamentais dentro do projeto, sendo assim, responsabilizados por estas.
+Alunos da disciplina de GPP (Gestão de Portifólios e Projetos de Software), que tem a responsabilidade de planejar, monitorar e controlar o projeto, garantindo um equilíbrio e assim o sucesso do projeto. Além disso, tem a responsabilidade de tomar decisões fundamentais dentro do projeto, e agindo de acordo com as consequências.
 
 |  **Nome**  | **Disciplina** |  **Email**  | **Github**  |
 |---|---|---|--- |
@@ -83,7 +83,7 @@ Alunos da disciplina de GPP (Gestão de Portifólios e Projetos de Software), qu
 |Vinicius Pinheiro da Silva Corrêa|GPP|viny-pinheiro@hotmail.com|[@vinypinheiro](https://github.com/vinypinheiro)|
 
 ### 8.3 Equipe de Desenvolvimento
-Alunos da disciplina de MDS (Métodos de Desenvolvimento de Software), que tem a responsabilidade de construir o produto e a documentação relacionada a metodologia seguida (RUP).
+Alunos da disciplina de MDS (Métodos de Desenvolvimento de Software), que tem a responsabilidade de construir o produto e a documentação relacionada às metodologias que serão seguidas.
 
 |  **Nome**  | **Disciplina** |  **Email**  | **Github**  |
 |---|---|---|--- |
@@ -96,7 +96,7 @@ Alunos da disciplina de MDS (Métodos de Desenvolvimento de Software), que tem a
 |Rodrigo Dadamos Lopes da Silva|MDS|rodrigodadamos@gmail.com|[@Rdadamos](https://github.com/Rdadamos)|
 
 ### 8.4 _Coachs_
-Ex-Aluno das disciplinas de MDS e GPP que tem a responsabilidade de acompanhar e ajudar a equipe de desenvolvimento e planejamento, garantindo que a avaliação do docente  terá uma fundamentação ótima. Além disso, devem tirar duvidas quanto as metodologias e as tecnologias das disciplinas.
+Ex-Aluno das disciplinas de MDS e GPP que tem a responsabilidade de acompanhar e ajudar a equipe de desenvolvimento e planejamento, garantindo que a avaliação do docente tenha uma boa fundamentação, tirando dúvidas quantos as metodologias, processos e tecnologias utilizdas nas disciplinas.
 
 |  **Nome**  | **Disciplina** |  **Github**  |
 |---|---|---|
@@ -104,7 +104,7 @@ Ex-Aluno das disciplinas de MDS e GPP que tem a responsabilidade de acompanhar e
 
 
 ### 8.5 Docente
-Professor das matérias de GPP e MSP que tem a responsabilidade de avaliar os alunos responsáveis pelo projeto.
+Professor das matérias de GPP e MDS que tem a responsabilidade de avaliar os alunos responsáveis pelo projeto.
 
 |  **Nome**  | **Disciplina** |  **Github**  |
 |---|---|---|
@@ -112,6 +112,6 @@ Professor das matérias de GPP e MSP que tem a responsabilidade de avaliar os al
 
 ## 9. Restrições
 As restrições impostas no projeto, que afetam o planejamento e a execução do mesmo, são:
-* O _software_ deverá ser uma aplicação _web_
-* O projeto deverá ser produzido num tempo máximo de 104 dias, que se resumo no tempo de abertura e fechamento das disciplinas de _Métodos de Desenvolvimento de Software_ e _Gerência de Projetos e Portfólios_.
-* Após definida a equipe, a mesma não poderá ser alterada no decorrer da disciplina, caso haja desistência de algum membro, a vaga não poderá ser preenchida com outra pessoa.
+* O _software_ deverá ser uma aplicação _web_.
+* O projeto deverá ser produzido num tempo máximo de 104 dias, que se resume ao tempo de abertura e fechamento das disciplinas de _Métodos de Desenvolvimento de Software_ e _Gerência de Projetos e Portfólios_.
+* Após definida a equipe, a mesma não poderá ser alterada no decorrer da disciplina. Caso haja desistência de algum membro, a vaga não poderá ser preenchida com outra pessoa.
