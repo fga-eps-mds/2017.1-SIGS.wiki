@@ -6,9 +6,9 @@
 
 ## 2. Versão Atual
 
-Versão 2.2
+Versão 3.0
 
-![classDiagram](https://raw.githubusercontent.com/wiki/fga-gpp-mds/2017.1-SIGS/images/classDiagram_2.2.png)
+![classDiagram](https://raw.githubusercontent.com/wiki/fga-gpp-mds/2017.1-SIGS/images/classDiagram_3.0.png)
 
 ## 3. Histórico de Versões
 
@@ -16,3 +16,4 @@ Versão 2.2
 * [Diagrama de Classes 1.1](https://github.com/fga-gpp-mds/2017.1-SIGS/wiki/Diagrama-de-Classe-1.1)
 * [Diagrama de Classes 2.0](https://github.com/fga-gpp-mds/2017.1-SIGS/wiki/Diagrama-de-Classe-2.0)
 * [Diagrama de Classes 2.1](https://github.com/fga-gpp-mds/2017.1-SIGS/wiki/Diagrama-de-Classe-2.1)
+* [Diagrama de Classes 2.2](https://github.com/fga-gpp-mds/2017.1-SIGS/wiki/Diagrama-de-Classe-2.2)
