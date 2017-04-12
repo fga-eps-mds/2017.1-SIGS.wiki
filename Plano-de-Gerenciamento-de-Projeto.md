@@ -7,59 +7,62 @@
 |**01/04/2017**| Vinicius Pinheiro      | 0.3    | Tópicos 3, 4 e atualização do tópico 5     |
 
 # 1. Introdução
-Este documento apresenta o Plano de gerenciamento de projeto do alocação de salas, todas as informações contidas neste documento fazem referências a este projeto e tem por objetivo apresentar o ciclo de vida, as linhas de Base e os links dos planos de gerenciamento desenvolvidos.
+Este documento apresenta o Plano de gerenciamento de projeto do __SIGS__ (Sistema Inteligente de Gestão de Salas). Todas as informações contidas neste documento fazem referências a este projeto e tem por objetivo apresentar o ciclo de vida, as linhas de base e os planos de gerenciamento desenvolvidos.
+
 ## 1.1 Ciclo de Vida do Projeto
-A engenharia de software reuni  metodologias, métodos e ferramentas a serem utilizadas visando agregar valor ao produto desenvolvido e transformá-lo de um produto operacional a resolvedor de problemas inerentes tanto ao processo de desenvolvimento como ao produto de software.
-Com isso a engenharia de software deixou de ser sinônimo de código e passou a adotar metodologias de desenvolvimento para desenvolver projetos.
+A engenharia de software reuni metodologias, métodos e ferramentas a serem utilizadas visando agregar valor ao produto desenvolvido e transformá-lo de um produto operacional a uma solução de problemas inerentes tanto ao processo de desenvolvimento como ao produto de software.
+Com isso a engenharia de software deixou de ser sinônimo de código e passou a adotar metodologias de desenvolvimento para projetos.
 
-Hoje em dia as duas metodologias mais utilizadas são o tradicional e o ágil, porém cada uma tem seus prós e contras, em um projeto de software a escolha da metodologia leva em conta vários fatores importantes um exemplo é o tamanho do projeto e da equipe.
+Hoje em dia as duas metodologias mais utilizadas são as tradicionais e as metodologias ágeis, cada uma com seus prós e contras,e em um projeto de software, a escolha da metodologia leva em conta vários fatores importantes como o tamanho do projeto e da equipe.
 
-Sabendo que o projeto é desenvolvido em conjunto pelos alunos de duas disciplinas distintas do curso de Engenharia de Software, onde o projeto é dividido em duas partes combinando as duas metodologias de desenvolvimento citadas acima abstraindo o melhor de cada uma.
+Sabendo que o mesmo será desenvolvido em conjunto pelos alunos de duas disciplinas distintas do curso de Engenharia de Software, o projeto é dividido em duas partes, combinando as duas metodologias de desenvolvimento citadas acima e utilizando o melhor de cada uma.
 
 ## 1.2 RUP
-O RUP (Rational Unified Process) é uma metodologia para desenvolvimento de software desenvolvido pela Rational e mantido atualmente pela IBM, é fortemente ligado à orientação a objetos e é baseado na UML (Unified Modeling Language), e suas principais características são:
+O RUP (Rational Unified Process) é uma metodologia para desenvolvimento de software desenvolvido pela Rational e mantido atualmente pela IBM, fortemente ligada à orientação a objetos e baseada na UML (Unified Modeling Language). Suas principais características são:
 * Direcionado por casos de uso
 * Centrado na arquitetura
-* Iterativo e Incremental
- o RUP ao longo de um desenvolvimento de software possui quatro fases:
+* Iterativo e Incremental  
+
+ O RUP ao longo de um desenvolvimento de software possui quatro fases:
 * Iniciação ou Concepção:
 * Elaboração:
 * Construção:
 * Transição
 
-No início do projeto será utilizado o RUP como metodologia de desenvolvimento passando pelas fases de elaboração, concepção e construção, esta não será totalmente implementada, já a de transição não será abordada. Para a gerência de projeto será utilizado o guia de gerência de projetos PMBOK que tem como objetivo instruir a equipe de gerenciamento a aplicar padrões de projeto que são amplamente conhecidos como boas práticas, ou seja, a equipe vai seguir um consenso geral de conhecimento, habilidades, ferramentas e técnicas que tendem a aumentar as chances de sucesso do projeto.
+No início do projeto será utilizado o RUP como metodologia de desenvolvimento passando pelas fases de concepção, e elaboração, tendo uma pequena versão do software implementada com objetivo de validar a proposta arquitetural da equipe. Para a gerência do projeto será utilizado o guia de gerência de projetos PMBOK que tem como objetivo instruir a equipe de gerenciamento oferecendo possibilidades de conhecimento, habilidades, ferramentas e técnicas que tendem a aumentar as chances de sucesso do projeto.
 
 ## 1.3 Ágil
-Os métodos ágeis surgiram para sanar problemas existentes nas metodologias tradicionais, em meados de 2001 vários especialistas em processos de desenvolvimento de software se reuniram e nos EUA, para tentar melhorar o desempenho de seus processos.
+Os métodos ágeis surgiram para sanar problemas existentes nas metodologias tradicionais.Em meados de 2001 vários especialistas em processos de desenvolvimento de software se reuniram nos EUA, para tentar melhorar o desempenho de seus processos.
 
 Assim surgiu o manifesto ágil, que manifesta valorizar:
 
-Indivíduos e interação entre eles são mais que processos e ferramentas;
-Software em funcionamento mais que documentação abrangente;
-Colaboração com o cliente mais que negociação de contratos;
-Responder a mudanças mais que seguir um plano.
+__Indivíduos e interação__ mais que processos e ferramentas;  
+__Software em funcionamento__ mais que documentação abrangente;  
+__Colaboração com o cliente__ mais que negociação de contratos;  
+__Responder a mudanças__ mais que seguir um plano.  
 
-As metodologias ágeis utilizam users stories em vez de casos de uso. As duas principais metodologias ágeis serão abordadas no projeto as quais são: Scrum e o XP.
+As metodologias ágeis utilizam-se de _Users Stories_ ao invés de casos de uso. As duas metodologias ágeis serão abordadas no projeto são: O Scrum e o XP.
 
-Scrum é uma metodologia ágil de desenvolvimento de software. e a principal características é que o projeto é dividido em ciclos chamados de Sprints curtas. Diferente do RUP que é por interação e são mais longas. A Sprint representa uma box no qual um conjunto de atividades devem ser executadas.
+Scrum é uma metodologia ágil de desenvolvimento de software. A principal características do mesmo é a divisão do projeto em ciclos chamados de _Sprints_, que são curtas, ao invés de Iterações, que são bem mais longas. A _Sprint_ representa uma box no qual um conjunto de atividades devem ser executadas.
 
 ### 1.3.1 Extreme Programming – XP
-A metodologia Extreme Programming (XP) é uma metodologia ágil focada no desenvolvimento rápido do projeto e visa garantir a satisfação do cliente, seus principais valores são: Comunicação pessoal com o cliente, simplicidade, feedback e coragem, sua principal característica é a programação em pares onde dois programadores juntam-se para implementar as users stories.
+A metodologia _Extreme Programming_ (XP) é uma metodologia ágil focada no desenvolvimento rápido do projeto e visa garantir a satisfação do cliente, tendo como principais valores: Comunicação pessoal com o cliente, simplicidade, feedback e coragem. Sua principal característica é a programação em pares onde dois programadores juntam-se para implementar as _users stories_.
 
-na segunda parte do projeto será utilizado as duas metodologias ágeis Scrum, XP conjuntas onde será utilizado todo o poder do Scrum e a programação em pares do XP.
+Na segunda parte do projeto serão utilizadas as duas metodologias ágeis de forma conjunta, onde serão utilizadas todas as práticas do Scrum e a algumas do XP.
 
 # 2. Linha de Base do Escopo
-A linha de base do Escopo do projeto alocação de salas, está devidamente documentada no documento no plano de gerenciamento de escopo, e a listagem de todas as tarefas organizadas de forma hierárquica encontram-se na estrutura analítica do projeto EAP
+A linha de base do Escopo do projeto __SIGS__ está devidamente documentada Plano de Gerenciamento de Escopo, e a listagem de todas as tarefas organizadas de forma hierárquica encontram-se na estrutura analítica do projeto (EAP).
 
 # 3. Linha de Base do Cronograma
-O cronograma deste projeto segue o cronograma do semestre acadêmico da Universidade de Brasília (UnB), já que o projeto segue a disciplina Gerência de Projetos e Portfólios de Software e Metodologias de Desenvolvimento de Software, tendo seu início na data de 14/03/2017 e seu fim na data de 30/06/2017. Contudo na data de 22/04/2017 haverá um marco que é uma primeira entrega. Antes deste marco, a projeto seguira a metodologia de desenvolvimento _RUP_(_Rational Unified Process_). Após este marco a metodologia mudará para o Scrum juntamente do XP. Com isso o projeto terá dois cronogramas cada um de acordo com a metodologia de trabalha corrente.
+O cronograma deste projeto segue o cronograma do semestre acadêmico da Universidade de Brasília (UnB), já que o projeto segue a disciplina "
+_Gestão de Portfólios e Projetos de Software_ e _Métodos de Desenvolvimento de Software_, tendo seu início na data de 14/03/2017 e seu fim na data de 30/06/2017. Contudo, na data de 21/04/2017 haverá um marco que é a primeira entrega do projeto (_Release 1_). Antes deste marco, a projeto seguirá a metodologia de desenvolvimento _RUP_(_Rational Unified Process_). Após este marco a metodologia mudará para o Scrum juntamente do XP. Com isso o projeto terá dois cronogramas cada um de acordo com a metodologia de trabalha corrente.
 
 # 4. Linha de Base dos Custos
 Os custos do projeto englobam o custo das equipes de gestão e desenvolvimento, a consultoria dos coaches, o custo do equipamento utilizado e o aluguel do estabelecimento de trabalho. O projeto esta previsto para sua execução em 15 semanas.
 
-De acordo com o relatório de gestão da UnB de 2015, o custo, por hora, de um aluno da UnB graduando em Engenharia de Software é de R$ 15,30. Esse valor foi obtido a partir do custo por ano de um aluno de Engenharia do Campus UnB Gama (R$ 11.020,00), esse valor pode ser encontrado no [Plano de Gestão 2015](http://www.dpo.unb.br/index.php?option=com_phocadownload&view=category&download=433:relatorio-gestao-2015&id=1:relatorio-de-gestao&Itemid=675) dividido pelo tempo médio gasto por aluno, tendo em vista o número médio de créditos por ano (48 créditos x 15 horas por crédito). O trabalho medio semanal estimado foi de  12 horas por integrante da equipe. Para o coach foi estimado tendo como base o tempo semanal de uma monitoria, atingindo assim 2 horas por semana por coach.
+De acordo com o relatório de gestão da UnB de 2015, o custo, por hora, de um aluno da UnB graduando em Engenharia de Software é de R$ 15,30. Esse valor foi obtido a partir do custo por ano de um aluno de Engenharia do Campus UnB Gama (R$ 11.020,00), esse valor pode ser encontrado no [Plano de Gestão 2015](http://www.dpo.unb.br/index.php?option=com_phocadownload&view=category&download=433:relatorio-gestao-2015&id=1:relatorio-de-gestao&Itemid=675) dividido pelo tempo médio gasto por aluno, tendo em vista o número médio de créditos por ano (48 créditos x 15 horas por crédito). O trabalho médio semanal estimado será de 12 horas por integrante da equipe. Para o coach foi estimado tendo como base o tempo semanal de uma monitoria - 2 horas semanais.
 
-O custo do computador de trabalho foi estimado em R$ 2.000,00 para cada integrante. Computador este capaz de comportar as ferramentas de desenvolvimento que serão utilizadas. Para o local de trabalho será alugado um apartamento no Gama que cujo seu aluguel foi estimado em R$500,00 reais, tendo como base o aluguel do único membro que mora no Gama. A banda larga esta estimada em R$115,90 que é o plano utilizado pelo integrante morador do Gama, plano esse que comporta 25 Mb.
+O custo do computador de trabalho foi estimado em R$ 2.000,00 para cada integrante. Computador este que deve ser capaz de comportar as ferramentas de desenvolvimento que serão utilizadas. Para o local de trabalho será alugado um apartamento no Gama cujo custo está estimado em R$500,00 reais, tendo como base o aluguel do único membro que mora na região. A banda larga será estimada em R$115,90 que é o plano utilizado pelo mesmo integrante, plano esse que comporta 25 Mb/s.
 
 # 5. Planos de Gerenciamento do Projeto
 
@@ -69,7 +72,7 @@ O custo do computador de trabalho foi estimado em R$ 2.000,00 para cada integran
 | [Gerenciamento de Escopo](https://github.com/fga-gpp-mds/2017.1-SIGS/wiki/Plano-de-Gerenciamento-de-Escopo)                   | Estabelecer como o escopo do projeto pode ser controlado e validado. |
 | [Plano de Gerenciamento de Comunicação](https://github.com/fga-gpp-mds/2017.1-SIGS/wiki/Plano-de-Gerenciamento-de-Comunica%C3%A7%C3%A3o)              | Define como a comunicação do grupo irá ocorrer. Define ferramentas e finalidade de cada uma. |
 | Gerenciamento de Tempo                    | Estabelecer um processo de gerência de tempo do projeto. |
-| [Plano de Gerenciamento de Aquisições](https://github.com/fga-gpp-mds/2017.1-SIGS/wiki/Plano-de-Gerenciamento-de-Aquisi%C3%A7%C3%B5es)               | Estabelecer um processo de como as aquisições que o projeto deverá fazer deve ocorrer. |
+| [Plano de Gerenciamento de Aquisições](https://github.com/fga-gpp-mds/2017.1-SIGS/wiki/Plano-de-Gerenciamento-de-Aquisi%C3%A7%C3%B5es)               | Estabelecer um processo de como as aquisições durante o projeto deverão ocorrer. |
 | [Gerenciamento de Custos](https://github.com/fga-gpp-mds/2017.1-SIGS/wiki/Plano-de-Gerenciamento-de-Custo)                   | Estabelecer um processo para definir como a gestão dos custos será executada. |
 | [Plano de Gerenciamento de Recursos Humanos](https://github.com/fga-gpp-mds/2017.1-SIGS/wiki/Plano-de-Gerenciamento-de-Recursos-Humanos)         | Estabelecer um panorama da equipe que trabalhará sob o projeto. |
 | Gerenciamento de Riscos                   | Estabelecer o procedimento que deve ser adotado para gestão, prevenção e mitigação dos riscos. |
