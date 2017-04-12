@@ -6,16 +6,22 @@
 |**02/04/2017**| Vinicius Pinheiro      | 0.2     | Criação de todo conteudo     |
 
 # 1. Objetivo
-Este documento possui como objetivo estabelecer procedimentos de gerência, desenvolvimento e controle do cronograma do projeto, informando políticas, procedimentos e documentação para o planejamento, desenvolvimento, execução e controle do mesmo.
+Este documento possui como objetivo informar políticas e estabelecer procedimentos de gerência, planejamento, desenvolvimento, execução, monitoramento e controle do cronograma do projeto.
 
 # 2. Processos de Gerenciamento do Tempo
 * Planejar o gerenciamento do cronograma: processo que estabelece políticas de controle do cronograma do projeto, tais como planejamento da iteração e estabelecimento das datas finais de entrega das atividades.
-* Definir as atividades: processo que identifica e documenta as ações específicas que colaboram com o desenvolvimento do projeto e seus entregáveis.
-* Sequenciar as atividades: processo que divide as atividades em uma linha do tempo lógica e as relacionam entre si.
-* Estimar os recursos das atividades: processo que estabelece responsáveis ou grupo de responsáveis das atividades que permeiam o desenvolvimento do projeto.
-* Estimar as durações das atividades: processo que estima prazo de entrega das atividades que permeiam o desenvolvimento do projeto.
-* Desenvolver o cronograma: processo de organização do cronograma do projeto, atribuição de sequências das atividades, suas dependências, responsáveis e prazos. Nessa etapa que será armazenado o resultado dos processos anteriores.
-* Controlar o cronograma: processo que controla o andamento do cronograma para evitar atrasos das atividades, bem como atualizar o cronograma com a evolução do projeto.
+
+* __Definir as atividades__: processo que identifica e documenta as ações específicas que colaboram com o desenvolvimento do projeto e seus entregáveis.
+
+* __Sequenciar as atividades__: processo que divide as atividades em uma linha do tempo lógica e as relacionam entre si.
+
+* __Estimar os recursos das atividades__: processo que estabelece responsáveis ou grupo de responsáveis das atividades que permeiam o desenvolvimento do projeto.
+
+* __Estimar as durações das atividades__: processo que estima prazo de entrega das atividades que permeiam o desenvolvimento do projeto.
+
+* __Desenvolver o cronograma__: processo de organização do cronograma do projeto, atribuição de sequências das atividades, suas dependências, responsáveis e prazos. Nessa etapa que será armazenado o resultado dos processos anteriores.
+
+* __Controlar o cronograma__: processo que controla o andamento do cronograma para evitar atrasos das atividades, bem como atualizar o cronograma com a evolução do projeto.
 
 # 3. Definição das Atividades
 Para a definição das atividades a serem realizadas durante o projeto utilizou-se como base os pacotes de trabalho estabelecidos na Estrutura Analítica do Projeto (EAP), onde os mesmos foram devidamente decompostos.
