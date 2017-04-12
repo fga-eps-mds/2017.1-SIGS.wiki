@@ -21,13 +21,13 @@
 
 ## 1. Introdução
 
-Segundo o PMBOK o plano de gerenciamento de aquisições do projeto é um plano no qual modela e descreve os processos necessários para compra ou aquisições de produtos e/ou serviços externos desde o início até a finalização do projeto. Os principais documentos de entrada são documentação de requisitos, plano de riscos, EAP e declaração do escopo.
+Segundo o PMBOK, o plano de gerenciamento de aquisições do projeto é um artefato que modela e descreve os processos necessários para aquisições de produtos e/ou serviços externos desde o início até a finalização do projeto. Os principais documentos de entrada são documentação de requisitos, plano de riscos, EAP e declaração do escopo.
 
 O objetivo deste documento é demonstrar como será feita a aquisição de bens e/ou serviços pela equipe do projeto através de processos e suas descrições.
 
 
 ## 2. Processo de Aquisição
-O processo abaixo fornece uma visão de como será feito o processo de aquisição de bens e/ou serviços para o projeto SIGS(Sistema Inteligente de Gerenciamento de Salas).
+O processo abaixo representa a aquisição de bens e/ou serviços para o projeto SIGS(Sistema Inteligente de Gerenciamento de Salas).
 
 ![Processo de Aquisição](https://raw.githubusercontent.com/wiki/fga-gpp-mds/Grupo---7-GPP-MDS/images/processo_aquisicao.png)
 
@@ -36,21 +36,21 @@ O processo abaixo fornece uma visão de como será feito o processo de aquisiç�
 
 ## 3. Descrição das atividades do processo
 
-<b>solicitar aquisição</b>: Esta atividade consiste em formalizar a solicitação de aquisição do bem e/ou serviço por um membro do projeto. 
+__Solicitar aquisição__: Esta atividade consiste em formalizar a solicitação de aquisição do bem e/ou serviço por um membro do projeto.
 
-<b>Verificar necessidade aquisição</b>: Esta faz-se necessária para averiguar se o produto e/ou serviço são realmente necessários para auxiliar no desenvolvimento do projeto aqui descrito.
+__Verificar necessidade aquisição__: Esta atividade consiste em averiguar a necessidade do produto e/ou serviço para auxiliar no desenvolvimento do projeto.
 
-<b>Avaliar viabilidade financeira</b>: Esta atividade consiste em avaliar o impacto financeiro que a aquisição terá no projeto e determinar a viabilidade da mesma. Esta atividade é de responsabilidade da equipe de gerência de projeto.
+__Avaliar viabilidade financeira__: Esta atividade consiste em avaliar o impacto financeiro que a aquisição terá no projeto e determinar a viabilidade da mesma.
 
-<b>Indicar outro produto viável</b>: Esta atividade se faz necessária nos casos onde a viabilidade do produto solicitado não esteja dentro do orçamento e/ou não se dispõe-se de recursos financeiros suficientes para aquisição do mesmo no momento, assim um outro produto poderá ser adquirido para suprir a necessidade. Esta atividade é de responsabilidade da equipe de projeto. 
+__Indicar outro produto viável__: Esta atividade se faz necessária nos casos onde a viabilidade do produto solicitado não esteja dentro do orçamento e/ou não se dispõe-se de recursos financeiros suficientes para aquisição do mesmo no momento. Assim um outro produto poderá ser adquirido para suprir a necessidade.
 
-<b>Avaliar qualificações dos fornecedores</b>: Esta atividade consiste em avaliar as qualificações dos fornecedores para determinar quais estarão aptos a fornecer os bens e/ou serviços solicitados. Os critérios de avaliação estão descritos na seção 4 deste plano.
+__Avaliar qualificações dos fornecedores__: Esta atividade consiste em avaliar as qualificações dos fornecedores para determinar quais estarão aptos a fornecer os bens e/ou serviços solicitados. Os critérios de avaliação estão descritos na seção 4 deste plano.
 
-<b>Arquivar Solicitação</b>: Esta atividade consiste em arquivar a solicitação em casos onde não será possível realizar a aquisição do bem e/ou serviço solicitado.
+__Arquivar Solicitação__: Esta atividade consiste em arquivar a solicitação em casos onde não será possível realizar a aquisição do bem e/ou serviço solicitado.
 
-<b>Realizar aquisição</b>: Nesta atividade o bem e/ou serviço é adquirido junto ao fornecedor mais bem qualificado seguindo os critérios estabelecidos no tópico quatro deste manual onde se estabelecem os critérios de avaliação das qualificações dos fornecedores.
+__Realizar aquisição__: Nesta atividade o bem e/ou serviço é adquirido junto ao fornecedor melhor qualificado seguindo os critérios estabelecidos no tópico quatro deste manual onde se estabelecem os critérios de avaliação das qualificações dos fornecedores.
 
-<b>Atualizar planilha de custos</b>: Nesta atividade a planilha de custos do projeto será atualizada acrescentando os gastos oriundos da aquisição.
+__Atualizar planilha de custos__: Nesta atividade a planilha de custos do projeto será atualizada acrescentando os gastos oriundos da aquisição.
 
 
 ## 4. Critérios de avaliação das atividades
@@ -58,22 +58,25 @@ O processo abaixo fornece uma visão de como será feito o processo de aquisiç�
 
 A viabilidade financeira é estabelecida em concordância com as regras estabelecidas a seguir.
 
-	-Disponibilidade de capital para a gerência de aquisições
-	-Não comprometimento de todos os recursos financeiros existentes
-	-Impacto no custo do projeto
+* Disponibilidade de capital para a gerência de aquisições.  
+
+* Não comprometimento de todos os recursos   financeiros existentes.  
+* Impacto no custo do projeto.
 
 ### 4.2 Critérios de qualificação dos fornecedores
 
 Levando em consideração a ISO 9001:2000 onde deve-se considerar os fornecedores cujas suas    capacidades em fornecer produtos e/ou serviços de acordo com a solicitação realizada levando em conta:
-    
-		-Reputação do fornecedor;
-		-Principais clientes;
-		-Preços;
-		-Qualidade do bem ou serviço oferecido;
-		-Tempo de entrega.
+
+* Reputação do fornecedor;
+
+* Principais clientes;
+* Preços;
+
+* Qualidade do bem ou serviço oferecido;
+* Tempo de entrega.
 
 ## 5. Gerenciamento de mudanças
-Quando uma possível mudança for identificada, será determinada a que parte interessada do projeto é responsável por ela, para que a mesma faça uma análise referente ao impacto que esta mudança terá sobre o projeto e o motivo que a gerou, depois será feito uma análise de viabilidade da aquisição e caso a mesma seja viavel, será feito uma reavaliação do orçamento e dos custos para determinar se ela será aplicada ou não. 
+Quando uma possível mudança for identificada, será determinada que parte interessada do projeto é responsável por ela, para que a mesma faça uma análise referente ao impacto que esta mudança terá sobre o projeto e o motivo que a gerou. Depois, será feito uma análise de viabilidade da aquisição e caso a mesma seja viável, será feito uma reavaliação do orçamento e dos custos para determinar se ela será aplicada ou não.
 
 ## 6. Observações importantes
 Todos os bens e/ou serviços adquiridos antes da criação deste plano não seguem nenhum critério de aquisição, pois foram adquiridos antes da criação deste.
