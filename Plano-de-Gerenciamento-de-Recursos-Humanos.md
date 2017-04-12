@@ -66,7 +66,9 @@ Atribuição à qual compete garantir a boa comunicação entre os interessados,
 Para alcançar os objetivos propostos pelo projeto, a equipe de gerência deve proporcionar aos desenvolvedores treinamentos, para garantir a capacitação e nivelamento da equipe nas tecnologias selecionadas. O [Plano de Treinamento](https://github.com/fga-gpp-mds/Grupo---7-GPP-MDS/wiki/Plano-de-Treinamento) lista datas e conteúdo de cada um dos treinamentos a serem ministrados pelos gerentes.
 
 ## 5. Acompanhamento
-Para execução do monitoramento e controle dos recurso humanos individualmente, serão utilizadas as planilhas de horas de trabalho, a planilha de frequência em reuniões, e a utilização dos softwares definidos no [Plano de Gerenciamento de Comunicação](https://github.com/fga-gpp-mds/Grupo---7-GPP-MDS/wiki/Plano-de-Gerenciamento-de-Comunicação).
+Para execução do monitoramento e controle dos recurso humanos individualmente, serão utilizadas as planilhas de horas de trabalho, identificando quanto trabalho está sendo realizado e se atende a quantidade proposta pela gestão, a planilha de frequência em reuniões, e a utilização dos softwares definidos no [Plano de Gerenciamento de Comunicação](https://github.com/fga-gpp-mds/Grupo---7-GPP-MDS/wiki/Plano-de-Gerenciamento-de-Comunicação).  
+ 
+Além disso, os quadros de conhecimento auxiliam para nivelamento e evolução da equipe em conjunto, possibilitando integração dos membros e monitoramento constante das atividades e conhecimentos adquiridos. Na etapa de codificação, serão monitoradas as quantidades e conteúdos dos commits, bem como a qualidade do software que está sendo desenvolvido, tudo isso para possibilitar que os recursos humanos entendam sua importância em relação ao projeto, e executem o trabalho necessário e com a qualidade esperada para o bom andamento do mesmo.
 
 ## 6. Referências
 PMI. Um guia do conhecimento em gerenciamento de projetos. Guia PMBOK® 5a. ed. – EUA: Project Management Institute, 2013.
