@@ -11,6 +11,7 @@
 | 30/03/2017 | 1.0    | Revisão                                    | Ateldy Brasil   |
 | 08/04/2017 | 1.1 | Revisão | Rodrigo Dadamos |
 | 08/04/2017 | 1.2 | Revisão Markdown | Rodrigo Dadamos |
+| 14/04/2017 | 1.3 | Desmembramento dos Fluxos | Rodrigo Dadamos |
 
 ## Descrição:
 Essa especificação de caso de uso trata sobre a ação de logar em uma sessão no sistema. Para utilizar o sistema os usuários deverão efetuar o login no mesmo, ou seja, os usuários devem se identificar com o seu nome de usuário e senha previamente cadastrados. Dessa forma o sistema valida a autenticação do usuário.
@@ -42,36 +43,53 @@ Após o usuário informar o Nome de Usuário e Senha corretamente e clicar em en
 
 ## Fluxo Principal:
 
-1. O usuário acessa o sistema e identifica a área de login
-2. O usuário preenche os campos Nome de Usuário e Senha corretamente e clica em Logar [RN01] [FA01] [FA02] [FA03]
-3. O sistema verifica se os dados informados correspondem aos cadastrados no sistema
-4. O sistema encaminha o usuário logado para a tela principal e emite [M1]
-5. O caso de uso é encerrado.
+1. O usuário acessa o sistema.
+2. O usuário identifica a área de login [FA01] [FA02].
+3. O usuário preenche os campos Nome de Usuário e Senha corretamente [RN01] [FA03] [FA04].
+4. O usuário clica em Logar.
+5. O sistema verifica se os dados informados correspondem aos cadastrados no sistema.
+6. O sistema encaminha o usuário logado para a tela principal.
+7. O sistema emite [M1].
+8. O caso de uso é encerrado.
 
 
 ## Fluxo Alternativo:
 
-### [FA01] Usuário informa Nome e/ou Senha incorreta(s)
-1. O usuário preenche os campos Nome de Usuário e/ou Senha incorretamente e clica em Logar
-2. O sistema não efetua o login mantendo o usuário na mesma tela e emite [M2]
+### [FA01] Usuário não lembra seu Nome de Usuário e/ou Senha
+1. O usuário identifica o Esqueci Senha.
+2. O usuário clica em Esqueci Senha.
+3. O sistema pede para o usuário informar seu e-mail.
+4. O usuário informa seu e-mail cadastrado no sistema.
+5. O usuário clica em Enviar.
+6. O sistema verifica se o e-mail está cadastrado.
+7. O sistema envia um e-mail com a senha para o e-mail informado.
+8. O sistema emite [M4].
+9. O usuário acessa seu e-mail e recupera sua senha.
 
+### [FA02] Usuário não lembra seu Nome de Usuário e/ou Senha e informa e-mail não cadastrado
+1. O usuário identifica o Esqueci Senha.
+2. O usuário clica em Esqueci Senha.
+3. O sistema pede para o usuário informar seu e-mail.
+4. O usuário informa um e-mail não cadastrado no sistema.
+5. O usuário clica em Enviar.
+6. O sistema verifica se o e-mail está cadastrado.
+7. O sistema emite [M5].
 
+### [FA03] Usuário informa Nome e/ou Senha incorreta(s)
+1. O usuário preenche os campos Nome de Usuário e/ou Senha incorretamente.
+2. O usuário clica em Logar.
+3. O sistema não efetua o login mantendo o usuário na mesma tela.
+4. O sistema emite [M2].
 
-### [FA02] Usuário não preenche Nome e/ou Senha
-1. O usuário não preenche os campos Nome de Usuário e/ou Senha e clica em Logar
-2. O sistema não efetua o login mantendo o usuário na mesma tela, emite [M3], e foca o usuário no campo Nome de Usuário
-
-
-### [FA03] Usuário não lembra seu Nome de Usuário e/ou Senha
-1. O usuário identifica e clica em Esqueci Senha
-2. O sistema pede para o usuário informar seu e-mail
-3. O usuário informa seu e-mail cadastrado no sistema em clica em Enviar
-4. O sistema verifica se o e-mail está cadastrado, se estiver envia um e-mail com a senha para o e-mail informado e emite [M4]. Se o e-mail não estiver cadastrado o sistema emite [M5]
-5. O usuário acessa seu e-mail e recupera sua senha
-
+### [FA04] Usuário não preenche Nome e/ou Senha
+1. O usuário não preenche os campos Nome de Usuário e/ou Senha.
+2. O usuário clica em Logar.
+3. O sistema não efetua o login mantendo o usuário na mesma tela.
+4. O sistema emite [M3].
+5. O sistema foca o usuário no campo Nome de Usuário.
 
 ## Mensagem:
-
+* [Um campo específico, com identificador das mensagens que serão apresentadas pelo sistema]
 * [M1] Bem-vindo(a) <usuário>.
 * [M2] Usuário e/ou senha desconhecido(s).
 * [M3] Favor preencher os campos Nome de Usuário e Senha corretamente.
