@@ -13,7 +13,8 @@
 |**29/03/17**| Wallacy Braz |0.6| Introdução|
 |**02/04/17**| Bruno Matias Casas |0.7| Refatoração - Descrição dos Casos de Uso |
 |**04/04/17**| Bruno Matias Casas |1.0| Refatoração - Descrição dos Casos de Uso |
-|**08/04/17**| Bruno Matias Casas |1.0| Refatoração - Diagrama e Descrição dos Casos de Uso |
+|**08/04/17**| Bruno Matias Casas |1.1| Refatoração - Diagrama e Descrição dos Casos de Uso |
+|**15/04/17**| Bruno Matias Casas |1.2| Refatoração - Introdução, Atores, Diagrama e Descrição dos Casos de Uso |
 -----
 
 [1. Introdução](#1-introdução)<br>
@@ -31,14 +32,14 @@ Este documento apresenta uma visão geral da arquitetura do sistema e utiliza um
 
 ## 1.2   Escopo
 
-O presente documento limita-se a fornecer uma visão estrutural segundo a arquitetura que será utilizada pelo sistema . Nele, poderão ser visualizados os seguintes tipos de visões estruturais: A visão de caso de Uso, de Lógica, de Processo, de Implantação e , finalmente, de Implementação.  Além disso, buscará descrever as camadas segundo sua contextualização dentro da estrutura arquitetural.
+O presente documento limita-se a fornecer uma visão estrutural segundo a arquitetura que será utilizada pelo sistema. Nele, poderão ser visualizados os seguintes tipos de visões estruturais: A visão de caso de Uso, de Lógica, de Processo, de Implantação e, finalmente, de Implementação.  Além disso, buscará descrever as camadas segundo sua contextualização dentro da estrutura arquitetural.
 
 ### 1.3 Definições, Acrônimos e Abreviações
 
 <ul>
-	<li>MVC(Model View Controller): Arquitetura de software utilizado em sistemas que desejam separar a modelagem de dados, interface e processamento de requisições em camadas independentes.</li>
+	<li>MVC(Model View Controller): Arquitetura de software utilizada em sistemas que desejam separar a modelagem de dados, interface e processamento de requisições em camadas independentes.</li>
 	<li>SAA(Secretaria de administração acadêmica) : Unidade acadêmica da Universidade de Brasília - UNB, responsável por administrar a admissão de de estudantes.</li>
-	<li>Active View: Biblioteca do framework ruby, responsável por implementar o tratamento de requisições da view</li>
+	<li>Active View: Biblioteca do framework ruby, responsável por implementar o tratamento de requisições da view.</li>
 	<li>Active Controller: Biblioteca do framework ruby que implementa toda a camada Controller.</li>
 	<li>Active Record: Biblioteca do framework ruby on rails que implementa operações da camada Model.</li>
 </ul>
@@ -57,11 +58,11 @@ O referido sistema fará uso do modelo arquitetural MVC. Nele a arquitetura é d
 
 ### 4.1.1 Coordenador
 
-O Coordenador pode manter sessão, visualizar, editar e excluir usuário, pode também alocar e realocar salas, solicitar alocação, pré-alocar salas, visualizar alocações e gerar relatórios em relação às alocações no sistema.
+O Coordenador pode manter sessão de usuário, gerenciar usuário, pode também manter alocação,solicitar alocação em espaço comum,visualizar alocações e gerar relatórios em relação às alocações no sistema.
 
 ### 4.1.2 Assistente administrativo
 
-O assistente administrativo pode manter sessão, visualizar, editar e excluir usuário, aprovar cadastro, gerenciar alocação, aprovar pré-alocação, gerenciar usuários, administar salas, visualizar alocações e gerar relatórios em relação às alocações no sistema.
+O assistente administrativo pode manter sessão de usuário, aprovar cadastro, Manter alocação, gerenciar solicitações de espaço comum, gerenciar usuário, administrar salas, visualizar alocações e gerar relatórios em relação às alocações no sistema.
 
 ### 4.1.3 Usuário comum
 
@@ -69,11 +70,11 @@ O usuário comum pode solicitar um cadastro no sistema.
 
 ### 4.1.4 Auxiliar do departamento
 
-O Auxiliar do departamento pode fazer tudo que um coordenador faz no sistema.
+O Auxiliar do departamento pode fazer tudo que um coordenador faz no sistema.Com exceção nos casos de solicitar e manter alocação em que o coordenador só fará referente às disciplinas de seu curso, já o auxiliar do departamento faz referente a todas as disciplinas do departamento.
 
 ### 4.2   Diagrama de caso de uso
 
-![UFSCar_SAS](https://raw.githubusercontent.com/wiki/fga-gpp-mds/Grupo---7-GPP-MDS/images/UseCase_Diagram17.0.png)
+![UFSCar_SAS](https://raw.githubusercontent.com/wiki/fga-gpp-mds/Grupo---7-GPP-MDS/images/UseCase_Diagram18.0.png)
 
 ### 4.3  Descrição dos Casos de Uso
 
@@ -81,13 +82,13 @@ O Auxiliar do departamento pode fazer tudo que um coordenador faz no sistema.
 
 Esse caso de uso permite que todos os usuários com cadastro aprovado possam editar, remover e visualizar seus dados, com exceção do assistente administrativo que pode editar remover e visualizar os dados de todos os usuários.
 
-<b>UC02 - Manter sessão:</b>
+<b>UC02 - Manter sessão de usuário:</b>
 
 Esse caso de uso permite que todos os usuários com cadastro aprovado possam logar e deslogar do sistema.
 
 <b>UC03 - Visualizar alocação:</b>
 
-Esse caso de uso permite aos usuários logados no sistema visualizarem as salas já alocadas à uma determinada disciplina e seus respectivos dias e horários.
+Esse caso de uso permite ao assistente administrativo, coordenador e auxiliar do departamento visualizarem as salas já alocadas à uma determinada disciplina e seus respectivos dias e horários.
 
 <b>UC04 - Solicitar alocação em espaço comum:</b>
 
@@ -103,20 +104,23 @@ Esse caso de uso permite  ao assistente administrativo desalocar uma sala de uma
 
 <b>UC07 - Gerar relatório:</b>
 
-Esse caso de uso permite a todos os usuários logados gerar relatórios referentes à alocação de sala.
+Esse caso de uso permite ao assistente administrativo, coordenador e auxiliar do departamento,gerarem relatórios referentes à alocação de sala.
 
 <b>UC08 - Manter alocações:</b>
 
-Esse caso de uso permite que o coordenador e o auxiliar do departamento
-possam alocar e realocar disciplinas em salas que são ditas do departamento, que pode ser referente ao curso no caso do coordenador.
+Esse caso de uso permite que o coordenador e o auxiliar do departamento possam alocar e realocar disciplinas em salas que são ditas do departamento, que pode ser referente ao curso no caso do coordenador.E no caso do assistente administrativo alocar e realocar disciplinas em salas de espaço comum.
 
 <b>UC09 -Solicitar cadastro de usuário:</b>
 
 Esse caso de uso permite ao usuário comum preencher dados de seu cadastro e  solicitar sua aprovação.
 
-<b>UC10 -Administar sala:</b>
+<b>UC10 -Administar salas:</b>
 
 Esse caso de uso permite ao assistente administrativo adicionar, remover e alterar dados de uma sala.
+
+<b>UC11-Manter turma:</b>
+Esse caso de uso permite ao assistente administrativo, coordenador e auxiliar do departamento cadastrar, editar, visualizar e remover uma turma.
+
 
 ## 5. Visão Lógica
 
