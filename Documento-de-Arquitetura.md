@@ -49,7 +49,7 @@ O presente documento limita-se a fornecer uma visão estrutural segundo a arquit
 O referido sistema fará uso do modelo arquitetural MVC. Nele a arquitetura é dividida entre três camadas. A primeira camada, Model, fica responsável pela modelagem de dados e por todas as interações relacionados aos dados. Já a segunda camada, a View, tem por objetivo tornar possível a interface do usuário com o sistema. Por último, a Controller é responsável por tratar as requisições do usuário e passar para as outras camadas, como é possível visualizar no seguinte diagrama:
 
 
-![MVC Ruby on Rails](https://raw.githubusercontent.com/wiki/fga-gpp-mds/Grupo---7-GPP-MDS/images/mvc_ruby_on_rails_flowchart.jpg)
+![MVC Ruby on Rails](https://raw.githubusercontent.com/wiki/fga-gpp-mds/2017.1-SIGS/images/mvc_ruby_on_rails_flowchart.jpg)
 
 
 ## 4. Visão de Casos de Uso
@@ -74,7 +74,7 @@ O Auxiliar do departamento pode fazer tudo que um coordenador faz no sistema.Com
 
 ### 4.2   Diagrama de caso de uso
 
-![UFSCar_SAS](https://raw.githubusercontent.com/wiki/fga-gpp-mds/2017.1-SIGS/images/UseCase_Diagram18.0.png)
+![UFSCar_SAS](https://raw.githubusercontent.com/wiki/fga-gpp-mds/2017.1-SIGS/images/UseCase_Diagrams/UseCase_Diagram18.0.png)
 
 ### 4.3  Descrição dos Casos de Uso
 
