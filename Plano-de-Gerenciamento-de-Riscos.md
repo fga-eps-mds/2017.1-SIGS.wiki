@@ -8,7 +8,7 @@
 |**29/03/17**|  Lucas Andrade | 0.2  | Processo de gerenciamento de riscos |
 |**30/03/17**|  Lucas Andrade | 0.3  | SWOT                   |
 |**31/03/17**|  Lucas Andrade | 0.8  | Descrição e tabela Crawford Slip |
-|**10/04/17**|  Lucas Andrade | 1.0  | Análise qualitativa e quantitativa.  Categorizando os riscos e respostas aos riscos. |
+|**10/04/17**|  Lucas Andrade | 1.0  | Análise qualitativa e quantitativa.  Categorizando os riscos, respostas aos riscos e EAR |
 |**15/04/17**|  Lucas Andrade | 1.2  | Revisão Geral do documento |
 
 ## Introdução
@@ -18,7 +18,7 @@ Este documento tem como objetivo identificar os possíveis riscos do projeto, de
 ## 2.0 Processo de gerenciamento dos riscos
 O processo de gerenciamento dos riscos segue o fluxo de atividades listado abaixo, e deve ser seguido em ordem de acordo com a numeração de 01 até 05
 
-![SWOT](https://raw.githubusercontent.com/wiki/fga-gpp-mds/Grupo---7-GPP-MDS/images/riscos/processo.png)
+![Processo de gerenciamento dos riscos](https://raw.githubusercontent.com/wiki/fga-gpp-mds/Grupo---7-GPP-MDS/images/riscos/processo.png)
 
 
 **Identificar os riscos:** consiste em determinar quais são os riscos que podem afetar o projeto e descrevê-los.
@@ -65,6 +65,7 @@ Para uma análise completa dos riscos é necessário primeiro atribuir um valor 
 (página 328 - 329 PMBOK 5º edição português)
 
 #### 4.1.1 Definindo valores de acordo com a probabilidade
+
 | Probabilidade | Peso |
 |---------------|------|
 | Muito Baixa   | 1    |
@@ -84,7 +85,8 @@ Para uma análise completa dos riscos é necessário primeiro atribuir um valor 
 | Muito Alto  | Impacto que impede a conclusão do projeto                                                           | 5             |
 
 #### 4.1.3 Prioridade
-Prioridade de acordo com os os valores usados na matriz de probabilidade e impacto
+Prioridade de acordo com os os valores usados na matriz de probabilidade e impacto.
+
 | Prioridade | Intervalo |
 |------------|-----------|
 | Baixa      | 1-5       |
@@ -92,6 +94,7 @@ Prioridade de acordo com os os valores usados na matriz de probabilidade e impac
 | Alta       | 16-25     |
 
 #### 4.1.4 Matriz de probabilidade de impacto
+
 | Impacto \ Probabilidade | Muito baixo | Baixo        | Moderado      | Alto | Muito Alto |
 |-------------------------|-------------|--------------|---------------|------|------------|
 | Muito baixo             | 1           | 2            | 3             | 4    | 5          |
@@ -102,6 +105,7 @@ Prioridade de acordo com os os valores usados na matriz de probabilidade e impac
 
 ### 4.2 Análise Quantitativa
 Com os riscos já priorizados, abaixo temos uma análise quantitativa estabelecendo um valor mais real sobre a chance daquele risco acontecer. Abaixo temos uma tabela com a probabilidade em porcentagem de acordo com a probabilidade relativa.
+
 | Probabilidade | Valor                      |
 |---------------|----------------------------|
 | Muito baixa   | 0% <= P < 20% média = 10%  |
@@ -137,6 +141,12 @@ O valor monetário esperado tem o objetivo de mostrar uma estimativa de custo co
 | R09 | Código mal feito                                                               | 30%               | 550,8        | 165,24              |
 
 ## 5.0 Categorizando os riscos
+A EAR (estrutura analítica de riscos) permite identificar a área de atuação de cada risco, assim a equipe de gerenciamento pode determinar quais áreas do projeto necessitam de mais atenção
+Além disso a categorização dos riscos ajuda a organizar os riscos de acordo com sua área de possível atuação, assim fica mais fácil deseguinar um responsável por aquele risco
+
+![EAR - Estrutura analítica de riscos](https://raw.githubusercontent.com/wiki/fga-gpp-mds/Grupo---7-GPP-MDS/images/riscos/ear.png)
+
+
 ## 6.0 Monitoramento e controle
 Com o objetivo de mitigar ou até mesmo de evitar que um risco de torne real, foi definida uma prioridade para cada um dos riscos, bem como um responsável pelo risco e uma resposta/ação caso ele venha a acontecer. Essas medidas permitem que os responsáveis pelos riscos consigam determinar uma estratégia e realizar o monitoramento e controle dos mesmos.
 
