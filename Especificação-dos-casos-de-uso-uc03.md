@@ -6,14 +6,13 @@
 |:----------:|:------:|:-----------------------------------------------:|:------------------------------:|
 | 01/04/2017 | 1.0    | Descrição, Atores, Pré-Condição e Pós-Condição. | Carlos Aragon                 |
 | 09/04/2017 | 1.1    | Correção dos atores, fluxo principal, fluxos alternativos, mensagens e regra de negócio. | Daniel Marques                 |
+| 15/04/2017 | 1.2    | Revisão. | Carlos Aragon                 |
 
 ## Descrição:
 Realizar a solicitação do cadastro de um usuário no sistema.
 
 ## Atores:
-* Coordenador
-* Auxiliar de Departamento
-* Assistente Administrativo
+* Usuário não cadastrado. 
 
 ## Precondição:
 Não há pré condição.
@@ -50,7 +49,7 @@ Após o usuário enviar o formulário de cadastro, é necessário ter a aprovaç
 4. O usuário clica em Solicitar Cadastro.
 5. O sistema irá validar os campos preenchidos [FA01] [FA02].
 6. O sistema irá validar se há duplicidade de cpf no banco dados [RN02] [FA03].
-7. O sistema irá validar se há a existência de algum usuário do tipo Coordenador do mesmo curso ou usuário do tipo Auxiliar de Departamento do mesmo departamento no banco de dados [RN05] [RN06] [FA04].
+7. O sistema irá validar se há a existência de algum usuário do tipo Coordenador do mesmo curso ou usuário do tipo Auxiliar de Departamento do mesmo departamento no banco de dados [RN05] [FA04].
 8. O sistema irá cadastrar o usuário no banco de dados.
 9. O sistema exibe que o usuário deve esperar a aprovação do administrador.
 10. O caso de uso é encerrado.
@@ -70,11 +69,11 @@ Após o usuário enviar o formulário de cadastro, é necessário ter a aprovaç
 1. O sistema irá detectar duplicidade de cpf, email ou matrícula no banco de dados do sistema.
 2. O sistema retorna para o passo 2 do fluxo principal com [M3].
 
-### [FA04] Usuário negligência [RN05]
+### [FA04] Duplicidade de coordenadores
 1. O sistema irá detectar duplicidade de Coordenador do mesmo curso no banco de dados do sistema.
 2. O sistema retorna para o passo 2 do fluxo principal com [M4].
 
-### [FA05] Usuário negligência [RN06]
+### [FA05] Duplicidade de auxiliares
 1. O sistema irá detectar duplicidade de Auxiliar de Departamento do mesmo departamento.
 2. O sistema retorna para o passo 2 do fluxo principal com [M5].
 
