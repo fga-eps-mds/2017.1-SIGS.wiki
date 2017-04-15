@@ -2,8 +2,8 @@
 
 ## Histórico de Revisão
 
-| Data       | Responsável          |Versão   | Mudança realizada                                  |  
-|------------|----------------------|---|--------------------------------------------------- |
+| Data       | Responsável          | Versão   | Mudança realizada                                 |  
+| ---------- | -------------------- |:--------:| ------------------------------------------------- |
 |**15/03/17**|  Iasmin Mendes     | 0.1  | Criação do Documento de Visão                         |   
 |**21/03/17**|  Iasmin Mendes     | 0.2  | Alternativas e Concorrência                           |
 |**21/03/17**|  Bruno Matias Casas     | 0.3  | Visão Geral do Produto (Perspectiva do Produto)                    |
@@ -26,8 +26,8 @@
 |**30/03/17**|  Daniel Marques | 1.0  | Adição de Requisitos Não Funcionais |
 |**30/03/17**|  Daniel Marques | 1.1  | Adições em Restrições e correções de markdown em Requisitos Não Funcionais |
 |**30/03/17**|  Daniel Marques | 1.2  | Adição de Requisitos Funcionais |
-|**09/04/17**|  Daniel Marques e Iasmin Mendes | 2.0  | Definições, Acrônimos e Abreviações, Visão Geral, Posicionamento, Descrição dos Envolvidos e Usuários, Perspectiva do Produto, Requisitos Funcionais, Restrições e Requisitos não Funcionais
- |
+|**09/04/17**|  Daniel Marques e Iasmin Mendes | 2.0  | Definições, Acrônimos e Abreviações, Visão Geral, Posicionamento, Descrição dos Envolvidos e Usuários, Perspectiva do Produto, Requisitos Funcionais, Restrições e Requisitos não Funcionais |
+|**15/04/17**|  Daniel Marques | 2.1  | Atualização dos Requisitos Funcionais e correção do Requisito de Segurança |
 
 -----
 
@@ -60,7 +60,7 @@ Abaixo serão apresentados alguns conceitos de documentação de software desej�
 2. Decano: Em uma instituição, é o membro mais antigo. Na Universidade de Brasília os Decanos são designados pelo Reitor e aprovados pelo conselho universitário. Suas principais competências são coordenar e fiscalizar as atividades universitárias de suas respectivas áreas, dentro de suas atribuições delegadas.
 3. Prefeitura: Órgão auxiliar a Reitoria da Universidade de Brasília, responsável por administrar a infraestrutura do campus, mantendo serviços como limpeza, transporte e comunicação.
 4. FGA: Faculdade do Gama - Campus da Universidade de Brasília localizado no Gama.
-5. SAA: Secretaria de Administração de Acadêmica.
+5. SAA: Secretaria de Administração Acadêmica.
 6. UML (*Unified Modeling Language*): Linguagem de modelagem que define representações de um sistema de forma padronizada com o objetivo de facilitar a compreensão.
 7. RUP (*Rational Unified Process*): É um modelo de processo unificado de Engenharia de Software derivado da UML criado pela Rational Software Corporation e adquirido pela IBM em 2003. Possui elementos de modelos genéricos para apoiar o desenvolvimento de softwares incentivando a interação e exemplificando boas práticas de projeto e especificação.
 8. SIGS: Sistema Inteligente de Gestão de Salas.
@@ -98,7 +98,7 @@ Atualmente a Universidade de Brasília enfrenta a dificuldade de adequar a deman
   <tr><th> O problema de</th><td>realizar a gestão de espaços físicos da UnB</td></tr>
   <tr><th> afeta</th><td>os alunos</td></tr>
   <tr><th> cujo impacto é</th><td>disciplinas de um mesmo curso alocadas com uma grande distância entre elas em horários seguidos</td></tr>
-  <tr><th>um sistema capaz de fornecer a informação de proximidade entre as salas, de forma que o responsável pela alocação possa tomar melhores decisões quanto a escolha da sala de uma determinada disciplina.</td></tr>
+  <tr><th>uma boa solução seria</th><td>um sistema capaz de fornecer a informação de proximidade entre as salas, de forma que o responsável pela alocação possa tomar melhores decisões quanto a escolha da sala de uma determinada disciplina.</td></tr>
 </table>
 
 ### 2.3 Sentença de Posição do Produto
@@ -180,7 +180,7 @@ Atualmente a Universidade de Brasília enfrenta a dificuldade de adequar a deman
   </tr>
   <tr>
     <td><b>Tipo</b></td>
-    <td>Graduandos da Universidade de Brasília no curso de Engenharia de Software, aos qualis exercem o cargo de monitora das disciplinas de Gestão de Portfólios e Projetos de Software e Métodos de Desenvolvimento de Software, respectivamente.</td>
+    <td>Graduandos da Universidade de Brasília no curso de Engenharia de Software, aos quais exercem o cargo de monitora das disciplinas de Gestão de Portfólios e Projetos de Software e Métodos de Desenvolvimento de Software, respectivamente.</td>
   </tr>
   <tr>
     <td><b>Responsabilidades</b></td>
@@ -309,7 +309,7 @@ Atualmente a Universidade de Brasília enfrenta a dificuldade de adequar a deman
 | ----------- | ---------- | ----------- | ------------- | ---------------- |
 | Reservar Sala | Alta |  Choque de horário entre disciplinas; Curso prioritário sob determinadas salas; Período de expiração da reserva para evitar a inutilização dos espaços físicos; Disciplinas comuns podem ter mais de um curso associado a mesma turma. | Verificação manual do mapa de sala elaborado para o semestre. | - Categorizar as salas entre disponíveis e ocupadas, de forma que as salas já ocupadas em determinado horário não sejam dispostas para o usuário escolher; <br> - Controle temporal sobre o período letivo; <br> - Permitir ao Coordenador associar cursos diferentes a uma determinada turma, além do seu próprio.|
 | Minimizar a distância percorrida pelo aluno entre as trocas de sala | Alta | Manter as aulas de um mesmo curso, preferencialmente, a no máximo 1km de distância das outras aulas do mesmo curso. | Não possui | Agrupar as salas com base em seus respectivos prédios e departamentos, além de segregar o espaço comum da faculdade em Norte e Sul, de forma que um dado curso ofereça todas as suas disciplinas somente em uma dessas regiões. |
-| Realizar trocas de salas | Média | Caso haja a necessiade, deve ser possível realizar mudanças no quadro de alocações. | A troca é feita pelos próprios professores, sem o conhecimento dos responsáveis, de forma que impossibilita o uso da sala previamente alocada, por esta constar como ocupada nos registros. | O sistema deverá fornecer a possibilidade de realocar uma turma em outra sala a escolha do usuário. |
+| Realizar trocas de salas | Média | Caso haja a necessidade, deve ser possível realizar mudanças no quadro de alocações. | A troca é feita pelos próprios professores, sem o conhecimento dos responsáveis, de forma que impossibilita o uso da sala previamente alocada, por esta constar como ocupada nos registros. | O sistema deverá fornecer a possibilidade de realocar uma turma em outra sala a escolha do usuário. |
 | Descrição dos recursos contidos em cada Sala | Baixa | Informar as condições e recursos dispostos na sala para garantir, já na alocação, que uma sala contemple as necessidades de uma dada Disciplina. | Não Possui | Disponibilizar ao usuário a possibilidade de descrever cada sala. |
 
 
@@ -343,7 +343,7 @@ Software desenvolvido diretamente para o contexto da FGA, um dos quatros campus 
 
 ### 4.1 Perspectiva do Produto
 
-O SIGS - Sistema Inteligente de Gestão de Salas irá sistematizar o processo de alocação de salas referente às disciplinas oferecidas pela Universidade de Brasília. De tal forma que, Coordenadores e membros do departamento tenham o controle sobre o mapeamento das salas ocupadas no respectivo departamento, enquanto que as áreas comuns ficam sobre jurisdição da Prefeitura da Universidade. O produto fornecerá aos usuários as informações necessárias para melhor gerirem os espaços físicos. Tais informações contemplam disponibilidade da sala, capacidade, topologia, recursos e proximidade de uma dada sala do espaço comum com as salas respectivas de um curso. Assim, têm-se como expectativa facilitar e agilizar o processo de alocação de salas da UnB, além de evitar qualquer inconsistência em relação às salas e horários, como choques de horários entre turmas.
+O SIGS - Sistema Inteligente de Gestão de Salas irá sistematizar o processo de alocação de salas referente às disciplinas oferecidas pela Universidade de Brasília. De tal forma que, Coordenadores e membros do departamento tenham o controle sobre o mapeamento das salas ocupadas no respectivo departamento, enquanto que as áreas comuns ficam sob jurisdição da Prefeitura da Universidade. O produto fornecerá aos usuários as informações necessárias para melhor gerirem os espaços físicos. Tais informações contemplam disponibilidade da sala, capacidade, topologia, recursos e proximidade de uma dada sala do espaço comum com as salas respectivas de um curso. Assim, têm-se como expectativa facilitar e agilizar o processo de alocação de salas da UnB, além de evitar qualquer inconsistência em relação às salas e horários, como choques de horários entre turmas.
 
 ### 4.2 Resumo dos Recursos
 
@@ -354,20 +354,13 @@ O SIGS - Sistema Inteligente de Gestão de Salas irá sistematizar o processo de
 
 ## 5. Requisitos Funcionais
 
-<table>
-  <tr>
-    <td><b>Alto</b></td>
-    <td>Requisito fundamental para o sistema.</td>
-  </tr>
-  <tr>
-    <td><b>Intermediário</b></td>
-    <td>Requisito importante, mas não é fundamental para o funcionamento do sistema.</td>
-  </tr>
-  <tr>
-    <td><b>Baixo</b></td>
-    <td>Requisito não fundamental e pouco usado no sistema.</td>
-  </tr>
-</table>
+##### Legenda de Prioridades dos Requisitos:
+
+| Prioridade | Característica |
+| ---------- | -------------- |
+| Alta | Requisito fundamental para o sistema. |
+| Intermediária | Requisito importante, mas não é fundamental para o funcionamento do sistema. |
+| Baixa | Requisito não fundamental e pouco usado no sistema. |
 
 | Código | Requisito Funcional | Depende | Prioridade |
 |:------:| ------------------- |:-------:| --------- |
@@ -376,20 +369,20 @@ O SIGS - Sistema Inteligente de Gestão de Salas irá sistematizar o processo de
 | RF03 | O sistema deve permitir o usuário alterar seus dados da conta. | RF02 | Média |
 | RF04 | O sistema deve permitir o usuário remover sua conta. | RF02 | Alta |
 | RF05 | O sistema deve permitir o usuário visualizar seus dados da conta. | RF02 | Baixa |
-| RF06 | O sistema deve permitir o usuário visualizar a disponibilidade das salas. | RF02 | Alta |
-| RF07 | O sistema deve evitar o choque de horários em uma sala. | | Alta |
-| RF08 | O sistema deve indicar as salas na área comum mais próximas ao departamento do curso. | | Média |
-| RF09 | O sistema deve permitir aos usuários Coordenador e Auxiliar do Departamento criar, editar, visualizar e remover turmas. | RF02 | Alta |
-| RF10 | O sistema deve permitir aos usuários Coordenador e Auxiliar do Departamento alocar uma sala pertencente aos seus respectivos departamentos para uma turma. | RF09 | Alta |
-| RF11 | O sistema deve permitir aos usuários Coordenador e Auxiliar do Departamento adicionar mais de um curso associado a uma turma. | RF09 | Média |
-| RF12 | O sistema deve permitir aos usuários Coordenador e Auxiliar do Departamento realocar uma sala no espaço do próprio curso. | RF10 | Alta |
-| RF13 | O sistema deve permitir aos usuários Coordenador e Auxiliar do Departamento solicitar a alocação de sala em um espaço comum da Faculdade. | RF09 | Alta |
-| RF14 | O sistema deve permitir ao usuário Assistente Administrativo alocar uma sala no espaço comum da faculdade. | RF09 | Alta |
-| RF15 | O sistema deve permitir ao Assistente Administrativo confirmar a solicitação de alocação de sala do espaço comum da Universidade. | RF13<br>RF14 | Alta |
-| RF16 | O sistema deve permitir ao usuário Assistente Administrativo realocar uma sala no espaço comum. | RF14 | Alta |
-| RF17 | O sistema deve permitir o Assistente Administrativo aprovar o cadastro de um usuário comum. | RF01<br>RF02 | Alta |
-| RF18 | O sistema deve permitir aos usuários Assistente Administrativo, Auxiliar do Departamento e Coordenador fornecer informações sobre os recursos e condições de uma sala. | RF02 | Baixa |
-| RF19 | O sistema deve notificar os usuários Coordenador e Auxiliar do Departamento quanto ao resultado de uma solicitação de sala no espaço comum. | RF15 | Baixa |
+| RF06 | O sistema deve permitir o Assistente Administrativo aprovar ou recusar o cadastro de um usuário comum. | RF02 | Alta |
+| RF07 | O sistema de permitir o Assistente Administrativo adicionar, remover e alterar dados de uma sala. | RF02 | Alta |
+| RF08 | O sistema deve permitir o usuário visualizar a disponibilidade das salas. | RF07 | Alta |
+| RF09 | O sistema deve permitir aos usuários Assistente Administrativo, Auxiliar do Departamento e Coordenador fornecer informações sobre os recursos e condições de uma sala. | RF07 | Baixa |
+| RF10 | O sistema deve indicar as salas na área comum mais próximas ao departamento do curso. | RF07 | Média |
+| RF11 | O sistema deve permitir aos usuários Coordenador e Auxiliar do Departamento criar, editar, visualizar e remover turmas. | RF02 | Alta |
+| RF12 | O sistema deve permitir aos usuários Coordenador e Auxiliar do Departamento alocar uma sala pertencente aos seus respectivos departamentos para uma turma. | RF11 | Alta |
+| RF13 | O sistema deve permitir aos usuários Coordenador e Auxiliar do Departamento adicionar mais de um curso associado a uma turma. | RF11 | Média |
+| RF14 | O sistema deve permitir aos usuários Coordenador e Auxiliar do Departamento realocar uma sala no espaço do próprio curso. | RF12 | Alta |
+| RF15 | O sistema deve permitir aos usuários Coordenador e Auxiliar do Departamento solicitar a alocação de sala em um espaço comum da Faculdade. | RF11 | Alta |
+| RF16 | O sistema deve permitir ao usuário Assistente Administrativo alocar uma sala no espaço comum da Faculdade. | RF11 | Alta |
+| RF17 | O sistema deve permitir ao Assistente Administrativo confirmar ou recusar a solicitação de alocação de sala do espaço comum da Universidade. | RF15 | Alta |
+| RF18 | O sistema deve permitir ao usuário Assistente Administrativo realocar uma sala no espaço comum. | RF16 | Alta |
+| RF19 | O sistema deve notificar os usuários Coordenador e Auxiliar do Departamento quanto ao resultado de uma solicitação de sala no espaço comum. | RF17 | Baixa |
 
 ## 6. Restrições
 
@@ -435,5 +428,6 @@ O SIGS - Sistema Inteligente de Gestão de Salas irá sistematizar o processo de
 
 ### 7.8 Requisito de Segurança
 
-* Toda solicitação de cadastro deve ser aprovada por um Assistente Administrativo, de forma que o usuário só ganha acesso ao sistema após essa aprovação.
-* Apenas o usuário de perfil coordenador poderá solicitar alocação de sala no sistema.
+* O sistema deve conter validações para cada campo no formulário a ser preenchido pelo usuário.
+* O sistema deve criar uma sessão para o usuário após o mesmo efetuar o login.
+* O sistema deve criar níveis de permissão para cada tipo de conta em relação ao acesso a cada funcionalidade.
