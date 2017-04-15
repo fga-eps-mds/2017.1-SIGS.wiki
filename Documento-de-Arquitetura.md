@@ -74,7 +74,7 @@ O Auxiliar do departamento pode fazer tudo que um coordenador faz no sistema.Com
 
 ### 4.2   Diagrama de caso de uso
 
-![UFSCar_SAS](https://raw.githubusercontent.com/wiki/fga-gpp-mds/Grupo---7-GPP-MDS/images/UseCase_Diagram18.0.png)
+![UFSCar_SAS](https://raw.githubusercontent.com/wiki/fga-gpp-mds/2017.1-SIGS/images/UseCase_Diagram18.0.png)
 
 ### 4.3  Descrição dos Casos de Uso
 
