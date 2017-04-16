@@ -12,6 +12,7 @@
 | 08/04/2017 | 1.1 | Revisão | Rodrigo Dadamos |
 | 08/04/2017 | 1.2 | Revisão Markdown | Rodrigo Dadamos |
 | 14/04/2017 | 1.3 | Desmembramento dos Fluxos | Rodrigo Dadamos |
+| 16/04/2017 | 1.4 | Fluxos de Exceção | Iasmin Mendes |
 
 ## Descrição:
 Essa especificação de caso de uso trata sobre a ação de logar em uma sessão no sistema. Para utilizar o sistema os usuários deverão efetuar o login no mesmo, ou seja, os usuários devem se identificar com o seu nome de usuário e senha previamente cadastrados. Dessa forma o sistema valida a autenticação do usuário.
