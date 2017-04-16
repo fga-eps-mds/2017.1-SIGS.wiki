@@ -1,4 +1,4 @@
-# UC01 - Alteração, Visualização e Exclusão de Usuário
+# UC01 - Alterar, Visualizar e Excluir Usuário
 
 ### Histórico da Revisão
 
@@ -57,7 +57,7 @@ Para realizar as operações de gerenciamento de conta é necessário estar cada
 |     Campo     |             Formato             | Obrigatoriedade |
 |:-------------:|:-------------------------------:|:---------------:|
 | Nome completo | String (100 caracteres)         | Sim             |
-| Senha         | Password (de 6 a 20 caracteres) | Sim             | 
+| Senha         | Password (de 6 a 20 caracteres) | Sim             |
 
 * [RN03] O usuário só poderá excluir o seu perfil se existir pelo menos um usuário, além dele mesmo, que possua um cadastro com as mesmas permissões .
 
@@ -129,4 +129,3 @@ Para realizar as operações de gerenciamento de conta é necessário estar cada
 * [M3] Há somente uma conta do tipo <nome do tipo de conta>, sendo assim, ela não pode ser excluída.
 * [M4] Perfil excluído com sucesso.
 * [M5] Email já cadastrado.
-
