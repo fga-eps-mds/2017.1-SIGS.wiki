@@ -8,6 +8,7 @@ Data       | Responsável          |Versão   | Mudança realizada              
 |30/03/2017| Bruno Matias Casas | 0.3 | TC02-3 Cadastro ainda não validado |
 |30/03/2017| Bruno Matias Casas | 0.4 | TC02-4 Usuário desloga do sistema |
 |01/04/2017| Wallacy Braz | 1.0 | Refatoração |
+|16/04/2017| Iasmin Mendes | 1.1 | Revisão |
 
 
 ## TC02-1 : Formulário de login correto
@@ -22,15 +23,15 @@ O usuário deve estar na página de login e com o cadastro validado pelo adminis
 
 ### Inputs do teste
 
-O usuário entra com CPF e senha, logo em seguida clica em entrar.
+O usuário entra com e-mail e senha, logo em seguida clica em entrar.
 
 ### Resultados esperados
 
-É mostrado uma mensagem ao usuário dizendo que ele foi logado com sucesso além de ser direcionado a página inicial do sistema.
+É mostrado uma mensagem ao usuário dizendo que ele foi logado com sucesso.
 
 ### Pós-condições
 
-O usuário se encontra na página principal do sistema.
+O usuário é redirecionado para a página inicial do sistema.
 
 
 ## TC02-2 : Formulário possui campos incorretos
@@ -45,15 +46,15 @@ O usuário deve estar na página de login e com o cadastro validado pelo adminis
 
 ### Inputs do teste
 
-O usuário entra ou com CPF ou senha incorretos, logo em seguida clica em entrar.
+O usuário entra ou com e-mail ou senha incorretos, logo em seguida clica em entrar.
 
 ### Resultados esperados
 
-É mostrado uma mensagem ao usuário dizendo que ou CPF ou senha estão incorretos.
+É mostrado uma mensagem ao usuário informando que os dados inseridos estão incorretos.
 
 ### Pós-condições
 
-O usuário se encontra na mesma página de login.
+O usuário permanece na página de login.
 
 
 ## TC02-3 : Cadastro ainda não aprovado
@@ -68,7 +69,7 @@ O usuário deve estar na página de login.
 
 ### Inputs do teste
 
-O usuário entra com CPF e senha de acordo com seu cadastro parcial, logo em seguida clica em entrar.
+O usuário entra com e-mail e senha de acordo com seu cadastro parcial, logo em seguida clica em entrar.
 
 ### Resultados esperados
 
@@ -76,11 +77,10 @@ O usuário entra com CPF e senha de acordo com seu cadastro parcial, logo em seg
 
 ### Pós-condições
 
-O usuário se encontra na mesma página de login.
+O usuário permanece na página de login.
 
 
 ## TC02-4 : Usuário desloga do sistema
-
 
 ### Descrição
 
@@ -88,16 +88,16 @@ Testa a condição na qual o usuário desloga do sistema.
 
 ### Pré-condições
 
-O usuário deve estar logado e na página inicial do sistema.
+O usuário deve estar logado, independente da página que esteja no sistema.
 
 ### Inputs do teste
 
-O usuário clica em deslogar.
+O usuário clica em Logout.
 
 ### Resultados esperados
 
-É mostrado uma mensagem ao usuário dizendo que ele foi deslogado com sucesso, além de ser redirecionado a página de login do sistema.
+É mostrado uma mensagem ao usuário dizendo que ele foi deslogado com sucesso.
 
 ### Pós-condições
 
-O usuário se encontra na página de login.
+O usuário é redirecionado para a página de login.
