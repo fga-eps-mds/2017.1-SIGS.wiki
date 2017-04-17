@@ -13,4 +13,4 @@ Versão 16.0
 
 ----
 
-* [Histórico de Versções](https://github.com/fga-gpp-mds/2017.1-SIGS/wiki/Diagrama-de-Casos-de-Uso-older-versions)
+* [Histórico de Versões](https://github.com/fga-gpp-mds/2017.1-SIGS/wiki/Diagrama-de-Casos-de-Uso-older-versions)
