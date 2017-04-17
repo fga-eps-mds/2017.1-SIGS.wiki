@@ -12,4 +12,4 @@ Versão 4.0
 
 ---
 
-* [Histórico de Versções](https://github.com/fga-gpp-mds/2017.1-SIGS/wiki/Histórico-de-Versões-do-Modelo-de-Domínio)
+* [Histórico de Versões](https://github.com/fga-gpp-mds/2017.1-SIGS/wiki/Histórico-de-Versões-do-Modelo-de-Domínio)
