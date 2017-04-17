@@ -6,6 +6,7 @@
 | 05/04/2017 | 1.1 | Justificativa de Métricas | Vinícius Carvalho |
 | 05/04/2017 | 1.2 | Contextualização das Questões | Vinícius Carvalho |
 | 07/04/2017 | 1.3 | Revisão | Vinícius Carvalho |
+| 17/04/2017 | 1.4 | Alteração da rastreabilidade GQM | Vinícius Carvalho |
 
 # GQM (_Goal, Question, Metric_)
 
@@ -42,7 +43,7 @@ durante o processo e a revisão do plano GQM representando uma visão simplifica
 <p align="justify">Essa seção descreve as métricas que serão aplicadas ao projeto como padrão de qualidade.<br/>Para cada métrica será dada uma descrição do que é a métrica, seus respectivos indicadores interpretativos, os resultados esperados para o projeto e as melhorias propostas para reverter quadros desfavoráveis, isto é, possíveis medidas que a equipe deve tomar para obter índices positivos quando estes estiverem comprometidos.
 </p>
 
-![Rastreabilidade GQM](https://raw.githubusercontent.com/wiki/fga-gpp-mds/Grupo---7-GPP-MDS/images/rastreabilidadeGQM.png)
+![Rastreabilidade GQM](https://raw.githubusercontent.com/wiki/fga-gpp-mds/Grupo---7-GPP-MDS/images/rastreabilidadeGQM2.png)
 
 |Métrica|M.1.1.1 - Cobertura de teste|
 |---|---|
@@ -98,7 +99,7 @@ durante o processo e a revisão do plano GQM representando uma visão simplifica
 |**Análise dos indicadores**|Indicação de trechos não condizentes com a convenção da linguagem.|
 |**Providências**|  Refatoração do código com o objetivo de seguir as regras e a convenção da linguagem.|
 
-|Métrica|M.1.1.6 - Falhas de Segurança |
+|Métrica|M.1.2.1 - Falhas de Segurança |
 |---|---|
 |**Objetivo da Medição**| Garantir a segurança do software. Contribuir para redução de vulnerabilidades em sistemas complexos.|
 |**Descrição**| Esta medição atuará sobre a vulnerabilidade de código. A ferramenta auxilia a analisar esteticamente o código do aplicativo Rails para encontrar problemas de segurança em qualquer estágio de desenvolvimento.|
