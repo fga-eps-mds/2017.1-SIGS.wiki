@@ -28,7 +28,21 @@
 
 ----
 
-## Diagrama de Classes - Versão 2.1
+## Diagrama de Classes - Versão 2.2
 
 ![classDiagram_2.2](https://raw.githubusercontent.com/wiki/fga-gpp-mds/2017.1-SIGS/images/classDiagram_2.2.png)
 [Ampliar Imagem](https://raw.githubusercontent.com/wiki/fga-gpp-mds/2017.1-SIGS/images/classDiagram_2.2.png)
+
+----
+
+## Diagrama de Classes - Versão 3.0
+
+![classDiagram_2.2](https://raw.githubusercontent.com/wiki/fga-gpp-mds/2017.1-SIGS/images/classDiagram_3.0.png)
+[Ampliar Imagem](https://raw.githubusercontent.com/wiki/fga-gpp-mds/2017.1-SIGS/images/classDiagram_3.0.png)
+
+---
+
+## Diagrama de Classes - Versão 3.1
+
+![classDiagram_2.2](https://raw.githubusercontent.com/wiki/fga-gpp-mds/2017.1-SIGS/images/classDiagram_3.1.png)
+[Ampliar Imagem](https://raw.githubusercontent.com/wiki/fga-gpp-mds/2017.1-SIGS/images/classDiagram_3.1.png)
