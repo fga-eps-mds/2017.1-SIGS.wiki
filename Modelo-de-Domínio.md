@@ -6,14 +6,10 @@
 
 ## 2. Versão Atual
 
-Versão 3.2
+Versão 4.0
 
-![domainModel](https://raw.githubusercontent.com/wiki/fga-gpp-mds/2017.1-SIGS/images/domainModel_3.2.png)
+![domainModel](https://raw.githubusercontent.com/wiki/fga-gpp-mds/2017.1-SIGS/images/domainModel_4.0.png)
 
-## 3. Histórico de Versões
+---
 
-* [Modelo de Domínio 1.0](https://github.com/fga-gpp-mds/2017.1-SIGS/wiki/Modelo-de-Domínio-1.0)
-* [Modelo de Domínio 2.0](https://github.com/fga-gpp-mds/2017.1-SIGS/wiki/Modelo-de-Domínio-2.0)
-* [Modelo de Domínio 2.1](https://github.com/fga-gpp-mds/2017.1-SIGS/wiki/Modelo-de-Domínio-2.1)
-* [Modelo de Domínio 3.0](https://github.com/fga-gpp-mds/2017.1-SIGS/wiki/Modelo-de-Domínio-3.0)
-* [Modelo de Domínio 3.1](https://github.com/fga-gpp-mds/2017.1-SIGS/wiki/Modelo-de-Domínio-3.1)
+* [Histórico de Versções](https://github.com/fga-gpp-mds/2017.1-SIGS/wiki/Histórico-de-Versões-do-Modelo-de-Domínio)
