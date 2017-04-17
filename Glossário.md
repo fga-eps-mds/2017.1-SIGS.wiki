@@ -14,13 +14,13 @@
 ## Siglas
 |#|Sigla|Significado|
 |---|---|---|
-||DEG|Decanato de Graduação|
-||DIEG|Diretoria de Inovação de Ensino e Graduação|
-||FGA|Faculdade do Gama - UnB|
-||GPP|Gestão de Portfólios e Projetos de Software|
-||MDS|Métodos de Desenvolvimento de Software|
+|![Lugar](https://raw.githubusercontent.com/wiki/fga-gpp-mds/2017.1-SIGS/images/icones/build.png)|DEG|Decanato de Graduação|
+|![Lugar](https://raw.githubusercontent.com/wiki/fga-gpp-mds/2017.1-SIGS/images/icones/build.png)|DIEG|Diretoria de Inovação de Ensino e Graduação|
+|![Lugar](https://raw.githubusercontent.com/wiki/fga-gpp-mds/2017.1-SIGS/images/icones/build.png)|FGA|Faculdade do Gama - UnB|
+|![Disciplina](https://raw.githubusercontent.com/wiki/fga-gpp-mds/2017.1-SIGS/images/icones/class.png)|GPP|Gestão de Portfólios e Projetos de Software|
+|![Disciplina](https://raw.githubusercontent.com/wiki/fga-gpp-mds/2017.1-SIGS/images/icones/class.png)|MDS|Métodos de Desenvolvimento de Software|
 ||SIGS|Sistema Inteligente de Gerenciamento de Salas|
-||UnB|Universidade de Brasília|
+|![Lugar](https://raw.githubusercontent.com/wiki/fga-gpp-mds/2017.1-SIGS/images/icones/build.png)|UnB|Universidade de Brasília|
 
 
 
