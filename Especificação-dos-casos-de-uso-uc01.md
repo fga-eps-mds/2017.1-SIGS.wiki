@@ -1,4 +1,4 @@
-# UC01 - Alterar, Visualizar e Excluir Usuário
+# UC01 - Gerenciar Usuário
 
 ### Histórico da Revisão
 
