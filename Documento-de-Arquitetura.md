@@ -119,7 +119,7 @@ Esse caso de uso permite ao usuário comum preencher dados de seu cadastro e  so
 Esse caso de uso permite ao assistente administrativo adicionar, remover e alterar dados de uma sala.
 
 <b>UC11-Manter turma:</b>
-Esse caso de uso permite ao assistente administrativo, coordenador e auxiliar do departamento cadastrar, editar, visualizar e remover uma turma.
+Esse caso de uso permite ao coordenador e auxiliar do departamento cadastrar, editar, visualizar e remover uma turma.
 
 
 ## 5. Visão Lógica
