@@ -1,4 +1,4 @@
-[UC01 - Alteração, Visualização e Exclusão de Usuário](Especificação-dos-casos-de-uso-uc01)
+[UC01 - Gerenciar Usuário](Especificação-dos-casos-de-uso-uc01)
 
 [UC02 - Manter Sessão](Especificação-dos-casos-de-uso-uc02)
 
