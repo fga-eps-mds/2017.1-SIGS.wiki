@@ -6,7 +6,7 @@
 
 ## 2. Versão Atual
 
-Versão 16.0
+Versão 17.0
 
 ![useCaseDiagram](https://raw.githubusercontent.com/wiki/fga-gpp-mds/2017.1-SIGS/images/UseCase_Diagrams/UseCase_Diagram18.0.png)
 [Ampliar Imagem](https://raw.githubusercontent.com/wiki/fga-gpp-mds/2017.1-SIGS/images/UseCase_Diagrams/UseCase_Diagram18.0.png)
