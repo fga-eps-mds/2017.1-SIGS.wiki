@@ -27,3 +27,9 @@
 |Iasmin Santos Mendes|MDS|mendesiasmin96@gmail.com|[@mendesiasmin](https://github.com/mendesiasmin)|
 |Rodrigo Dadamos Lopes da Silva|MDS|rodrigodadamos@gmail.com|[@Rdadamos](https://github.com/Rdadamos)|     
 
+## Coaches
+
+| Nome        |  E-mail                   |   Github  |  
+|-------------|---------------------------|--- |
+|Sabrina Sousa|sabryna.sousa1323@gmail.com|[@sabrynaasousa](https://github.com/sabrynaasousa)|  
+|Vítor Barbosa|vitornga15@gmail.com       |[@vitorbaraujo](https://github.com/vitorbaraujo)|  
