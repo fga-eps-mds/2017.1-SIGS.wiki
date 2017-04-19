@@ -1,5 +1,3 @@
-## Relatório de Casos de Teste
-
 [RCT1 - Gerenciar Usuário](Especificação-dos-casos-de-uso-uc01)
 
 [RCT2 - Manter Sessão](RCT_ManterSessão)
