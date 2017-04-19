@@ -370,7 +370,7 @@ O SIGS - Sistema Inteligente de Gestão de Salas irá sistematizar o processo de
 | RF04 | O sistema deve permitir o usuário remover sua conta. | RF02 | Alta |
 | RF05 | O sistema deve permitir o usuário visualizar seus dados da conta. | RF02 | Baixa |
 | RF06 | O sistema deve permitir o Assistente Administrativo aprovar ou recusar o cadastro de um usuário comum. | RF02 | Alta |
-| RF07 | O sistema de permitir o Assistente Administrativo adicionar, remover e alterar dados de uma sala. | RF02 | Alta |
+| RF07 | O sistema deve permitir o Assistente Administrativo adicionar, remover e alterar dados de uma sala. | RF02 | Alta |
 | RF08 | O sistema deve permitir o usuário visualizar a disponibilidade das salas. | RF07 | Alta |
 | RF09 | O sistema deve permitir aos usuários Assistente Administrativo, Auxiliar do Departamento e Coordenador fornecer informações sobre os recursos e condições de uma sala. | RF07 | Baixa |
 | RF10 | O sistema deve indicar as salas na área comum mais próximas ao departamento do curso. | RF07 | Média |
