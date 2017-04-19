@@ -2,9 +2,9 @@
 
 | Data | Versão | Descrição | Autor |
 |:----:|:------:|:---------:|:-----:|
-|23/03/2017|1.0|Primeira Versão da EAP|Gesiel Freitas|
-|25/03/2017|2.0|Segunda Versão da EAP|Gesiel Freitas, Vinicius Pinheiro, João Paulo Bushe|
-|19/04/2017|3.0|Correções e melhorias na EAP|Gesiel Freitas|
+|**23/03/2017**|1.0|Primeira Versão da EAP|Gesiel Freitas|
+|**25/03/2017**|2.0|Segunda Versão da EAP|Gesiel Freitas, Vinicius Pinheiro, João Paulo Bushe|
+|**19/04/2017**|3.0|Correções e melhorias na EAP|Gesiel Freitas|
 
 ## v3.0
 
