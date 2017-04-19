@@ -2,12 +2,12 @@
 
 | Data      | Versão | Descrição     | Autor   |
 |:---------:|:------:|:-------------:|:-------:|
-|24/03/2017 |  0.1   | Introdução    | Vinicius Carvalho |
-|26/03/2017 |  0.2   | Gerenciamento de Qualidade    | Vinicius Carvalho |
-|30/03/2017 |  0.3   | Elaboração dos processos de qualidade dos artefatos e código| Caio Nunes |
-|30/03/2017 |  0.4   | Métricas    | Vinicius Carvalho |
-|31/03/2017 | 0.5    | Descrição das ferramentas| Caio Nunes |
-|03/03/2017| 1.0     | Revisão do documento de qualidade| Caio Nunes, Vinicius Carvalho |
+|**24/03/2017** |  0.1   | Introdução    | Vinicius Carvalho |
+|**26/03/2017** |  0.2   | Gerenciamento de Qualidade    | Vinicius Carvalho |
+|**30/03/2017** |  0.3   | Elaboração dos processos de qualidade dos artefatos e código| Caio Nunes |
+|**30/03/2017** |  0.4   | Métricas    | Vinicius Carvalho |
+|**31/03/2017** | 0.5    | Descrição das ferramentas| Caio Nunes |
+|**03/03/2017**| 1.0     | Revisão do documento de qualidade| Caio Nunes, Vinicius Carvalho |
 -----
 
 [1. Introdução](#1-introdução)  
