@@ -17,7 +17,7 @@
 [5. Regras de Medição](https://github.com/fga-gpp-mds/2017.1-SIGS/wiki/Plano-de-Gerenciamento-de-Custo#5-regras-de-medi%C3%A7%C3%A3o)  
 
 ## 1. Introdução
-Este documento tem como objetivo demonstrar como será o gerenciamento dos custos do projeto Sistema Inteligente de Alocação de Sala (SIGS). Os topicos deste documento serão artefatos necessários, estimativas de custos, controle de custos e regras de medição.
+Este documento tem como objetivo demonstrar como será o gerenciamento dos custos do projeto Sistema Inteligente de Gestão de Sala (SIGS). Os topicos deste documento serão artefatos necessários, estimativas de custos, controle de custos e regras de medição.
 
 ## 2. Artefatos Necessários
 As estimativas e controle dos custos terão como base a EAP, o escopo e o cronograma. Este artefatos, produzidos previamente, serão necessários para estimar e comparar estimativas com os resultados obtidos, gerando consistência  nessas atividades.
