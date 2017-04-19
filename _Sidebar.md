@@ -18,6 +18,7 @@
   *  [Tutorial de instalação](https://github.com/fga-gpp-mds/Grupo---7-GPP-MDS/wiki/Comandos-de-Instala%C3%A7%C3%A3o-do-Ambiente)
   *  [Folha de Estilo](https://github.com/fga-gpp-mds/Grupo---7-GPP-MDS/wiki/Folha-de-Estilo)
 * [Gerenciamento de Custos](https://github.com/fga-gpp-mds/2017.1-SIGS/wiki/Plano-de-Gerenciamento-de-Custo)
+  * [Relatório de Custos](https://github.com/fga-gpp-mds/2017.1-SIGS/wiki/Relatorio-de-Custos)
 * [Gerenciamento de Qualidade](https://github.com/fga-gpp-mds/2017.1-SIGS/wiki/Plano-de-Gerenciamento-de-Qualidade)
   *  [Plano GQM](https://github.com/fga-gpp-mds/2017.1-SIGS/wiki/Plano-GQM)
 * [Gerenciamento das Partes Interessadas](https://github.com/fga-gpp-mds/2017.1-SIGS/wiki/Plano-de-Gerenciamento-de-Partes-Interessadas)
