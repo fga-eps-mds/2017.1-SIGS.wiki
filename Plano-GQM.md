@@ -2,11 +2,11 @@
 
 | Data | Versão | Descrição | Autor(es) |
 | :---: | :---: | --- | :---: |
-| 02/04/2017 | 1.0 | Elaboração do Documento | Vinícius Carvalho |
-| 05/04/2017 | 1.1 | Justificativa de Métricas | Vinícius Carvalho |
-| 05/04/2017 | 1.2 | Contextualização das Questões | Vinícius Carvalho |
-| 07/04/2017 | 1.3 | Revisão | Vinícius Carvalho |
-| 17/04/2017 | 1.4 | Alteração da rastreabilidade GQM | Vinícius Carvalho |
+| **02/04/2017** | 1.0 | Elaboração do Documento | Vinícius Carvalho |
+| **05/04/2017** | 1.1 | Justificativa de Métricas | Vinícius Carvalho |
+| **05/04/2017** | 1.2 | Contextualização das Questões | Vinícius Carvalho |
+| **07/04/2017** | 1.3 | Revisão | Vinícius Carvalho |
+| **17/04/2017** | 1.4 | Alteração da rastreabilidade GQM | Vinícius Carvalho |
 
 # GQM (_Goal, Question, Metric_)
 
