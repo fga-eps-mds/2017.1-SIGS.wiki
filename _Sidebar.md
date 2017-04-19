@@ -17,6 +17,7 @@
 * [Gerenciamento de Custos](https://github.com/fga-gpp-mds/2017.1-SIGS/wiki/Plano-de-Gerenciamento-de-Custo)
 * [Gerenciamento de Qualidade](https://github.com/fga-gpp-mds/2017.1-SIGS/wiki/Plano-de-Gerenciamento-de-Qualidade)
   *  [Plano GQM](https://github.com/fga-gpp-mds/2017.1-SIGS/wiki/Plano-GQM)
+* [Gerenciamento das Partes Interessadas](https://github.com/fga-gpp-mds/2017.1-SIGS/wiki/Plano-de-Gerenciamento-de-Partes-Interessadas)
 * [Gerenciamento de Recursos Humanos](https://github.com/fga-gpp-mds/Grupo---7-GPP-MDS/wiki/Plano-de-Gerenciamento-de-Recursos-Humanos)
   *  [Plano de Treinamento](https://github.com/fga-gpp-mds/Grupo---7-GPP-MDS/wiki/Plano-de-Treinamento)
 * [Gerenciamento de Requisitos](https://github.com/fga-gpp-mds/Grupo---7-GPP-MDS/wiki/Plano-de-Gerenciamento-de-Requisitos)
