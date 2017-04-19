@@ -22,4 +22,4 @@
 ![logo](images/custoRelease.png)
 [Clique aqui para visualizar maior](images/custoRelease.png)
 
-A planilha com todas as informações esta disponibilizada [_Aqui_](https://drive.google.com/open?id=1bFvwdhM6imZvQJ6TeuWwCQEn34imY_4w8IHQrtoeF_c) 
+A planilha com todas as informações está disponível [_Aqui_](https://drive.google.com/open?id=1bFvwdhM6imZvQJ6TeuWwCQEn34imY_4w8IHQrtoeF_c) 
