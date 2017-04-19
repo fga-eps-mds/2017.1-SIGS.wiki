@@ -17,16 +17,18 @@
 [5. Regras de Medição](https://github.com/fga-gpp-mds/2017.1-SIGS/wiki/Plano-de-Gerenciamento-de-Custo#5-regras-de-medi%C3%A7%C3%A3o)  
 
 ## 1. Introdução
-Este documento tem como objetivo demonstrar como será o gerenciamento dos custos do projeto Sistema Inteligente de Alocação de Sala (SIGS). Os topicos desse documento serão artefatos necessários, estimativas de custos, controle de custos e regras de medição.
+Este documento tem como objetivo demonstrar como será o gerenciamento dos custos do projeto Sistema Inteligente de Alocação de Sala (SIGS). Os topicos deste documento serão artefatos necessários, estimativas de custos, controle de custos e regras de medição.
 
 ## 2. Artefatos Necessários
 As estimativas e controle dos custos terão como base a EAP, o escopo e o cronograma. Este artefatos, produzidos previamente, serão necessários para estimar e comparar estimativas com os resultados obtidos, gerando consistência  nessas atividades.
 
 ## 3. Estimativas de Custos
-Os custos do projeto SIGS serão estimados tendo como base o escopo, o cronograma e o Plano de Recursos Humanos. Para a estimativa será utilizada a estimativa de três pontas, também levará em conta os seguintes fatores: recursos humanos e recursos tecnológicos, que estão descritas no Termo de Abertura. A estimativa de três pontas os valores de custos provaveis, otimista e pessimista para cada atividade. O valor do custo estimado será dado pela seguinte fórmula:
-<p align = "center"> PERT = P + 4M + O / 6
+Os custos do projeto SIGS serão estimados tendo como base o escopo, o cronograma e o Plano de Recursos Humanos. Para a estimativa será utilizada a estimativa de três pontas, também levará em conta os seguintes fatores: recursos humanos e recursos tecnológicos, que estão descritas no Termo de Abertura. Para ha utilização da estimativa de três pontas, serão estimados os custo otimistas, pessimistas é médios de cada atividade. O valor do custo estimado será dado pela seguinte fórmula:
+<p align = "center"> PERT = (P + 4M + O) / 6
+
 
 Onde P é a previsão pessimista, M é a previsão média e O é a previsão otimista.
+
 ## 4. Controle de Custos
 O controle de custos será efetuado com base no plano de gerenciamento de custo e nas informações coletadas sobre o desempenho da equipe do projeto.
 
@@ -40,6 +42,3 @@ A medição dos custos será realizada pelo Gerenciamento do Valor Agregado (GVA
 
 * O Índice de Desempenho de Custo (CPI) é dado pela divisão do Valor Agregado (EV) pelo Custo Real (AC).
 <p align = "center"> CPI = EV / AC
-
-* O Índice de Desempenho de Prazo (SPI) é dado pela divisão do Valor Agregado (EV) pelo Valor Planejado (PV).
-<p align = "center"> SPI = EV / PV
