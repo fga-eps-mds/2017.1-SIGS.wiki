@@ -3,6 +3,7 @@
 | Data      | Versão | Descrição     | Autor   |
 |:---------:|:------:|:-------------:|:-------:|
 |18/04/2017| 1.0 | Criação do documento e desenvolvimento dos tópicos| Vinícius Carvalho |
+|19/04/2017| 1.1 | Atualização do Processo                           | Vinícius Carvalho |
 
 -----
 
@@ -73,7 +74,7 @@ Todos esses valores possuem um intervalo limite de 0 á 10. A análise e avalia�
 | **13** | 9         | 3     | 10         | 6       | 7.25                  |
 | **14** | 9         | 3     | 10         | 6       | 7.25                  |
 | **15** | 8         | 3     | 10         | 6       | 7.25                  |
-| **16** | X         | 3     | 10         | 10      | 10.00                 |
+| **16** | X         | 3     | 10         | 6       | 10.00                 |
 | **17** | 10        | 10    | 10         | 10      | 10.00                 |
 
 ### 4. Requisitos de Comunicação das Partes Interessadas
@@ -125,7 +126,7 @@ A relação entre as partes interessadas é representada por um tabela onde o n�
 
 O processo de gerenciamento das partes interessadas está representado abaixo:
 
-![Processo](https://raw.githubusercontent.com/wiki/fga-gpp-mds/2016.2-Jardim-Botanico-Mobile/imagens/ppi.png)
+![Processo](https://raw.githubusercontent.com/wiki/fga-gpp-mds/2017.1-SIGS/imagens/processoPartesInteressadas.png)
 
 Descrição das atividades do processo:
 
@@ -133,9 +134,9 @@ Descrição das atividades do processo:
 * **Registrar as partes interessadas**: Após identificar todas as partes interessadas, deve-se registrá-las de acordo com as informações explicitadas no tópico Registro das Partes Interessadas.   
 * **Analisar e Avaliar as partes interessadas**: Cada parte interessada deve ser avaliada de acordo com a sua média de importância no projeto. As informações necessárias para o cálculo e o cálculo estão explicitados no tópico Análise e avaliação das Partes Interessadas.   
 * **Planejar as comunicações entre as partes interessadas**: A equipe de gerência deve identificar todas as comunicações necessárias e relacioná-las com as partes interessadas.   
-* **Planejar engajamento**: A equipe de gerência deve planejar estratégias para engajamento das partes interessadas. Essas estratégias estão descritas no [Plano de Gerenciamento de Recursos Humanos](https://github.com/fga-gpp-mds/2016.2-Jardim-Botanico-Mobile/wiki/Plano-de-Gerenciamento-de-Recursos-Humanos).    
-* **Planejar estratégia para quebra de resistências**: A equipe de gerência deve planejar estratégias para a quebra de resistências do projeto. Todas as possíveis resistências (riscos) e ações para saná-las estão no [Plano de Gerenciamento de Riscos](https://github.com/fga-gpp-mds/2016.2-Jardim-Botanico-Mobile/wiki/Plano-de-Gerenciamento-de-Riscos)    
-* **Controlar**: Nessa atividade, a equipe de gerência deve monitorar o relacionamento, a comunicação e o engajamento das partes interessadas.
+* **Estimular o engajamento dos interessados no projeto**: A equipe de gerência deve planejar estratégias para engajamento das partes interessadas. Essas estratégias estão descritas no [Plano de Gerenciamento de Recursos Humanos](https://github.com/fga-gpp-mds/2017.1-SIGS/wiki/Plano-de-Gerenciamento-de-Recursos-Humanos).    
+* **Preparar estratégia para monitoramento de riscos**: A equipe de gerência deve planejar estratégias para a quebra de resistências do projeto. Todas as possíveis resistências (riscos) e ações para saná-las estão no [Plano de Gerenciamento de Riscos](https://github.com/fga-gpp-mds/2017.1-SIGS/wiki/Plano-de-Gerenciamento-de-Riscos)    
+* **Controlar e Monitorar as Partes Interessadas**: Nessa atividade, a equipe de gerência deve monitorar o relacionamento, a comunicação e o engajamento das partes interessadas.
 
 ### 6. Referências Bibliográficas
 
