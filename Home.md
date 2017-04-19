@@ -1,7 +1,5 @@
 # Bem vindo à Wiki do Projeto SIGS!
-![SIGS](https://raw.githubusercontent.com/wiki/fga-gpp-mds/2017.1-SIGS/images/logo/sigs_white.PNG)
-
-![SIGS](https://raw.githubusercontent.com/wiki/fga-gpp-mds/2017.1-SIGS/images/logo/sigs_black.PNG)
+![SIGS](https://raw.githubusercontent.com/wiki/fga-gpp-mds/2017.1-SIGS/images/logo/sigs_padrao.PNG)
 
 ## Equipe GPP
 
