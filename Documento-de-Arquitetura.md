@@ -38,7 +38,6 @@ O presente documento limita-se a fornecer uma visão estrutural segundo a arquit
 
 <ul>
 	<li>MVC(Model View Controller): Arquitetura de software utilizada em sistemas que desejam separar a modelagem de dados, interface e processamento de requisições em camadas independentes.</li>
-	<li>SAA(Secretaria de administração acadêmica) : Unidade acadêmica da Universidade de Brasília - UNB, responsável por administrar a admissão de de estudantes.</li>
 	<li>Active View: Biblioteca do framework ruby, responsável por implementar o tratamento de requisições da view.</li>
 	<li>Active Controller: Biblioteca do framework ruby que implementa toda a camada Controller.</li>
 	<li>Active Record: Biblioteca do framework ruby on rails que implementa operações da camada Model.</li>
@@ -86,40 +85,50 @@ Esse caso de uso permite que todos os usuários com cadastro aprovado possam edi
 
 Esse caso de uso permite que todos os usuários com cadastro aprovado possam logar e deslogar do sistema.
 
+<b>UC03 -Solicitar cadastro de usuário:</b>
+
+Esse caso de uso permite ao usuário comum preencher dados de seu cadastro e  solicitar sua aprovação.
+
 <b>UC03 - Visualizar alocação:</b>
 
 Esse caso de uso permite ao assistente administrativo, coordenador e auxiliar do departamento visualizarem as salas já alocadas à uma determinada disciplina e seus respectivos dias e horários.
 
-<b>UC04 - Solicitar alocação em espaço comum:</b>
-
-Esse caso de uso permite ao coordenador e ao auxiliar do departamento solicitarem alocação de disciplinas, onde irão pré-aloca-las a fim de serem aprovadas pelo assistente administrativo e serem organizadas e alocadas em espaço comum.
-
-<b>UC05 - Aprovar cadastro de usuário:</b>
+<b>UC04 - Aprovar cadastro de usuário:</b>
 
 Esse caso de uso permite que o assistente administrativo possa aprovar uma solicitação de cadastro feita por um usuário comum.
 
-<b>UC06 - Gerenciar solicitadas de espaço comum:</b>
+<b>UC05 - Administar salas:</b>
 
-Esse caso de uso permite  ao assistente administrativo desalocar uma sala de uma disciplina, alocar disciplinas em salas vazias e alterar qualquer instância de alocação, após feita uma solicitação pelo coordenador ou auxiliar do departamento.
+Esse caso de uso permite ao assistente administrativo adicionar, remover e alterar dados de uma sala.
 
-<b>UC07 - Gerar relatório:</b>
-
-Esse caso de uso permite ao assistente administrativo, coordenador e auxiliar do departamento,gerarem relatórios referentes à alocação de sala.
+<b>UC06 - Manter turma:</b>
+Esse caso de uso permite ao coordenador e auxiliar do departamento cadastrar, editar, visualizar e remover uma turma.
 
 <b>UC08 - Manter alocações:</b>
 
 Esse caso de uso permite que o coordenador e o auxiliar do departamento possam alocar e realocar disciplinas em salas que são ditas do departamento, que pode ser referente ao curso no caso do coordenador.E no caso do assistente administrativo alocar e realocar disciplinas em salas de espaço comum.
 
-<b>UC09 -Solicitar cadastro de usuário:</b>
+<b>UC09 - Solicitar alocação em espaço comum:</b>
 
-Esse caso de uso permite ao usuário comum preencher dados de seu cadastro e  solicitar sua aprovação.
+Esse caso de uso permite ao coordenador e ao auxiliar do departamento solicitarem alocação de disciplinas, onde irão pré-aloca-las a fim de serem aprovadas pelo assistente administrativo e serem organizadas e alocadas em espaço comum.
+
+<b>UC10 - Gerenciar solicitadas de espaço comum:</b>
+
+Esse caso de uso permite  ao assistente administrativo desalocar uma sala de uma disciplina, alocar disciplinas em salas vazias e alterar qualquer instância de alocação, após feita uma solicitação pelo coordenador ou auxiliar do departamento.
+
+<b>UC11 - Gerar relatório:</b>
+
+Esse caso de uso permite ao assistente administrativo, coordenador e auxiliar do departamento,gerarem relatórios referentes à alocação de sala.
+
+
+
+
 
 <b>UC10 -Administar salas:</b>
 
 Esse caso de uso permite ao assistente administrativo adicionar, remover e alterar dados de uma sala.
 
-<b>UC11-Manter turma:</b>
-Esse caso de uso permite ao coordenador e auxiliar do departamento cadastrar, editar, visualizar e remover uma turma.
+
 
 
 ## 5. Visão Lógica
