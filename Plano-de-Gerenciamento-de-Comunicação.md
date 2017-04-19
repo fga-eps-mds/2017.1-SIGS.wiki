@@ -5,7 +5,7 @@
 |**15/03/2017**| Vinicius Pinheiro    | 0.1  | Estrutura inicial|
 |**22/03/2017**| Vinicius Pinheiro    | 0.2  | Adição da Introdução, Riscos, Cronograma e Restrições|
 |**24/03/2017**| Caio Felipe, Vinicius Carvalho, Vinicius Pinheiro, João Paulo Busche, Gesiel Freitas | 0.3 | Modificação nas datas de reuniões|
-|**29/03/2017**| Vinicius Pinheiro    | 0.3  | Correção no tópico 3 e remoção do 2.1 |
+|**29/03/2017**| Vinicius Pinheiro    | 1.0  | Finalização do Plano de Gerenciamento de Comunicação |
 
 -----
 
