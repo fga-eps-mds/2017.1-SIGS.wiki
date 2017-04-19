@@ -7,20 +7,18 @@
 ## Sumário
 
 [1. Finalidade](#1-Finalidade)   
-[2. Mudanças](#2-Mudanças) 
+[2. Mudanças](#2-Mudanças)
 
-##1. Finalidade
-	Este documento tem por finalidade apresentar as mudanças significativas identificadas durante a realização da release 1 do projeto.
+## 1. Finalidade
+Este documento tem por finalidade apresentar as mudanças significativas identificadas durante a realização da release 1 do projeto.
 
-##2. Mudanças 
+## 2. Mudanças
 
-###1. <b>Usuários do sistema<b/>: Inicialmente foi identificado 3 usuários distintos do sistema junto com a cliente, na proximoa reunião foi solicitado que o usuário do SAA fosse excluido e adicionado um novo usuário identificado com asistente de departamento.
+### 2.1. Escopo
+O escopo teve varias alterações, onde tivemos que fazer varias reuniões para compreender e conseguir fechar o escopo do sistema. A cada reunião com a nossa cliente haviam mudanças. A equipe de gestão então preparou uma proposta de regra de negócio para que ela validasse e fechasse o escopo.
 
-###2. mudança no sistema de alocação de sala, uma vez que os funcionarios da prefeitura inicialmente iriam fazer todas as locações, posteriormente, visando melhorar o processo e delinear uma melhor distribuição dos recursos que o software poderá oferecer, foi acordado com o
-cliente que os coordenadores e assistentes de departamentos poderiam alocar as salas de seus departamentos específicos.
+### 2.2. Tempo
+Devido a varias mudanças no escopo e uma demora para conseguirmos a primeira reunião com a cliente, todo o projeto acabou sendo atrasado. Devido a percepção de que atividades atrasariam e ficariam como dívida técnica para as próximas iterações (dificuldade no contato com o cliente), a equipe decidiu iniciar na segunda iteração documentos que era previstos apenas para a terceira de modo que a equipe não ficasse ociosa aguardando _feedback_ da cliente. Evitando assim um grande carga na última iteração
 
-###3. mudanças no sistema de alocação de salas gerenciadas pela prefeitura, onde anteriormente a mesma iria realizar as alocações, porém foi discutido, e uma forma mais adequada de realização da mesma foi sugerido e aprovado, no qual os coordenadores podem solicitar alocar turmas de trono comum para essas salas onde a prefeitura irá aprovar a solicitação ou não dependendo da justificativa apresentada.
-
-
-
-
+### 2.3. Arquitetural
+Com varias mudanças de escopo, houve um atraso na definição de casos de uso, diagrama de classe, modelo de domínio, etc. Com isso a equipe procurou fazer reuniões todas as vezes que haviam mudanças para que o alinhamento das mudanças do projeto fosse passado o mais rápido para todos os membros.
