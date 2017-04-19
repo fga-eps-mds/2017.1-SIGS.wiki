@@ -2,7 +2,7 @@
 
 | Data | Versão | Descrição | Autor |
 |:----:|:------:|:---------:|:-----:|
-|19/04/2017|1.0|Mudanças no escopo|Gesiel Freitas|
+|**19/04/2017**|1.0|Mudanças no escopo|Gesiel Freitas|
 
 ## Sumário
 

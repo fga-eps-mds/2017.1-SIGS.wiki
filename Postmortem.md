@@ -2,8 +2,8 @@
 
 |Data|Versão|Descrição|Autor(es)|
 |----|------|---------|---------|
-|18/04/2017|0.1|Criação do documento|Caio Nunes|
-|19/04/2017|1.0|Revisão do documento|Vinícius Carvalho|
+|**18/04/2017**|0.1|Criação do documento|Caio Nunes|
+|**19/04/2017**|1.0|Revisão do documento|Vinícius Carvalho|
 
 ## Sumário
 
