@@ -6,10 +6,10 @@
 
 ## Sumário
 
-[1. Introdução](#1-introdução)   
-[2. Pontos fortes](#2-Objetivos-gerais-e-especificos-do-projeto)   
-[3. Pontos fracos](#3-Processo-para-definicao-do-escopo-do-projeto)   
-[4. Melhorias](#4-Processo-para-criacao-aprovacao-e-manutencao-da-EAP)   
+[1. Introdução](#1-Introdução)   
+[2. Pontos fortes](#2-Pontos-fortes)   
+[3. Pontos fracos](#3-Pontos-fracos)   
+[4. Melhorias](#4-Melhorias)   
 
 # 1. Introdução
 Este documento tem por objetivo criar um visão sobre os pontos positivos, negativos e melhorias durante a execução do projeto visando um evolução da equipe para projetos posteriores.
