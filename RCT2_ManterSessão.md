@@ -9,14 +9,23 @@
 ## Caso de Teste: Manter sessão
 
 RCT2.1 - Criar sessão com um usuário válido
+
 RCT2.2 - Erro ao criar sessão com dados de usuario invalido(senha)
+
 RCT2.3 - Erro ao criar sessão com dados de usuário nvalido(e-mail)
+
 RCT2.4 -  Notificação ao logar usuário com conta não ativa
+
 RCT2.5 - Destruir Sessão
+
 RCT2.6 -  Notificação ao tentar criar uma sessão quando já está em uma.
+
 RCT2.7 -  Verificar se a sessão foi criada
+
 RCT2.8 -  Verificar o id do usuário logado é o mesmo do current_user
+
 RCT2.9 -  Verificar se quando a sessão foi destrida o current_user se iguala a nulo
+
 RCT2.10 -  Verificar se retornou um respectivo level de permissão para um usuário
 
 |Relatório do Caso de Teste   |Entrada   |  Resultados esperados | Resultados obtidos  |Status   |

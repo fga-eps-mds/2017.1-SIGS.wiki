@@ -39,33 +39,16 @@ O sistema define o estado do usuário como logado e o redireciona para a tela pr
 | E-mail | String (de 3 a 50 caracteres)         | Sim             | Não   |
 | Senha         | Password (de 6 a 20 caracteres) | Sim             | Não   |
 
-* [RN01] O e-mail deve ser preenchido sem a necessiade do domínio“@unb.br” no final.
-
 
 ## Fluxo Principal:
 
 1. O usuário acessa o sistema.
 2. O usuário identifica a área de login [FA01].
-3. O usuário preenche os campos Nome de Usuário e Senha corretamente [RN01] [FE01] [FE03].
+3. O usuário preenche os campos Nome de Usuário e Senha corretamente [FE01] [FE03].
 4. O usuário clica em Logar.
 5. O sistema verifica se os dados informados correspondem aos cadastrados no sistema, e se o usuário consta como ativo. [FE02]
 6. O sistema encaminha o usuário logado para a tela principal.
 8. O caso de uso é encerrado.
-
-
-## Fluxo Alternativo
-
-### [FA01] Usuário não lembra seu Nome de Usuário e/ou Senha
-1. O usuário identifica o Esqueci Senha.
-2. O usuário clica em Esqueci Senha.
-3. O sistema pede para o usuário informar seu e-mail.
-4. O usuário informa seu e-mail cadastrado no sistema.
-5. O usuário clica em Enviar.
-6. O sistema verifica se o e-mail está cadastrado. [FE04]
-7. O sistema envia um e-mail com a senha para o e-mail informado.
-8. O sistema emite [M3].
-9. O usuário acessa seu e-mail e recupera sua senha.
-
 
 ## Fluxo de Exceção
 
@@ -78,7 +61,7 @@ O sistema define o estado do usuário como logado e o redireciona para a tela pr
 ### [FE02] Usuário informa Nome e Senha corretos mas está inativo no sistema
 1. O sistema verifica que o usuários está inativo no sitema.
 1. O sistema não efetua o login mantendo o usuário na mesma tela.
-3. O sistema emite [M5].
+3. O sistema emite [M4].
 
 ### [FE03] Usuário não preenche Nome e/ou Senha
 1. O usuário não preenche os campos Nome de Usuário e/ou Senha.
@@ -86,19 +69,9 @@ O sistema define o estado do usuário como logado e o redireciona para a tela pr
 3. O sistema não efetua o login mantendo o usuário na mesma tela.
 4. O sistema emite [M2].
 
-
-### [FE04] Usuário optou por "Esquci senha" e informa um e-mail não cadastrado
-1. O usuário informa um e-mail não cadastrado no sistema.
-2. O usuário clica em Enviar.
-3. O sistema verifica se o e-mail está cadastrado.
-4. O sistema emite [M4].
-5. O usuário permanece na mesma página.
-
-
 ## Mensagem:
 * [Um campo específico, com identificador das mensagens que serão apresentadas pelo sistema]
 * [M1] Usuário e/ou senha desconhecido(s).
 * [M2] Por favor, preencha os campos Nome de Usuário e Senha corretamente.
-* [M3] E-mail enviado com sucesso.
-* [M4] Usuário não cadastrado.
-* [M5] Acesso negado. Seu cadastro ainda não foi confirmado.
+* [M3] Usuário não cadastrado.
+* [M4] Acesso negado. Seu cadastro ainda não foi confirmado.

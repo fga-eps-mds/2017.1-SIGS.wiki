@@ -17,6 +17,7 @@
 * [Gerenciamento de Custos](https://github.com/fga-gpp-mds/2017.1-SIGS/wiki/Plano-de-Gerenciamento-de-Custo)
 * [Gerenciamento de Qualidade](https://github.com/fga-gpp-mds/2017.1-SIGS/wiki/Plano-de-Gerenciamento-de-Qualidade)
   *  [Plano GQM](https://github.com/fga-gpp-mds/2017.1-SIGS/wiki/Plano-GQM)
+* [Gerenciamento das Partes Interessadas](https://github.com/fga-gpp-mds/2017.1-SIGS/wiki/Plano-de-Gerenciamento-de-Partes-Interessadas)
 * [Gerenciamento de Recursos Humanos](https://github.com/fga-gpp-mds/Grupo---7-GPP-MDS/wiki/Plano-de-Gerenciamento-de-Recursos-Humanos)
   *  [Plano de Treinamento](https://github.com/fga-gpp-mds/Grupo---7-GPP-MDS/wiki/Plano-de-Treinamento)
 * [Gerenciamento de Requisitos](https://github.com/fga-gpp-mds/Grupo---7-GPP-MDS/wiki/Plano-de-Gerenciamento-de-Requisitos)
@@ -32,6 +33,7 @@
 * [Especificação dos Casos de Teste](https://github.com/fga-gpp-mds/2017.1-SIGS/wiki/Especifica%C3%A7%C3%A3o-dos-casos-de-teste)
 * [Especificação Suplementar](https://github.com/fga-gpp-mds/2017.1-SIGS/wiki/Especifica%C3%A7%C3%A3o-Suplementar)
 * [Protótipo de Alta Fidelidade](https://github.com/fga-gpp-mds/Grupo---7-GPP-MDS/wiki/Protótipo-de-Alta-Fidelidade)
+* [Relatório de Casos de Teste](https://github.com/fga-gpp-mds/Grupo---7-GPP-MDS/wiki/Relatório-de-Casos-de-Teste)
 
 #### Encerramento _Release_ 1
 * [_Postmordem_](https://github.com/fga-gpp-mds/2017.1-SIGS/wiki/Postmortem)
