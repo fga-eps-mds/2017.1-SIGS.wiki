@@ -24,22 +24,22 @@
 Este documento tem como objetivo delimitar e formalizar o projeto __SIGS__ (Sistema Inteligente de Gestão de Salas). As informações contidas neste documento propiciam uma visão resumida dos riscos, limites e recursos, como também apresentam estudo sobre a viabilidade do projeto.
 
 ## 2. Descrição do Projeto
-O SIGS é um projeto de um _website_ para UnB (Universidade de Brasília). O projeto tem como finalidade facilitar e automatizar o processo de alocação de salas da universidade pelos funcionários da prefeitura, coordenadores e demais interessados.
+O Sistema Inteligente de Gestão de Salas (SIGS) é um projeto de um _website_ para UnB (Universidade de Brasília). O projeto tem como finalidade facilitar e automatizar o processo de alocação de salas da universidade pelos funcionários da prefeitura da UnB, coordenadores e demais interessados.
 
 ## 3. Justificativa e Objetivos do Projeto
 A alocação de salas da UnB atualmente possui muitos problemas, como a alocação sendo feita de modo manual, resultando em muitas salas vazias, professores alocados no mesmo local e no mesmo horário, etc. Além disso o atual processo não considera a distância que os alunos vão percorrer durante a troca de salas,o que gera deslocamentos demasiadamente grandes e transtornos que muitas vezes seriam desnecessários.
 
-Para solução deste problemas o projeto tem como objetivo: facilitar o processo de reivindicação de espaços internos na Universidade, reduzir a carga de trabalho manual e otimizar o uso da infraestrutura interna da Universidade.
+Para solução deste problemas o projeto tem como objetivos: facilitar o processo de reivindicação de espaços internos na Universidade, reduzir a carga de trabalho manual e otimizar o uso da infraestrutura interna da Universidade.
 
 ## 4. Requisitos de Alto Nível
-O SIGS tem finalidade de facilitar a alocação de sala na UnB. Dado as necessidades do projeto, o _software_ deverá realizar a pré-alocoção pela parte dos coordenadores, a confirmação da mesma pelos funcionários da prefeitura (assistentes administrativos) e então alocar as salas automaticamente de acordo com os critérios estabelecidos.
+O SIGS tem finalidade de facilitar a alocação de salas na UnB. Dadas as necessidades do projeto, o _software_ deverá realizar a pré-alocação pela parte dos coordenadores, a confirmação da mesma pelos funcionários da prefeitura (assistentes administrativos) e então alocar as salas automaticamente de acordo com os critérios estabelecidos.
 
 ## 5. Riscos de Alto Nível
-Os principais riscos do projeto envolvem principalmente recursos e capacitação da equipe. Pelo fato do projeto estar envolvido em um contexto de duas disciplinas trabalharem conjuntamente, um dos maiores riscos é a possibilidade de algum membro do grupo desistir de alguma delas. Nesse contexto a equipe de gerenciamento deve reformular o cronograma e a distribuição das atividades.
+Os principais riscos do projeto envolvem principalmente recursos e capacitação da equipe. Pelo fato do projeto estar envolvido em um contexto de duas disciplinas trabalharem conjuntamente, um dos maiores riscos é a possibilidade de algum membro do grupo desistir de alguma delas. Neste contexto a equipe de gerenciamento deve reformular o cronograma e a distribuição das atividades.
 
 Também existe a possibilidade da comunicação entre a equipe não ser muito eficiente pelo fato dela ser considerada grande. Nesse caso cabe a equipe de gerência escolher outro meio de comunicação, que englobe o maior número de membros.
 
-Outro risco é o fato de certa tecnologias que serão utilizadas no desenvolvimento do _software_ não sereme dominadas pelos membros da equipe, gerando dificuldades na construção do mesmo. Caso isso aconteça a equipe de gerenciamento deve realziar mais treinamentos com a equipe de desenvolvimento.
+Outro risco é o fato das tecnologias que serão utilizadas no desenvolvimento do _software_ não serem dominadas pelos membros da equipe, gerando dificuldades na construção do mesmo. Caso isso aconteça, a equipe de gerenciamento deve realiziar mais treinamentos com a equipe de desenvolvimento.
 
 ## 6. Resumo do Cronograma
 O cronograma do projeto coincide com o da disciplina de _Gerência de Projetos e Portfólios de Software_. Dessa maneira tem seu início no dia 14 de março e fim no dia 30 de junho, quando é realizada a apresentação e entrega do produto derivado do projeto realizado. Entretanto, no dia 21 de abril, devido aos requisitos da disciplina é apresentada uma versão funcional da aplicação. Assim, o cronograma pode ser dividido em dois períodos: o primeiro de 40 dias em que se estabelece uma visão tradicional sobre as atividades às serem realizadas, e o segundo de 64 dias em que se adota uma perspectiva ágil no desenvolvimento, totalizando 104 dias de projeto.
@@ -71,7 +71,7 @@ Por fim, para se obter o custo total do projeto, basta somar os custos com recur
 Symone Rodrigues Jardim: Decana do Curso de Design da UnB e Diretora de Inovação e Estratégia no Ensino de Graduação (DIEG) que administra parte das alocações de sala.
 
 ### 8.2 Equipe de Gerência
-Alunos da disciplina de GPP (Gestão de Portifólios e Projetos de Software), que tem a responsabilidade de planejar, monitorar e controlar o projeto, garantindo um equilíbrio e assim o sucesso do projeto. Além disso, tem a responsabilidade de tomar decisões fundamentais dentro do projeto, e agindo de acordo com as consequências.
+Alunos da disciplina de GPP (Gestão de Portfólios e Projetos de _Software_), que tem a responsabilidade de planejar, monitorar e controlar o projeto, garantindo um equilíbrio e assim o sucesso do projeto. Além disso, tem a responsabilidade de tomar decisões fundamentais dentro do projeto, e agindo de acordo com as consequências.
 
 |  **Nome**  | **Disciplina** |  **Email**  | **Github**  |
 |---|---|---|--- |
@@ -96,7 +96,7 @@ Alunos da disciplina de MDS (Métodos de Desenvolvimento de Software), que tem a
 |Rodrigo Dadamos Lopes da Silva|MDS|rodrigodadamos@gmail.com|[@Rdadamos](https://github.com/Rdadamos)|
 
 ### 8.4 _Coachs_
-Ex-Aluno das disciplinas de MDS e GPP que tem a responsabilidade de acompanhar e ajudar a equipe de desenvolvimento e planejamento, garantindo que a avaliação do docente tenha uma boa fundamentação, tirando dúvidas quantos as metodologias, processos e tecnologias utilizdas nas disciplinas.
+Ex-Aluno das disciplinas de MDS e GPP que tem a responsabilidade de acompanhar e ajudar a equipe de desenvolvimento e planejamento, garantindo que a avaliação do docente tenha uma boa fundamentação, tirando dúvidas quantos as metodologias, processos e tecnologias utilizadas nas disciplinas.
 
 |  **Nome**  | **Disciplina** |  **Github**  |
 |---|---|---|
@@ -113,5 +113,5 @@ Professor das matérias de GPP e MDS que tem a responsabilidade de avaliar os al
 ## 9. Restrições
 As restrições impostas no projeto, que afetam o planejamento e a execução do mesmo, são:
 * O _software_ deverá ser uma aplicação _web_.
-* O projeto deverá ser produzido num tempo máximo de 104 dias, que se resume ao tempo de abertura e fechamento das disciplinas de _Métodos de Desenvolvimento de Software_ e _Gerência de Projetos e Portfólios_.
+* O projeto deverá ser produzido num tempo máximo de 104 dias, que se resume ao tempo de abertura e fechamento das disciplinas de _Métodos de Desenvolvimento de Software_ e _Gerência de Portfólios e Projeto de Software_.
 * Após definida a equipe, a mesma não poderá ser alterada no decorrer da disciplina. Caso haja desistência de algum membro, a vaga não poderá ser preenchida com outra pessoa.
