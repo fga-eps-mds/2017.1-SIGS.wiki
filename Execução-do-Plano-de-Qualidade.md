@@ -5,11 +5,11 @@
 |**19/04/2017** |  0.1   | Descrição dos resultados obtidos após execução do plano de qualidade | Caio Nunes |
 ----------
 
-# 1. Iteração 0
+# 1. Iteração 1
 
 Nessa iteração não foram coletadas métricas pelo fato de se tratar da fase de iniciação do projeto, e não ter sido desenvolvido nenhum código.
 
-# 2. Iteração 1
+# 2. Iteração 2
 
 Nessa iteração não foram coletadas métricas pelo fato de ter sido iniciada a fase de Elaboração do projeto, onde a arquitetura do mesmo estava sendo moldada e não foi desenvolvido nenhum código.
 
