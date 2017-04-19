@@ -2,11 +2,11 @@
 
 |Data|Versão|Descrição|Autor(es)|
 |----|------|---------|---------|
-|23/03/2017|0.1|Criação da estrutura e tópicos 1, 2 e 3|Gesiel Freitas|
-|27/03/2017|0.2|Edição dos tópicos 4, 5|Gesiel Freitas|
-|28/03/2017|0.3|Edição dos tópicos 6, 7|Gesiel Freitas|
-|29/03/2017|1.0|Criação dos processos|Gesiel Freitas|
-|29/03/2017|1.0|Correção ortográfica e dos processos|Gesiel Freitas|     
+|**23/03/2017**|0.1|Criação da estrutura e tópicos 1, 2 e 3|Gesiel Freitas|
+|**27/03/2017**|0.2|Edição dos tópicos 4, 5|Gesiel Freitas|
+|**28/03/2017**|0.3|Edição dos tópicos 6, 7|Gesiel Freitas|
+|**29/03/2017**|1.0|Criação dos processos|Gesiel Freitas|
+|**29/03/2017**|1.1|Correção ortográfica e dos processos|Gesiel Freitas|     
 
 ## Sumário
 
