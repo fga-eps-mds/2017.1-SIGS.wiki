@@ -27,7 +27,7 @@ O objetivo deste documento é demonstrar como será feita a aquisição de bens 
 
 
 ## 2. Processo de Aquisição
-O processo abaixo representa a aquisição de bens e/ou serviços para o projeto SIGS(Sistema Inteligente de Gerenciamento de Salas).
+O processo abaixo representa a aquisição de bens e/ou serviços para o projeto SIGS(Sistema Inteligente de Gestão de Salas).
 
 ![Processo de Aquisição](https://raw.githubusercontent.com/wiki/fga-gpp-mds/Grupo---7-GPP-MDS/images/processo_aquisicao.png)
 
