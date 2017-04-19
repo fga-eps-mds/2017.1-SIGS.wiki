@@ -64,7 +64,7 @@ durante o processo e a revisão do plano GQM representando uma visão simplifica
 |**Escala da Medição**|Racional|
 |**Coleta**|Responsável: Equipe de gerência.<br/> Periodicidade ou Evento: A cada iteração. <br/>Ferramenta: _**Rubycritic**_|
 |**Procedimentos**| Será feito o uso da ferramenta no último _commit_ para obter os dados. Será mantido junto com as outras métricas em uma tabela para acompanhar o _softwar_e.|
-|**Análise**|De acordo com a ferramenta, baseado em conhecimentos empíricos: <br/> 0 a 19 - Nível aceitável <br/> 20 a 60 - Refatoração de método <br/>61 e acima - Muito complexa (perigo)  |
+|**Análise**|De acordo com a ferramenta, baseado em conhecimentos empíricos: <br/> 0 a 25 - Nível aceitável <br/> 26 a 60 - Refatoração de método <br/>61 e acima - Muito complexa (perigo)  |
 |**Providências**|Como a métrica de complexidade ciclomática verifica o número de caminhos independentes no código, é necessário diminuir o número de estruturas que causem isso. Loops, Condicionais e recursividades. Caso a métrica esteja acima do esperado, na primeira semana a equipe de desenvolvimento deve ser alertada e apontada para possíveis materiais de ajuda. Se continuar por uma segunda semana, a equipe de gerência de interferir, participando da manutenção do código.|
 
 |Métrica|M.1.1.3 - Duplicações de Código (Flay)|
@@ -118,7 +118,7 @@ durante o processo e a revisão do plano GQM representando uma visão simplifica
 |**Descrição**| A relação de _Churn_ e Complexidade nos apresenta os arquivos que estão gerando mais dificuldades para o projeto e para os desenvolvedores.|
 |**Fórmula**|_Churn_ x Complexidade|
 |**Escala da Medição**|Racional|
-|**Coleta**|Responsável: Equipe de gerência.<br/> Periodicidade ou Evento: A cada iteração. <br/>Ferramenta: _**Turbulence**_|
+|**Coleta**|Responsável: Equipe de gerência.<br/> Periodicidade ou Evento: A cada iteração. <br/>Ferramenta: _**Rubycritic*_|
 |**Procedimentos**| Será feito o uso da ferramenta no último _commit_ para obter os dados. Será apresentado um relatório de todos os problemas de segurança encontrados pela ferramenta.|
 |**Análise e indicadores**| A ferramenta oferece um gráfico, e a partir da análise dessa figura, utiliza-se as seguintes diretrizes:<br/><br/>**Superior direito** - Classes com alta complexidade e alto _churn_. Essas são boas prioridades para a refatoração pois seus problemas de manutenção estão afetando os desenvolvedores em uma base regular.<br/>**Superior esquerdo** - Classes com alta complexidade e baixo _churn_. Possui menor prioridade de refatoração, porém possui código com necessidade de depuração.<br/>**Inferior esquerdo** - Classes com baixo _churn_ e baixa complexidade. O melhor tipo de resultado a ter. A maior parte do código deve estar neste quadrante.<br/>**Inferior direito** - Classes com baixa complexidade e alto _churn_. Pode ser justificada por refatorações constantes, não há muito o que refatorar neste caso. |
 |**Providências**| Refatoração do código.|
