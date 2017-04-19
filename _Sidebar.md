@@ -4,6 +4,7 @@
 
 #### Gerenciamento do Projeto
 * [Termo de Abertura do Projeto](https://github.com/fga-gpp-mds/Grupo---7-GPP-MDS/wiki/Termo-de-Abertura-do-Projeto)
+* [Planos PMBOK](https://github.com/fga-gpp-mds/2017.1-SIGS/wiki/Plano-de-Projeto---PMBOK)
 * [Gerenciamento de Projeto](https://github.com/fga-gpp-mds/Grupo---7-GPP-MDS/wiki/Plano-de-Gerenciamento-de-Projeto)
 * [Gerenciamento de Escopo](https://github.com/fga-gpp-mds/Grupo---7-GPP-MDS/wiki/Plano-de-Gerenciamento-de-Escopo)
 * [Gerenciamento de Cronograma](https://github.com/fga-gpp-mds/Grupo---7-GPP-MDS/wiki/Plano-de-Gerenciamento-de-Cronograma)
@@ -31,3 +32,8 @@
 * [Especificação dos Casos de Teste](https://github.com/fga-gpp-mds/2017.1-SIGS/wiki/Especifica%C3%A7%C3%A3o-dos-casos-de-teste)
 * [Especificação Suplementar](https://github.com/fga-gpp-mds/2017.1-SIGS/wiki/Especifica%C3%A7%C3%A3o-Suplementar)
 * [Protótipo de Alta Fidelidade](https://github.com/fga-gpp-mds/Grupo---7-GPP-MDS/wiki/Protótipo-de-Alta-Fidelidade)
+
+#### Encerramento _Release_ 1
+* [_Postmordem_](https://github.com/fga-gpp-mds/2017.1-SIGS/wiki/Postmortem)
+* [[Release Notes]]
+* [[Slide da Apresentação]]
