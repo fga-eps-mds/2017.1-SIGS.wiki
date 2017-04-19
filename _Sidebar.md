@@ -26,7 +26,7 @@
   *  [Plano de Treinamento](https://github.com/fga-gpp-mds/Grupo---7-GPP-MDS/wiki/Plano-de-Treinamento)
 * [Gerenciamento de Requisitos](https://github.com/fga-gpp-mds/Grupo---7-GPP-MDS/wiki/Plano-de-Gerenciamento-de-Requisitos)
 * [Controle das Mudanças](https://github.com/fga-gpp-mds/Grupo---7-GPP-MDS/wiki/controle-das-mudancas)
-* [Coleta Métricas](https://https://github.com/fga-gpp-mds/2017.1-SIGS/wiki/Execu%C3%A7%C3%A3o-do-Plano-de-Qualidade)
+* [Coleta Métricas](https://github.com/fga-gpp-mds/2017.1-SIGS/wiki/Execu%C3%A7%C3%A3o-do-Plano-de-Qualidade)
 
 #### Desenvolvimento do _Software_
 * [Documento de Visão](https://github.com/fga-gpp-mds/Grupo---7-GPP-MDS/wiki/Documento-de-Vis%C3%A3o)
