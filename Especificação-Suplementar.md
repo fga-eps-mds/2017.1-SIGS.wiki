@@ -25,7 +25,7 @@ A Especificação Suplementar tem o objetivo de definir requisitos do sistema. N
 Essa especificação define os requisitos não-funcionais associados ao ‘SIGS’, que será desenvolvido por alunos das disciplinas de Métodos de Desenvolvimento de Software e Gestão de Portfólio e Projeto, da Faculdade UnB Gama. A proposta tem o objetivo de simplificar a operação de alocação de salas na UnB, que hoje é feita de forma manual.
 
 ### 1.3 Definições, Acrônimos e Abreviações
-* SIGS: Sistema Inteligente de Gerenciamento de Salas
+* SIGS: Sistema Inteligente de Gestão de Salas
 * MVC: referente ao padrão de arquitetura Model-view-controller
 
 ### 1.4 Referências

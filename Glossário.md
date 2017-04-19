@@ -19,7 +19,7 @@
 |![Lugar](https://raw.githubusercontent.com/wiki/fga-gpp-mds/2017.1-SIGS/images/icones/build.png)|FGA|Faculdade do Gama - UnB|
 |![Disciplina](https://raw.githubusercontent.com/wiki/fga-gpp-mds/2017.1-SIGS/images/icones/class.png)|GPP|Gestão de Portfólios e Projetos de Software|
 |![Disciplina](https://raw.githubusercontent.com/wiki/fga-gpp-mds/2017.1-SIGS/images/icones/class.png)|MDS|Métodos de Desenvolvimento de Software|
-||SIGS|Sistema Inteligente de Gerenciamento de Salas|
+||SIGS|Sistema Inteligente de Gestão de Salas|
 |![Lugar](https://raw.githubusercontent.com/wiki/fga-gpp-mds/2017.1-SIGS/images/icones/build.png)|UnB|Universidade de Brasília|
 
 

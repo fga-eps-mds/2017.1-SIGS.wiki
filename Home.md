@@ -1,7 +1,8 @@
 # Bem vindo à Wiki do Projeto SIGS!
-(Sistema Inteligente de Gerenciamento de Salas)
+![SIGS](https://raw.githubusercontent.com/wiki/fga-gpp-mds/2017.1-SIGS/images/logo/sigs_white.png)
 
-![SIGS](https://raw.githubusercontent.com/wiki/fga-gpp-mds/2017.1-SIGS/images/logo/sigs.PNG)
+![SIGS](https://raw.githubusercontent.com/wiki/fga-gpp-mds/2017.1-SIGS/images/logo/sigs_black.png)
+
 ## Equipe GPP
 
 | Nome |  Disciplina  |  E-mail  |   Github  |  
