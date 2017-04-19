@@ -9,6 +9,7 @@
 * [Planos PMBOK](https://github.com/fga-gpp-mds/2017.1-SIGS/wiki/Plano-de-Projeto---PMBOK)
 * [Gerenciamento de Projeto](https://github.com/fga-gpp-mds/Grupo---7-GPP-MDS/wiki/Plano-de-Gerenciamento-de-Projeto)
 * [Gerenciamento de Escopo](https://github.com/fga-gpp-mds/Grupo---7-GPP-MDS/wiki/Plano-de-Gerenciamento-de-Escopo)
+  *  [Estrutura Analitica Do Projeto](https://github.com/fga-gpp-mds/Grupo---7-GPP-MDS/wiki/estrutura-analitica-do-projeto)
 * [Gerenciamento de Cronograma](https://github.com/fga-gpp-mds/Grupo---7-GPP-MDS/wiki/Plano-de-Gerenciamento-de-Cronograma)
 * [Gerenciamento de Riscos](https://github.com/fga-gpp-mds/Grupo---7-GPP-MDS/wiki/Plano-de-Gerenciamento-de-Riscos)
 * [Gerenciamento de Aquisições](https://github.com/fga-gpp-mds/Grupo---7-GPP-MDS/wiki/Plano-de-Gerenciamento-de-Aquisi%C3%A7%C3%B5es)
