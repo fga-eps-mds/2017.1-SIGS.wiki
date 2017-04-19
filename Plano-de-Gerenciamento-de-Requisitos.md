@@ -5,6 +5,7 @@
 |**21/03/2017**| 0.1  | Inserção do tópico Introdução  | Vinícius Carvalho |  
 |**13/04/2017**| 0.2  | Adição do processo e do gerenciamento dos requisitos | João Paulo Busche e Caio Felipe |
 |**18/04/2017**| 1.0  | Finalização do Plano de Gerenciamento de Requisitos | João Paulo Busche |
+|**19/04/2017**| 1.1  | Revisão do Plano de Gerenciamento de Requisitos | João Paulo Busche |
 
 -----
 
@@ -18,27 +19,25 @@
 -----
 
 ### 1. Introdução
-Este artefato descreve a documentação de requisitos, os tipos de requisitos e seus respectivos atributos de requisitos, especificando as informações e os mecanismos de controle que devem ser coletados e usados para avaliar, relatar e controlar mudanças nos requisitos do produto.
+Este documento descreve os requisitos e seus tipos, como também relata como será feito a coleta de informações dos requisitos do produtos usado para avaliar, relatar e controlar mudanças. Os tópicos abortados serão processo de coleta e documentação dos requisitos, gerenciamento de priorização e configuração dos requisitos e a matriz de rastreabilidade e sua descrição.
 
 #### 1.1 Finalidade
-O Plano de Gerenciamento de Requisitos é desenvolvido a fim de especificar as informações e controlar os mecanismos que serão coletados e usados para avaliar, relatar e controlar mudanças nos requisitos do produto.
-A finalidade desse plano é descrever como o projeto irá configurar documentos de requisitos, tipos de requisitos e seus respectivos atributos ,bem como sua e rastreabilidade.
+Este documento tem como finalidade demonstra como será feito o plano de gerenciamento de requisitos do projeto Sistema de Inteligente de Gestão de Sala (SIGS), descrevendo como o projeto irá configurar o documento de requisitos, quais são os tipos de requisitos como também sua rastreabilidade.
 
 #### 1.2 Definições, Acrônimos e Abreviações
-SIGS - Sistema Inteligente de Gerenciamento de Sala  
+SIGS - Sistema Inteligente de Gestão de Sala  
 UnB - Universidade de Brasília.
 
 ### 2. Processo de Coleta e de Documentação dos Requisitos
+Os requisitos deverão ser coletados baseado no processo abaixo e classificados nos seguintes níveis de rastreabilidade:
+* __Problema:__ São os níveis mais alto de abstração dos requisitos, geralmente descrevem qual a causa, que levou a ser requisitado uma solução de software.  
+* __Necessidades:__ São as causas que geram os requisitos, geralmentes descrevem contextos onde visam resolver determinado problema.  
+* __Requisitos Funcionais e Não-Funcionais:__ São os requisitos que mapeiam as funcionalidades de um sistema, baseados nas necessidades do problema.  
+* __Casos de Uso:__ São os requisitos de níveis mais baixos de um sistema, geralmente caracterizados como as ações que um usuário terá no sistema.
+
 ![Processo de coleta de requisitos](images/requisitos.png "Processo de coleta de requisitos")
 
 ![Processo de gerência de mudanças](images/mudancas.png "Processo de gerência de mudanças")
-
-Os requisitos deverão ser coletados baseado no processo acima e classificados em níveis de rastreabilidade:
-
-* __Problema:__ São os níveis mais alto de requisitos, geralmente descrevem qual a causa, que levou a ser requisitado uma solução de software.  
-* __Necessidades:__ São requisitos em potenciais, geralmentes descrevem contextos onde visam resolver determinado problema.  
-* __Requisitos Funcionais e Não-Funcionais:__ São os requisitos que mapeiam as funcionalidades de um sistema, baseados nas necessidades do problema.  
-* __Casos de Uso:__ São os requisitos de níveis mais baixos de um sistema, geralmente caracterizados como as ações que um usuário terá no sistema.
 
 #### 2.1 Descrição das Atividades do Processo
 
@@ -54,15 +53,15 @@ Os requisitos deverão ser coletados baseado no processo acima e classificados e
 
 * __Validar requisitos:__ Refere-se à atividade de apresentar os requisitos levantados para o cliente, afim de identificar erros ou falta de determinados requisitos essenciais para suprir as necessidades levantadas.
 
-* __Definir casos de uso:__ Refere-se à atividade de analisar os requisitos e quebrá-los em casos de uso, de forma a obter micro-funcionalidades a serem implementadas pela equipe de desenvolvimento.
+* __Definir casos de uso:__ Refere-se à atividade de analisar os requisitos e quebrá-los em casos de uso, de forma a obter funcionalidades a serem implementadas pela equipe de desenvolvimento.
 
 * __Validar casos de uso:__ Refere-se à atividade de apresentar o diagrama de casos de uso, de forma a possibilitar uma visão operacional do sistema ao cliente, permitindo que ele avalie se atingiu todos os pontos esperados.
 
-##### 2.1.2 Sub-Processo "Gerenciar Mudanças"
+##### 2.1.2 Subprocesso "Gerenciar Mudanças"
 
 * __Identificar Mudança:__ Refere-se à atividade de identificar mudanças a partir de determinadas necessidades do cliente que podem, por ventura, vir a ser inseridas ou retiradas do sistema.
 
-* __Validar Mudança:__ Refere-se à atividade de apresentar a nova proposta de mudança ao cliente em todos os níveis de abstração dos requisitos, afim de validar a nova proposta.
+* __Validar Mudança:__ Refere-se à atividade de apresentar a nova proposta de mudança ao cliente em todos os níveis de abstração dos requisitos, a fim de validar a nova proposta.
 
 * __Implementar Mudança:__ Refere-se à atividade de realmente efetuar a mudança em relação a rastreabilidade dos requisitos, diagramas e referentes.
 
