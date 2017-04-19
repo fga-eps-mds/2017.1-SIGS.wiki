@@ -7,7 +7,7 @@
 |**25/03/17**|  Lucas Andrade | 0.1  | Introdução e estrutura do Documento |
 |**29/03/17**|  Lucas Andrade | 0.2  | Processo de gerenciamento de riscos |
 |**30/03/17**|  Lucas Andrade | 0.3  | SWOT                   |
-|**31/03/17**|  Lucas Andrade | 0.8  | Descrição e tabela Crawford Slip |
+|**31/03/17**|  Lucas Andrade | 0.4  | Descrição e tabela Crawford Slip |
 |**10/04/17**|  Lucas Andrade | 1.0  | Análise qualitativa e quantitativa.  Categorizando os riscos, respostas aos riscos e EAR |
 |**15/04/17**|  Lucas Andrade | 1.1  | Revisão Geral do documento |
 |**18/04/17**|  Lucas Andrade | 1.2  | Corrigindo de acordo com a revisão da monitoria |
