@@ -3,7 +3,7 @@
 | Data       | Responsável          |Versão   | Mudança realizada                            |
 |------------|----------------------|---|--------------------------------------------------- |
 |**22/03/2017**| Vinicius Pinheiro    | 0.1  | Estrutura inicial |
-|**02/04/2017**| Vinicius Pinheiro      | 0.2     | Criação de todo conteudo     |
+|**02/04/2017**| Vinicius Pinheiro      | 1.0 | Finalização do Plano de Gerenciamento de Cronograma |
 
 # 1. Objetivo
 Este documento possui como objetivo informar políticas e estabelecer procedimentos de gerência, planejamento, desenvolvimento, execução, monitoramento e controle do cronograma do projeto.

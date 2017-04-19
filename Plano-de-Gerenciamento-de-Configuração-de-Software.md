@@ -5,11 +5,11 @@
 |**16/03/17**|  Vinícius Carvalho   | 0.1  | Criação do Documento de Configuração de Software|
 |**18/03/17**|  Vinícius Carvalho   | 0.2  | Inserção dos subtópicos "Visão Geral","Finalidade" e "Escopo"|
 |**18/03/17**|  Vinícius Carvalho   | 0.3  | Inserção do tópico "Ambiente"                   |
-|**25/03/17**|  Lucas Andrade       | 0.8  | Revisão geral                                   |
-|**09/04/17**|  Vinicius Pinheiro   | 0.9  | Revisão geral                                   |
+|**25/03/17**|  Lucas Andrade       | 1.0  | Finalização do Plano de GCS                     |
+|**09/04/17**|  Vinicius Pinheiro   | 1.1  | Revisão geral                                   |
 
 ## 1 Introdução
-O Plano de Gerência de Configuração do SIGS (Sistema Inteligente de Alocação de Salas) apresenta todas as tarefas do Gerenciamento de configuração e mudanças no projeto, para garantir a sua integridade e manter o domínio das mudanças ocorridas durante o desenvolvimento. Neste documento detalha-se toda a infraestrutura utilizada nesse projeto. São definidos itens como: uma padronização para os documentos, uma ferramenta de controle da instalação da aplicação, preparo do ambiente de desenvolvimento de forma otimizada, integração ferramenta de controle de testes e por fim relatar os resultados da implantação da gerência de configuração de software. Para isso, devem ser seguidas diretrizes apresentadas em tópicos pelo plano de gerência.
+O Plano de Gerência de Configuração do SIGS (Sistema Inteligente de Gestão de Salas) apresenta todas as tarefas do Gerenciamento de configuração e mudanças no projeto, para garantir a sua integridade e manter o domínio das mudanças ocorridas durante o desenvolvimento. Neste documento detalha-se toda a infraestrutura utilizada nesse projeto. São definidos itens como: uma padronização para os documentos, uma ferramenta de controle da instalação da aplicação, preparo do ambiente de desenvolvimento de forma otimizada, integração ferramenta de controle de testes e por fim relatar os resultados da implantação da gerência de configuração de software. Para isso, devem ser seguidas diretrizes apresentadas em tópicos pelo plano de gerência.
 
 ### 1.1 Resultados esperados
 Com a implantação deste plano espera-se diminuir as ocorrências de problemas na configuração da aplicação em outros ambientes, além de garantir maior qualidade no desenvolvimento de testes da aplicação, assegurando que as entregas de software aceitas estejam no nível aceitável definido pela equipe de gerência.

@@ -2,11 +2,11 @@
 
 |Data|Versão|Descrição|Autor(es)|
 |----|------|---------|---------|
-|22/03/2017|0.1|Criação da estrutura e tópicos 1, 3|Gesiel Freitas|
-|22/03/2017|0.2|Edição dos tópicos 4, 5|Gesiel Freitas|
-|22/03/2017|0.3|Edição do tópico 2|Gesiel Freitas|
-|25/03/2017|1.0|Adição do processo de aquisição|Gesiel Freitas|   
-|29/03/2017|1.1|Adição do tópico gerenciamento de mudanças e correções de ortográfia|Gesiel Freitas|   
+|**22/03/2017**|0.1|Criação da estrutura e tópicos 1, 3|Gesiel Freitas|
+|**22/03/2017**|0.2|Edição dos tópicos 4, 5|Gesiel Freitas|
+|**22/03/2017**|0.3|Edição do tópico 2|Gesiel Freitas|
+|**25/03/2017**|1.0|Adição do processo de aquisição|Gesiel Freitas|   
+|**29/03/2017**|1.1|Adição do tópico gerenciamento de mudanças e correções de ortográfia|Gesiel Freitas|   
 
 ## Sumário
 
