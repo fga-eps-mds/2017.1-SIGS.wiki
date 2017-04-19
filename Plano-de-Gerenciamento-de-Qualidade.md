@@ -85,6 +85,9 @@ O foco desta ferramenta é localizar possíveis vulnerabilidades de segurança n
 #### 4.3 Rubycritic
 O foco desta ferramenta é identificar e mensurar métricas pré-definidas. Ela será executada ao fim de cada iteração/sprint a fim de identificar pontos de melhorias do código.
 
+#### 4.4 SimpleCov
+O foco desta ferramenta é mostrar a cobertura de código baseado na execução da switch de testes elaborada pelos desenvolvedores. A ferramenta apresenta uma representação gráfica de quais trechos de códigos foram testados ou não.
+
 ### 5. Métricas de Código
 Métricas são sistemas de mensuração que quantificam uma tendência, comportamento ou variável de negócio, permitindo medir e avaliar o desempenho de qualquer ação.
 
