@@ -6,10 +6,10 @@
 
 ## 2. Versão Atual
 
-Versão 4.0
+Versão 4.1
 
-![classDiagram](https://raw.githubusercontent.com/wiki/fga-gpp-mds/2017.1-SIGS/images/classDiagram_4.0.png)
-[Ampliar Imagem](https://raw.githubusercontent.com/wiki/fga-gpp-mds/2017.1-SIGS/images/classDiagram_4.0.png)
+![classDiagram](https://raw.githubusercontent.com/wiki/fga-gpp-mds/2017.1-SIGS/images/classDiagram_4.1.png)
+[Ampliar Imagem](https://raw.githubusercontent.com/wiki/fga-gpp-mds/2017.1-SIGS/images/classDiagram_4.1.png)
 
 ----
 
