@@ -1,5 +1,5 @@
 # Bem vindo à Wiki do Projeto SIGS!
-<img src="https://raw.githubusercontent.com/wiki/fga-gpp-mds/2017.1-SIGS/images/logo/sigs_padrao.PNG" align="middle">
+<img src="https://raw.githubusercontent.com/wiki/fga-gpp-mds/2017.1-SIGS/images/headerSigs.png" align="middle">
 
 <p align='justify'>O SIGS é um projeto de um website para UnB (Universidade de Brasília). O projeto tem como finalidade facilitar e automatizar o processo de alocação de salas da universidade pelos funcionários da prefeitura, coordenadores e demais interessados.</p>
 <p align='justify'>Este sistema é desenvolvido por graduandos da Universidade de Brasília, do curso de Bacharelado em Engenharia de Software. O projeto é a consolidação de ideias de professores, coordenadores, decanos e da comunidade acadêmica visando o desenvolvimento das áreas envolvidas.</p>
