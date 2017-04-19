@@ -1,4 +1,4 @@
-# Estrutura Analítica do Projeto (EAP)
+# Controle das Mudanças
 
 | Data | Versão | Descrição | Autor |
 |:----:|:------:|:---------:|:-----:|
