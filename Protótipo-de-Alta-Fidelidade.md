@@ -1,5 +1,17 @@
 # Protótipo de Alta Fidelidade
 
+## Histórico de Versão
+
+| Data       | Responsável          | Versão   | Mudança Realizada |
+| ---------- | -------------------- |--------| ------------------- |
+|**30/03/17**|  Rodrigo Dadamos     | 1.0  | Primeira Versão
+|**14/04/17**|  Iasmin Mendes e Rodrigo Dadamos     | 2.0  | Reestilização do Protótipo |
+
+
+[Protótio de Alta Fidelidade - Verão 1.0](Protótipo-de-Alta-Fidelidade-Primeira-Versão)
+
+------
+
 ## 1. Objetivo
 Documento destinado a apresentação dos Protótipos de Alta Fidelidade, os quais foram desenvolvidos com o intuito de captar previamente a experiência do usuário com o software proposto. Buscando tornar perceptível detalhes da comunicação entre usuário e sistema que podem prover uma melhor experiência ao usuário.
 
