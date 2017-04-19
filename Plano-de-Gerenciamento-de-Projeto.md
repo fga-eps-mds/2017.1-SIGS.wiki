@@ -4,7 +4,7 @@
 |------------|----------------------|---|--------------------------------------------------- |
 |**21/03/2017**| Gesiel Freitas e Vinicius Pinheiro    | 0.1  | Estrutura inicial e criação dos tópicos (1, 2, 3, 6)|
 |**29/03/2017**| Lucas Andrade      | 0.2     | Adicionando objetivo do PMBOK no projeto     |
-|**01/04/2017**| Vinicius Pinheiro      | 0.3    | Tópicos 3, 4 e atualização do tópico 5     |
+|**01/04/2017**| Vinicius Pinheiro      | 1.0    | Finalização do Plano de Gerenciamento de Projeto     |
 
 # 1. Introdução
 Este documento apresenta o Plano de gerenciamento de projeto do __SIGS__ (Sistema Inteligente de Gestão de Salas). Todas as informações contidas neste documento fazem referências a este projeto e tem por objetivo apresentar o ciclo de vida, as linhas de base e os planos de gerenciamento desenvolvidos.
