@@ -74,7 +74,7 @@ Os indicadores que manterão a navegabilidade e a rastreabilidade serão represe
 
 
 ### 4. Matriz de Rastreabilidade
-![Matriz de Rastreabilidade](images/Matriz-Rastreabilidade.png)
+![Matriz de Rastreabilidade](https://raw.githubusercontent.com/wiki/fga-gpp-mds/2017.1-SIGS/images/Matriz-Rastreabilidade.png)
 
 
 ### 5. Descrição dos Elementos da Matriz
