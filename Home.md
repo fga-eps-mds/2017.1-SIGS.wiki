@@ -1,5 +1,5 @@
 # Bem vindo à Wiki do Projeto SIGS!
-<img src="https://raw.githubusercontent.com/wiki/fga-gpp-mds/2017.1-SIGS/images/headerSigs.png" align="middle">
+<img src="https://raw.githubusercontent.com/wiki/fga-gpp-mds/2017.1-SIGS/images/logo/headerSigs.png" align="middle">
 
 
 
