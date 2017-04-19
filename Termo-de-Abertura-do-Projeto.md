@@ -6,7 +6,8 @@
 |**21/03/17**| João Paulo Busche    | 0.2  | Adição da Introdução, Riscos, Cronograma e Restrições|
 |**25/03/17**| João Paulo Busche    | 0.3  | Adição da Descrição, Justificativa, Objetivos e Orçamento|
 |**25/03/17**| João Paulo Busche    | 1.0 | Finalização do Termo de Abertura|
-|**25/03/17**| Lucas Andrade        | 1.2 | Revisão Geral |
+|**25/03/17**| Lucas Andrade        | 1.1 | Revisão Geral |
+|**19/04/17**| João Paulo Busche    | 2.0 | Revisão Final |
 
 ## Sumário
 
