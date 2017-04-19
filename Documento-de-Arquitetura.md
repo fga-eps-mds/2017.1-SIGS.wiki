@@ -80,7 +80,7 @@ O Auxiliar do departamento pode fazer tudo que um coordenador faz no sistema.Com
 
 <b>UC01 - Gerenciar usuário</b>
 
-Esse caso de uso permite que todos os usuários com cadastro aprovado possam editar, remover e visualizar seus dados, com exceção do assistente administrativo que pode editar remover e visualizar os dados de todos os usuários.
+Esse caso de uso permite que todos os usuários com cadastro aprovado possam editar, remover e visualizar seus dados, com exceção do assistente administrativo que pode remover e visualizar os dados de todos os usuários.
 
 <b>UC02 - Manter sessão de usuário:</b>
 
@@ -92,7 +92,7 @@ Esse caso de uso permite ao assistente administrativo, coordenador e auxiliar do
 
 <b>UC04 - Solicitar alocação em espaço comum:</b>
 
-Esse caso de uso permite ao coordenador e ao auxiliar do departamento solicitarem alocação de disciplinas, onde iram pré-aloca-las a fim de serem aprovadas pelo assistente administrativo e serem organizadas e alocadas em espaço comum.
+Esse caso de uso permite ao coordenador e ao auxiliar do departamento solicitarem alocação de disciplinas, onde irão pré-aloca-las a fim de serem aprovadas pelo assistente administrativo e serem organizadas e alocadas em espaço comum.
 
 <b>UC05 - Aprovar cadastro de usuário:</b>
 
@@ -127,8 +127,8 @@ Esse caso de uso permite ao coordenador e auxiliar do departamento cadastrar, ed
 
 ### 5.1 Visão Geral
 
-O padrão arquitetural MVC separa a aplicação em três camadas: Model, View e Controller. Dentro da arquitetura essas camadas são implementadas por meio de três pacotes principais, de mesmo nome. Além destes se encontram pacotes de configurações. Nesta arquitetura, tanto a modelagem de dados, a interação do usuário e o processamento de requisições é designada a cada uma das camadas, Model, View e Controller respectivamente. A justificativa em separar a aplicação entre estes pacotes reside na fácil manutenibilidade, de forma que alterações feitas no layout da aplicação não alteram a modelagem de dados, e vice-versa.
-A camada Model, o ‘M’ do MVC, fica responsável por realizar a modelagem das entidades às quais o sistema deseja guardar dados. Apesar dela possuir todos os recursos relativos à a manipulação dos dados, ela não tem autonomia para executá-los.
+O padrão arquitetural MVC separa a aplicação em três camadas: Model, View e Controller. Dentro da arquitetura essas camadas são implementadas por meio de três pacotes principais, de mesmo nome. Além destes se encontram pacotes de configurações. Nesta arquitetura, tanto a modelagem de dados, a interação do usuário e o processamento de requisições é designada a cada uma das camadas MVC respectivamente. A justificativa em separar a aplicação entre estes pacotes reside na fácil manutenibilidade, de forma que alterações feitas no layout da aplicação não alteram a modelagem de dados, e vice-versa.
+A camada Model fica responsável por realizar a modelagem das entidades às quais o sistema deseja guardar dados. Apesar dela possuir todos os recursos relativos à manipulação dos dados, ela não tem autonomia para executá-los.
 A View é a camada de interação com o usuário, responsável pela representação visual da Model. O acesso a Model é realizado através da Controller.
 A Controller deve fazer a ligação entre a View e a Model, de maneira que receba as requisições do usuário e relacione a uma Model, retornando os dados à uma View. Ela deve tomar decisões de qual Model usar e que pedidos foram solicitados a ela.
 

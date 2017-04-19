@@ -2,7 +2,9 @@
 
 | Data      | Versão | Descrição     | Autor   |
 |:---------:|:------:|:-------------:|:-------:|
-| 21/03/2017 | 0.1  | Inserção do tópico Introdução  | Vinícius Carvalho |   
+|**21/03/2017**| 0.1  | Inserção do tópico Introdução  | Vinícius Carvalho |  
+|**13/04/2017**| 0.2  | Adição do processo e do gerenciamento dos requisitos | João Paulo Busche e Caio Felipe |
+|**18/04/2017**| 1.0  | Finalização do Plano de Gerenciamento de Requisitos | João Paulo Busche |
 
 -----
 
@@ -26,7 +28,7 @@ A finalidade desse plano é descrever como o projeto irá configurar documentos 
 SIGS - Sistema Inteligente de Gerenciamento de Sala  
 UnB - Universidade de Brasília.
 
-### 2. Processo de coleta e de documentação dos requisitos
+### 2. Processo de Coleta e de Documentação dos Requisitos
 ![Processo de coleta de requisitos](images/requisitos.png "Processo de coleta de requisitos")
 
 ![Processo de gerência de mudanças](images/mudancas.png "Processo de gerência de mudanças")
@@ -38,7 +40,7 @@ Os requisitos deverão ser coletados baseado no processo acima e classificados e
 * __Requisitos Funcionais e Não-Funcionais:__ São os requisitos que mapeiam as funcionalidades de um sistema, baseados nas necessidades do problema.  
 * __Casos de Uso:__ São os requisitos de níveis mais baixos de um sistema, geralmente caracterizados como as ações que um usuário terá no sistema.
 
-#### 2.1 Descrição das atividades do processo
+#### 2.1 Descrição das Atividades do Processo
 
 ##### 2.1.1 Processo "Elicitação de Requisitos"
 
@@ -64,18 +66,52 @@ Os requisitos deverão ser coletados baseado no processo acima e classificados e
 
 * __Implementar Mudança:__ Refere-se à atividade de realmente efetuar a mudança em relação a rastreabilidade dos requisitos, diagramas e referentes.
 
-### 3. Gerenciamento de priorização e configuração dos requisitos
+### 3. Gerenciamento de Priorização e Configuração dos Requisitos
 A priorização dos requisitos é efetuada a partir dos esclarecimentos prestados pelo cliente a respeito dos principais problemas encontrados, e como eles se relacionam entre si. Visto isso, a equipe é capaz de identificar quais requisitos serão priorizados em detrimento de outros.
 
 
-Os indicadores que manterão a navegabilidade e a rastreabilidade serão representados pelas letras P, que representa os problemas, N, que representa as necessidades do projeto, R, que representa os requisitos do sistema e por fim UC que representa os casos de uso do software a ser implementado. Os indicadores serão incrementais, assim possibilitando a sua rastreabilidade, por exemplo o caso de uso  possui uma ligação com o requisito R1.1.1, que possui ligação com a necessidade N1.1, que possui ligação com o problema P1.
+Os indicadores que manterão a navegabilidade e a rastreabilidade serão representados pelas letras P, que representa os problemas, N, que representa as necessidades do projeto, RF, que representa os requisitos funcionais do sistema e por fim UC que representa os casos de uso do software a ser implementado. Os indicadores serão incrementais, assim possibilitando a sua rastreabilidade, por exemplo o caso de uso  possui uma ligação com o requisito RF1.1.1, que possui ligação com a necessidade N1.1, que possui ligação com o problema P1.
 
 
-### 4. Matriz de rastreabilidade
-
-#### 4.1 Definição
-
-### 5. Descrição dos elementos da matriz
+### 4. Matriz de Rastreabilidade
+![Matriz de Rastreabilidade](https://raw.githubusercontent.com/wiki/fga-gpp-mds/2017.1-SIGS/images/Matriz-Rastreabilidade.png)
 
 
-### 6. Referências bibliográficas
+### 5. Descrição dos Elementos da Matriz
+
+#### 5.1 Problemas
+| Identificador | Nome | Descrição |
+|---|---|---|
+| P1 | Alocação de Salas Ineficiente | Este problema representa a ausência de uma alocação de salas feita de maneira eficiente onde o processo atual gera resultados considerados problemáticos tanto para os alunos, quanto para a organização como um todo. |
+#### 5.2 Necessidades
+| Identificador | Nome | Descrição |
+|---|---|---|
+| N1.1 | Controle de Responsáveis pelas Alocações | Esta necessidade representa a situação onde cada responsável por uma alocação em determinado departamento (coordenador do curso), deve ter sua jurisdição respeita, sendo o único com poder de alocar salas. |
+| N2.1 | Utilização Coerente do Espaço Alocado | Esta necessidade representa a situação gerada ao selecionar-se salas de aula incoerentes com a real necessidade, isto é, com capacidade menor ou maior do que a necessária e com equipamentos (mesas, cadeiras, projetores, etc) que não atendem corretamente aquela turma. |
+| N3.1 | Reduzir Distâncias entre Aulas para os Alunos | Esta necessidade representa um situação gerada ao alocar-se as salas de aula, onde não é considerado as distâncias das salas alocadas para um mesmo aluno, o que ocasiona um deslocamento excessivo do mesmo em um curto intervalo de tempo. |
+| N4.1 | Redução do Trabalho no Processo de Alocação | Esta necessidade representa a situação gerada durante o processo de alocação, visto que o mesmo hoje ocorre de maneira manual ou através de ferramentas que demandam um tempo e utilização maior (planilhas, etc) para realizar as operações esperadas. |
+
+#### 5.3 Requisitos
+| Identificador | Nome | Descrição |
+|---|---|---|
+| RF1.1.1 | Autenticar Usuário | O Sistema deve solicitar o usuário e autenticar a sessão do mesmo, após a aprovação. |
+| RF2.1.1 | Controlar Cadastro  | O Sistema deve autorizar o Assistente Administrativo de editar as informações dos usuários e aprovar seu cadastro. |
+| RF3.2.1 | Controlar Sala | O Sistema deve permitir o Assistente Administrativo a manter as informações das salas. |
+| RF4.2.1 | Controlar Turmas | O sistema deve permitir que os usuários possam manter as informações das turmas. |
+| RF5.3.1 | Controlar Alocações | O sistema deve permitir que os usuários possam gerenciar as alocações feitas, e que o Assistente Administrativo controle as de espaço comum. |
+| RF6.4.1 | Orientar Alocações | O sistema deve permitir que os usuários possam visualizar as alocações e geram seus respectivos relatórios. |
+
+#### 5.4 Casos de Uso
+| Identificador | Nome | Descrição |
+|---|---|---|
+| UC.1.2.1.1 | Gerenciar Usuário | Esse caso de uso permite que todos os usuários com cadastro aprovado possam editar, remover e visualizar seus dados, com exceção do assistente administrativo que pode remover e visualizar os dados de todos os usuários. |
+| UC.2.1.1.1 | Manter Sessão de Usuário | Esse caso de uso permite que todos os usuários com cadastro aprovado possam logar e deslogar do sistema. |
+| UC.3.1.1.1 | Solicitar Cadastro | Esse caso de uso permite ao usuário comum preencher dados de seu cadastro e solicitar sua aprovação. |
+| UC.4.2.1.1 | Aprovar Cadastro de Usuário | Esse caso de uso permite que o assistente administrativo possa aprovar uma solicitação de cadastro feita por um usuário comum. |
+| UC.5.3.2.1 | Administrar Salas | Esse caso de uso permite ao assistente administrativo adicionar, remover e alterar dados de uma sala. |
+| UC.6.4.2.1 | Manter Turma | Esse caso de uso permite ao coordenador e auxiliar do departamento cadastrar, editar, visualizar e remover uma turma. |
+| UC.7.5.3.1 | Manter Alocações | Esse caso de uso permite que o coordenador e o auxiliar do departamento possam alocar e realocar disciplinas em salas que são ditas do departamento, que pode ser referente ao curso no caso do coordenador.E no caso do assistente administrativo alocar e realocar disciplinas em salas de espaço comum. |
+| UC.8.6.4.1 | Visualizar Alocação | Esse caso de uso permite ao assistente administrativo, coordenador e auxiliar do departamento visualizarem as salas já alocadas à uma determinada disciplina e seus respectivos dias e horários. |
+| UC.9.5.3.1 | Solicitar Alocação em Espaço Comum | Esse caso de uso permite ao coordenador e ao auxiliar do departamento solicitarem alocação de disciplinas, onde irão pré-aloca-las a fim de serem aprovadas pelo assistente administrativo e serem organizadas e alocadas em espaço comum. |
+| UC.10.5.3.1 | Gerenciar Solicitações de Espaço Comum | Esse caso de uso permite ao assistente administrativo desalocar uma sala de uma disciplina, alocar disciplinas em salas vazias e alterar qualquer instância de alocação, após feita uma solicitação pelo coordenador ou auxiliar do departamento. |
+| UC.11.6.4.1 | Gerar Relatório | Esse caso de uso permite ao assistente administrativo, coordenador e auxiliar do departamento,gerarem relatórios referentes à alocação de sala. |
