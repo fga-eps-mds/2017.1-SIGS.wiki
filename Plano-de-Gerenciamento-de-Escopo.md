@@ -6,7 +6,7 @@
 |27/03/2017|0.2|Edição dos tópicos 4, 5|Gesiel Freitas|
 |28/03/2017|0.3|Edição dos tópicos 6, 7|Gesiel Freitas|
 |29/03/2017|1.0|Criação dos processos|Gesiel Freitas|
-|29/03/2017|1.0|Correção ortográfica e dos processos|Gesiel Freitas|     
+|29/03/2017|1.1|Correção ortográfica e dos processos|Gesiel Freitas|     
 
 ## Sumário
 
