@@ -12,7 +12,7 @@
 |**15/04/17**|  Lucas Andrade | 1.1  | Revisão Geral do documento |
 |**18/04/17**|  Lucas Andrade | 1.2  | Corrigindo de acordo com a revisão da monitoria |
 
-## Introdução
+## 1.0 Introdução
 Este documento tem como objetivo identificar os possíveis riscos do projeto, descrever e entender os mesmos, bem como apresentar estratégias que a equipe pretende usar para contornar cada um deles seguindo o processo de gerenciamento de riscos elaborado pelo time de GPP. Também estão descritos os riscos negativos e positivos para o projeto. 
 ###### *GPP: gestão de de portfólio e projetos de software*
 
