@@ -2,10 +2,10 @@
 
 |Data      |Versão|Descrição           |Autor(es)|
 |----------|------|--------------------|---------|
-|18/03/2017|0.1   |Criação do documento|Caio Felipe|
-|20/03/2017|0.2   |Correções ortográficas e adição de "Competências"|Caio Felipe|
-|05/04/2017|0.3   |Correções gerais no documento, inserção do tópico de "Acompanhamento"|Caio Felipe|
-|18/04/2017|1.0   |Revisão e Correções gerais no documento|Vinícius Carvalho|
+|**18/03/2017**|0.1   |Criação do documento|Caio Felipe|
+|**20/03/2017**|0.2   |Correções ortográficas e adição de "Competências"|Caio Felipe|
+|**05/04/2017**|0.3   |Correções gerais no documento, inserção do tópico de "Acompanhamento"|Caio Felipe|
+|**18/04/2017**|1.0   |Revisão e Correções gerais no documento|Vinícius Carvalho|
 
 ## Sumário
 
