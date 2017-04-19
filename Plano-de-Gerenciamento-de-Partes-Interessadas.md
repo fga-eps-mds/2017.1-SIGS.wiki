@@ -4,7 +4,7 @@
 |:---------:|:------:|:-------------:|:-------:|
 |18/04/2017| 1.0 | Criação do documento e desenvolvimento dos tópicos| Vinícius Carvalho |
 |19/04/2017| 1.1 | Atualização do Processo                           | Vinícius Carvalho |
-
+|19/04/2017| 1.2 | Registro de Requisitos de Comunicação das Partes Interessadas | Vinícius Carvalho |
 -----
 
 [1. Introdução](#1-introdução)   
@@ -105,28 +105,17 @@ A relação entre as partes interessadas é representada por um tabela onde o n�
 
 |        | **A**                                                                   | **B**                             | **C**                          | **D**                          | **E**                             | **F**                             | **G**                             | **H**                             |
 |--------|-------------------------------------------------------------------------|-----------------------------------|--------------------------------|--------------------------------|-----------------------------------|-----------------------------------|-----------------------------------|-----------------------------------|
-| **01** | **                                                                      | **                                | Acessa e compartilha arquivos. | Acessa e compartilha arquivos. | **                                | **                                | **                                | Possível participante da reunião. |
-| **02** | Utiliza o canal, recebe e armazena os dados resultantes da comunicação. | **                                | Acessa e compartilha arquivos. | Acessa e compartilha arquivos. | **                                | **                                | **                                | Possível participante da reunião. |
-| **03** | **                                                                      | **                                | **                             | **                             | **                                | **                                | **                                | **                                |
-| **04** | Utiliza o canal, recebe e armazena os dados resultantes da comunicação. | Possível participante da reunião. | Acessa e compartilha arquivos. | Acessa e compartilha arquivos. | Possível participante da reunião. | Possível participante da reunião. | **                                | Possível participante da reunião. |
-| **05** | Utiliza o canal, recebe e armazena os dados resultantes da comunicação. | Possível participante da reunião. | Acessa e compartilha arquivos. | Acessa e compartilha arquivos. | **                                | Possível participante da reunião. | Possível participante da reunião. | Possível participante da reunião. |
-| **06** | Utiliza o canal, recebe e armazena os dados resultantes da comunicação. | Possível participante da reunião. | Acessa e compartilha arquivos. | Acessa e compartilha arquivos. | Possível participante da reunião. | Possível participante da reunião. | **                                | Possível participante da reunião. |
-| **07** | Utiliza o canal, recebe e armazena os dados resultantes da comunicação. | Possível participante da reunião. | Acessa e compartilha arquivos. | Acessa e compartilha arquivos. | Possível participante da reunião. | Possível participante da reunião. | **                                | Possível participante da reunião. |
-| **08** | Utiliza o canal, recebe e armazena os dados resultantes da comunicação. | Possível participante da reunião. | Acessa e compartilha arquivos. | Acessa e compartilha arquivos. | Possível participante da reunião. | Possível participante da reunião. | **                                | Possível participante da reunião. |
-| **09** | Utiliza o canal, recebe e armazena os dados resultantes da comunicação. | Possível participante da reunião. | Acessa e compartilha arquivos. | Acessa e compartilha arquivos. | Possível participante da reunião. | Possível participante da reunião. | **                                | Possível participante da reunião. |
-| **10** | Utiliza o canal, recebe e armazena os dados resultantes da comunicação. | Possível participante da reunião. | Acessa e compartilha arquivos. | Acessa e compartilha arquivos. | **                                | Possível participante da reunião. | Possível participante da reunião. | Possível participante da reunião. |
-| **11** | Utiliza o canal, recebe e armazena os dados resultantes da comunicação. | Possível participante da reunião. | Acessa e compartilha arquivos. | Acessa e compartilha arquivos. | **                                | Possível participante da reunião. | Possível participante da reunião. | Possível participante da reunião. |
-| **12** | Utiliza o canal, recebe e armazena os dados resultantes da comunicação. | Possível participante da reunião. | Acessa e compartilha arquivos. | Acessa e compartilha arquivos. | **                                | Possível participante da reunião. | Possível participante da reunião. | Possível participante da reunião. |
-| **13** | Utiliza o canal, recebe e armazena os dados resultantes da comunicação. | Possível participante da reunião. | Acessa e compartilha arquivos. | Acessa e compartilha arquivos. | **                                | Possível participante da reunião. | Possível participante da reunião. | Possível participante da reunião. |
-| **14** | Utiliza o canal, recebe e armazena os dados resultantes da comunicação. | Possível participante da reunião. | Acessa e compartilha arquivos. | Acessa e compartilha arquivos. | **                                | Possível participante da reunião. | Possível participante da reunião. | Possível participante da reunião. |
-| **15** | Utiliza o canal, recebe e armazena os dados resultantes da comunicação. | Possível participante da reunião. | Acessa e compartilha arquivos. | Acessa e compartilha arquivos. | **                                | Possível participante da reunião. | Possível participante da reunião. | Possível participante da reunião. |
-| **16** | **                                                                      | **                                | Acessa os arquivos.            | Acessa os arquivos.            | **                                | **                                | **                                | **                                |
+| **01** | Utiliza o canal para solucionar dúvidas pontuais e de seu conhecimento | **    | Acessa e compartilha arquivos. | Acessa e compartilha arquivos. | **        | **        | **       | Possível participante da reunião. |
+| **02** | Utiliza o canal, recebe e registra atividades e dúvidas apresentadas pela equipe. | Ocasionalmente, para apresentação de soluções e dúvidas.  | Acessa e compartilha arquivos. | Acessa e compartilha arquivos. | **                                | **   | **    | ** |
+| **03** | Utiliza o canal, recebe e registra atividades e dúvidas apresentadas pela equipe. | Ocasionalmente, para apresentação de soluções e dúvidas.  | Acessa e compartilha arquivos. | Acessa e compartilha arquivos. | **                                | **   | **    | ** |
+| **04 a 16** | Utiliza o canal, recebe e armazena os dados resultantes da comunicação. | Possível participante da reunião. | Acessa e compartilha arquivos. | Acessa e compartilha arquivos. | Possível participante da reunião. | Possível participante da reunião. | Possível participante da reunião. | Possível participante da reunião. |
+| **17** | **                                                                      | **                                | Acessa os arquivos.            | Acessa os arquivos.            | **                                | **                                | **                                | **                                |
 
 ### 5. Processos de Gerenciamento das Partes Interessadas
 
 O processo de gerenciamento das partes interessadas está representado abaixo:
 
-![Processo](https://raw.githubusercontent.com/wiki/fga-gpp-mds/2017.1-SIGS/imagens/processoPartesInteressadas.png)
+![Processo](https://raw.githubusercontent.com/wiki/fga-gpp-mds/2017.1-SIGS/images/processoPartesInteressadas.png)
 
 Descrição das atividades do processo:
 
