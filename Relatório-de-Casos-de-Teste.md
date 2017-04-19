@@ -1,7 +1,7 @@
-[RCT1 - Gerenciar Usuário](Especificação-dos-casos-de-uso-uc01)
+[RCT1 - Gerenciar Usuário](RCT1_Gerenciar Usuário)
 
-[RCT2 - Manter Sessão](RCT_ManterSessão)
+[RCT2 - Manter Sessão](RCT2_ManterSessão)
 
-[RCT3 - Solicitar Cadastro](RCT_SolicitarCadastro)
+[RCT3 - Solicitar Cadastro](RCT3_SolicitarCadastro)
 
-[RCT4 - Aprovar cadastro](Especificação-dos-casos-de-uso-uc04)
+[RCT4 - Aprovar cadastro](RCT4_Aprovar cadastro)
