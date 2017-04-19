@@ -5,6 +5,7 @@
 |:----------:|:------:|:-------------------------------------------------------------------------------------:|:-------------:|
 | 06/04/2017 | 0.1    | Introdução, Funcionalidade, Usabilidade, Confiabilidade, Desempenho e Suportabilidade | Ateldy Brasil |
 | 08/04/2017 | 1.0    | Restrições de Design, Padrões Aplicáveis                                              | Ateldy Brasil |
+| 19/04/2017 | 1.1    | Refatoração e Requisitos de Licenciamento                                             | Ateldy Brasil |
 -----
 
 [1. Introdução](#1-introdução)  
@@ -14,7 +15,7 @@
 [5. Desempenho](#5-desempenho)   
 [6. Suportabilidade](#6-suportabilidade)  
 [7. Restrições de Design](#7-restrições-de-design)  
-[8. Padrões Aplicáveis](#8-padrões-aplicáveis)
+[8. Requisitos de Licenciamento](#8-requisitos-de-licenciamento)
 
 -----
 ## 1. Introdução
@@ -64,8 +65,8 @@ O usuário será capaz de usar o sistema através de navegadores como Google Chr
 ### 7.1 Responsividade
 O sistema deve se ajustar de forma responsiva, ou seja, ajustando todo o conteúdo da tela à plataforma que o usuário estiver utilizando.
 
-## 8. Padrões Aplicáveis
-Padrão de arquitetura MVC, utilizando Framework Ruby on Rails, que fornece todas as ferramentas necessárias à produção do SIGS.
+## 8. Requisitos de Licenciamento
+É utilizado a [Licença MIT](http://www.jclark.com/xml/copying.txt) para o licenciamento do Software. É uma licença permissiva que possibilita a reutilização de software licenciado em programas livres ou proprietários.
 
 
 
