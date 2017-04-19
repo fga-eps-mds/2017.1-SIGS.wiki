@@ -11,9 +11,8 @@
 [2. Registro das Partes Interessadas](#2-registro-das-partes-interessadas)    
 [3. Análise e Avaliação das Partes Interessadas](#3-análise-e-avaliação-das-partes-interessadas)      
 [4. Requisitos de comunicação das Partes Interessadas](#4-requisitos-de-comunicação-das-partes-interessadas)   
-[5. Inter-relações e Hierarquia entre Partes Interessadas](#5-inter-relações-e-hierarquia-entre-partes-interessadas)   
-[6. Processo de Gerenciamento das Partes Interessadas](#6-processo-de-gerenciamento-das-partes-interessadas)   
-[7. Referências Bibliográficas](#7-referências-bibliográficas)   
+[5. Processo de Gerenciamento das Partes Interessadas](#5-processos-de-gerenciamento-das-partes-interessadas)   
+[6. Referências Bibliográficas](#6-referências-bibliográficas)   
 
 -----
 
