@@ -50,6 +50,24 @@ O referido sistema fará uso do modelo arquitetural MVC. Nele a arquitetura é d
 
 ![MVC Ruby on Rails](https://raw.githubusercontent.com/wiki/fga-gpp-mds/2017.1-SIGS/images/mvc_ruby_on_rails_flowchart.jpg)
 
+## 3.Metas e Restrições da Arquitetura
+
+### Suportabilidade
+
+* O software será suportado pelos principais navegadores web, tais como Mozilla Firefox, Google Chrome,Opera e Microsoft Edge, nas suas versões devidamente atualizadas.  (verificar necessidade de tantos navegadores)
+
+### Usabilidade
+
+* A usabilidade simples e intuitiva do software será garantida por meio de testes feitos utilizando  protótipos de alta e baixa fidelidade.
+
+### Ferramentas de Desenvolvimento
+
+* A linguagem utilizada na aplicação é o Ruby (versão 2.3.1) com a utilização do framework Rails (versão  5.0.2). 
+
+### Confiabilidade
+
+* A confiabilidade é assegurada pela cobertura de teste, mínima, de 90%.
+
 
 ## 4. Visão de Casos de Uso
 
@@ -89,10 +107,6 @@ Esse caso de uso permite que todos os usuários com cadastro aprovado possam log
 
 Esse caso de uso permite ao usuário comum preencher dados de seu cadastro e  solicitar sua aprovação.
 
-<b>UC03 - Visualizar alocação:</b>
-
-Esse caso de uso permite ao assistente administrativo, coordenador e auxiliar do departamento visualizarem as salas já alocadas à uma determinada disciplina e seus respectivos dias e horários.
-
 <b>UC04 - Aprovar cadastro de usuário:</b>
 
 Esse caso de uso permite que o assistente administrativo possa aprovar uma solicitação de cadastro feita por um usuário comum.
@@ -104,9 +118,13 @@ Esse caso de uso permite ao assistente administrativo adicionar, remover e alter
 <b>UC06 - Manter turma:</b>
 Esse caso de uso permite ao coordenador e auxiliar do departamento cadastrar, editar, visualizar e remover uma turma.
 
-<b>UC08 - Manter alocações:</b>
+<b>UC07 - Manter alocações:</b>
 
 Esse caso de uso permite que o coordenador e o auxiliar do departamento possam alocar e realocar disciplinas em salas que são ditas do departamento, que pode ser referente ao curso no caso do coordenador.E no caso do assistente administrativo alocar e realocar disciplinas em salas de espaço comum.
+
+<b>UC08 - Visualizar alocação:</b>
+
+Esse caso de uso permite ao assistente administrativo, coordenador e auxiliar do departamento visualizarem as salas já alocadas à uma determinada disciplina e seus respectivos dias e horários.
 
 <b>UC09 - Solicitar alocação em espaço comum:</b>
 
