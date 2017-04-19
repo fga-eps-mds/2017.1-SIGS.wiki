@@ -66,3 +66,5 @@ De acordo com a ferramenta, não foram identificados warnings de segurança nas 
 - Diversas "smells" foram identificadas pela ferramenta Rubycritic, de forma a fazer apontas em relação ao código. Vamos considerar alguns desses apontamentos dentro dos arquivos que estamos monitorando, desde que eles indiquem mudanças que realmente afetarem a qualidade do projeto em relação a manutenibilidade.
 
 ## 4. Considerações Finais
+
+De acordo com as métricas coletadas e as análises feitas, a decisão será de definir diversas atividades de refatoração, bem como treinamentos para auxiliar a equipe a não cometer os mesmo erros, de forma a melhorar ao máximo a manutenibilidade do projeto no começo da troca de metodologia.
