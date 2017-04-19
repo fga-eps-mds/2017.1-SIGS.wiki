@@ -362,27 +362,14 @@ O SIGS - Sistema Inteligente de Gestão de Salas irá sistematizar o processo de
 | Intermediária | Requisito importante, mas não é fundamental para o funcionamento do sistema. |
 | Baixa | Requisito não fundamental e pouco usado no sistema. |
 
-| Código | Requisito Funcional | Depende | Prioridade |
-|:------:| ------------------- |:-------:| --------- |
-| RF01 | O sistema deve permitir o usuário comum solicitar cadastro. |  | Alta |
-| RF02 | O sistema deve permitir o usuário logar-se, com diferentes perfis e permissões. | RF01 | Alta |
-| RF03 | O sistema deve permitir o usuário alterar seus dados da conta. | RF02 | Média |
-| RF04 | O sistema deve permitir o usuário remover sua conta. | RF02 | Alta |
-| RF05 | O sistema deve permitir o usuário visualizar seus dados da conta. | RF02 | Baixa |
-| RF06 | O sistema deve permitir o Assistente Administrativo aprovar ou recusar o cadastro de um usuário comum. | RF02 | Alta |
-| RF07 | O sistema deve permitir o Assistente Administrativo adicionar, remover e alterar dados de uma sala. | RF02 | Alta |
-| RF08 | O sistema deve permitir o usuário visualizar a disponibilidade das salas. | RF07 | Alta |
-| RF09 | O sistema deve permitir aos usuários Assistente Administrativo, Auxiliar do Departamento e Coordenador fornecer informações sobre os recursos e condições de uma sala. | RF07 | Baixa |
-| RF10 | O sistema deve indicar as salas na área comum mais próximas ao departamento do curso. | RF07 | Média |
-| RF11 | O sistema deve permitir aos usuários Coordenador e Auxiliar do Departamento criar, editar, visualizar e remover turmas. | RF02 | Alta |
-| RF12 | O sistema deve permitir aos usuários Coordenador e Auxiliar do Departamento alocar uma sala pertencente aos seus respectivos departamentos para uma turma. | RF11 | Alta |
-| RF13 | O sistema deve permitir aos usuários Coordenador e Auxiliar do Departamento adicionar mais de um curso associado a uma turma. | RF11 | Média |
-| RF14 | O sistema deve permitir aos usuários Coordenador e Auxiliar do Departamento realocar uma sala no espaço do próprio curso. | RF12 | Alta |
-| RF15 | O sistema deve permitir aos usuários Coordenador e Auxiliar do Departamento solicitar a alocação de sala em um espaço comum da Faculdade. | RF11 | Alta |
-| RF16 | O sistema deve permitir ao usuário Assistente Administrativo alocar uma sala no espaço comum da Faculdade. | RF11 | Alta |
-| RF17 | O sistema deve permitir ao Assistente Administrativo confirmar ou recusar a solicitação de alocação de sala do espaço comum da Universidade. | RF15 | Alta |
-| RF18 | O sistema deve permitir ao usuário Assistente Administrativo realocar uma sala no espaço comum. | RF16 | Alta |
-| RF19 | O sistema deve notificar os usuários Coordenador e Auxiliar do Departamento quanto ao resultado de uma solicitação de sala no espaço comum. | RF17 | Baixa |
+| Identificador | Nome | Descrição | Prioridade |
+|---|---|---|---|
+| RF1 | Autenticar Usuário | O Sistema deve solicitar o usuário e autenticar a sessão do mesmo, após a aprovação. | Alta |
+| RF2 | Controlar Cadastro  | O Sistema deve autorizar o Assistente Administrativo de editar as informações dos usuários e aprovar seu cadastro. | Intermediária |
+| RF3 | Controlar Sala | O Sistema deve permitir o Assistente Administrativo a manter as informações das salas. | Intermedária |
+| RF4 | Controlar Turmas | O sistema deve permitir que os usuários possam manter as informações das turmas. | Alta |
+| RF5 | Controlar Alocações | O sistema deve permitir que os usuários possam gerenciar as alocações feitas, e que o Assistente Administrativo controle as de espaço comum. |Alta|
+| RF6 | Orientar Alocações | O sistema deve permitir que os usuários possam visualizar as alocações e geram seus respectivos relatórios. | Baixa|
 
 ## 6. Restrições
 
