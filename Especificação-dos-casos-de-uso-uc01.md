@@ -1,4 +1,4 @@
-# UC01 - Alterar, Visualizar e Excluir Usuário
+# UC01 - Gerenciar Usuário
 
 ### Histórico da Revisão
 
@@ -11,8 +11,8 @@
 | 30/03/2017 | 1.0    | Revisão                                         | Ateldy Brasil                  |
 | 01/04/2017 | 1.1    | Fluxo principal cadastro                        | Carlos Aragon                  |
 | 01/04/2017 | 1.2    | Alteração das funcionalidades do caso de uso    | Carlos Aragon                  |
-| 08/04/2017 | 1.3    | Refatoração do documento    | Daniel Marques                  |
-| 15/04/2017 | 1.4    | Revisão    | Carlos Aragon                  |
+| 08/04/2017 | 1.3    | Refatoração do documento                        | Daniel Marques                  |
+| 15/04/2017 | 1.4    | Revisão                                         | Carlos Aragon                  |
 
 
 ## Descrição:
@@ -31,7 +31,7 @@ Realizar as funções de gerenciamento de conta do usuário, sendo elas alteraç
 
 
 ## Precondição:
-Para realizar as operações de gerenciamento de conta é necessário estar cadastrado e logado no banco de dados do sistema.
+Para realizar as operações de gerenciamento de conta é necessário estar cadastrado no banco de dados do sistema.
 
 ## Pós-Condição:
 
@@ -44,13 +44,13 @@ Para realizar as operações de gerenciamento de conta é necessário estar cada
 ### Alteração:
 |      Campo      |             Formato             | Obrigatoriedade |
 |:---------------:|:-------------------------------:|:---------------:|
-| Nome completo   | String (de 7 a 100 caracteres)         | Sim             |
+| Nome completo   | String (de 7 a 100 caracteres)  | Sim             |
 | Email           | String (50 caracteres)          | Sim             |
 | Senha           | Password (de 6 a 20 caracteres) | Sim             |
 | Confirmar Senha | Password (de 6 a 20 caracteres) | Sim             |
 
 * [RN01] O campo Nome Completo deve ter somente letras.
-* [RN02] O e-mail deve ser preenchido somente a parte antes do “@unb.br”.
+* [RN02] O e-mail deve ser preenchido somente a parte antes do domínio “@unb.br”.
 
 
 ### Exclusão:
@@ -59,7 +59,7 @@ Para realizar as operações de gerenciamento de conta é necessário estar cada
 | Nome completo | String (100 caracteres)         | Sim             |
 | Senha         | Password (de 6 a 20 caracteres) | Sim             |
 
-* [RN03] O usuário só poderá excluir o seu perfil se existir pelo menos um usuário, além dele mesmo, que possua um cadastro com as mesmas permissões .
+* [RN03] O usuário só poderá excluir o seu perfil se existir pelo menos um usuário, além dele mesmo, que possua um cadastro com as mesmas permissões.
 
 ## Fluxo Principal:
 

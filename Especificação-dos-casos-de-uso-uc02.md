@@ -9,15 +9,15 @@
 | 27/03/2017 | 0.3    | Requisitos Especiais e Condições Prévias   | Rodrigo Dadamos |
 | 27/03/2017 | 0.4    | Condições Posteriores e Pontos de Extensão | Rodrigo Dadamos |
 | 30/03/2017 | 1.0    | Revisão                                    | Ateldy Brasil   |
-| 08/04/2017 | 1.1 | Revisão | Rodrigo Dadamos |
-| 08/04/2017 | 1.2 | Revisão Markdown | Rodrigo Dadamos |
-| 14/04/2017 | 1.3 | Desmembramento dos Fluxos | Rodrigo Dadamos |
-| 16/04/2017 | 1.4 | Fluxos de Exceção | Iasmin Mendes |
+| 08/04/2017 | 1.1    | Revisão                                    | Rodrigo Dadamos |
+| 08/04/2017 | 1.2    | Revisão Markdown                           | Rodrigo Dadamos |
+| 14/04/2017 | 1.3    | Desmembramento dos Fluxos                  | Rodrigo Dadamos |
+| 16/04/2017 | 1.4    | Fluxos de Exceção                          | Iasmin Mendes |
 
 ## Descrição:
-Essa especificação de caso de uso trata sobre a ação de logar em uma sessão no sistema. Para utilizar o sistema os usuários deverão efetuar o login no mesmo, ou seja, os usuários devem se identificar com o seu nome de usuário e senha previamente cadastrados. Dessa forma o sistema valida a autenticação do usuário.
+<p align='justify'>Essa especificação de caso de uso trata sobre a ação de logar em uma sessão no sistema. Para utilizar o sistema os usuários deverão efetuar o login no mesmo, ou seja, os usuários devem se identificar com o seu nome de usuário e senha previamente cadastrados. Dessa forma o sistema valida a autenticação do usuário.</p>
 
-Os usuários, previamente cadastrados, devem acessar o sistema pelo endereço eletrônico (url) em um navegador de um computador com acesso à internet. Então os usuários devem identificar a área de login no sistema e preencher os campos nome de usuário e senha corretamente para que possam logar no sistema. Após ocorrer a verificação pelo sistema dos dados informados pelo usuário e, estando correta as informações, o usuário é logado no sistema sendo encaminhado para a tela principal do mesmo onde uma mensagem de boas-vindas é exibida. É possível também acessar a área restrita de visualização de salas.
+<p align='justify'>Os usuários, previamente cadastrados, devem acessar o sistema pelo endereço eletrônico (url) em um navegador de um computador com acesso à internet. Então os usuários devem identificar a área de login no sistema e preencher os campos nome de usuário e senha corretamente para que possam logar no sistema. Após ocorrer a verificação pelo sistema dos dados informados pelo usuário e, estando correta as informações, o usuário é logado no sistema sendo encaminhado para a tela principal do mesmo onde uma mensagem de boas-vindas é exibida. É possível também acessar a área restrita de visualização de salas.</p>
 
 ## Atores:
 
@@ -30,7 +30,7 @@ Os usuários, previamente cadastrados, devem acessar o sistema pelo endereço el
 Acessar o sistema por um navegador web de um computador com acesso a internet. Para se logar o usuário deverá estar cadastrado no sistema.
 
 ## Pós-Condição:
-Após o usuário informar o Nome de Usuário e Senha corretamente e clicar em enviar, o sistema define o estado do usuário em questão como logado, o que permite o usuário acessar as funcionalidades do sistema, e o redireciona para a tela principal do sistema emitindo uma mensagem de boas-vindas.
+O sistema define o estado do usuário como logado e o redireciona para a tela principal do sistema emitindo uma mensagem de boas-vindas.
 
 ## Regra de Negócio (Campos e Validação):
 

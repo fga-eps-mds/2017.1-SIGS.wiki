@@ -6,7 +6,7 @@
 |:----------:|:------:|:-----------------------------------------------:|:------------------------------:|
 | 01/04/2017 | 1.0    | Descrição, Atores, Pré-Condição e Pós-Condição. | Carlos Aragon                 |
 | 09/04/2017 | 1.1    | Correção dos atores, fluxo principal, fluxos alternativos, mensagens e regra de negócio. | Daniel Marques                 |
-| 15/04/2017 | 1.2    | Revisão. | Carlos Aragon                 |
+| 15/04/2017 | 1.2    | Revisão.                                         | Carlos Aragon                 |
 
 ## Descrição:
 Realizar a solicitação do cadastro de um usuário no sistema.
@@ -27,7 +27,7 @@ Após o usuário enviar o formulário de cadastro, é necessário ter a aprovaç
 | Nome completo   | String (de 3 a 100 caracteres)         | Sim             | Não                                          |
 | CPF             | String (exatamente 11 caracteres)          | Sim             | 000.000.000-00                               |
 | Email           | String (de 3 a 50 caracteres)          | Sim             | Não                                          |
-| Tipo de Conta   | Campo de Droplist               | Sim             | Coordenador, Auxiliar de Departamento e Assistente Administrativo |
+| Tipo de Usuário | Campo de Droplist               | Sim             | Coordenador, Auxiliar de Departamento e Assistente Administrativo |
 | Matrícula       | Integer (exatamente 9 caracteres) | Sim | 000000000 |
 | Curso           | Campo de Droplist               | Coordenador     | Todos os cursos                              |
 | Departamento           | Campo de Droplist               | Auxiliar de Departamento     | Todos os departamentos   |
