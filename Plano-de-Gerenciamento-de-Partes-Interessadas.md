@@ -2,9 +2,9 @@
 
 | Data      | Versão | Descrição     | Autor   |
 |:---------:|:------:|:-------------:|:-------:|
-|18/04/2017| 1.0 | Criação do documento e desenvolvimento dos tópicos| Vinícius Carvalho |
-|19/04/2017| 1.1 | Atualização do Processo                           | Vinícius Carvalho |
-|19/04/2017| 1.2 | Registro de Requisitos de Comunicação das Partes Interessadas | Vinícius Carvalho |
+|**18/04/2017**| 1.0 | Criação do documento e desenvolvimento dos tópicos| Vinícius Carvalho |
+|**19/04/2017**| 1.1 | Atualização do Processo                           | Vinícius Carvalho |
+|**19/04/2017**| 1.2 | Registro de Requisitos de Comunicação das Partes Interessadas | Vinícius Carvalho |
 -----
 
 [1. Introdução](#1-introdução)   
