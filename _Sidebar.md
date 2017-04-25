@@ -45,5 +45,5 @@
 
 #### Encerramento _Release_ 1
 * [_Postmordem_](https://github.com/fga-gpp-mds/2017.1-SIGS/wiki/Postmortem)
-* [[Release Notes]]
+* [Release Notes](https://github.com/fga-gpp-mds/2017.1-SIGS/releases)
 * [Slide da Apresentação](apresentacao.pdf)
