@@ -1,6 +1,7 @@
 | Data       | Responsável          |Versão   | Mudança realizada                            |  
 |------------|----------------------|---|--------------------------------------------------- |
 |**24/04/17**| Vinícius Carvalho    | 0.1  | Criação do Planejamento e descrição dos papéis  |
+|**25/04/17**| Vinícius Pinheiro    | 0.2  | Adicionando o Quadro de conhecimentos inicial   |
 
 ## 1. Planejamento da Release
 
@@ -25,5 +26,7 @@ Os papéis utilizados serão:
 ## 4. Conhecimento
 
 ### 4.1. Quadro de conhecimento inicial
+![logo](images/conhecimento_R1.png)
+[Clique aqui para visualizar maior](images/conhecimento_R1.png)
 
 ### 4.2. Quadro de conhecimento final
