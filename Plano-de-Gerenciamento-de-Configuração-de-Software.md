@@ -7,6 +7,7 @@
 |**18/03/17**|  Vinícius Carvalho   | 0.3  | Inserção do tópico "Ambiente"                   |
 |**25/03/17**|  Lucas Andrade       | 1.0  | Finalização do Plano de GCS                     |
 |**09/04/17**|  Vinicius Pinheiro   | 1.1  | Revisão geral                                   |
+|**27/04/17**|  Vinícius Carvalho e Rodrigo Dadamos | 1.2  | Inserção de como realizar commit com mais de um colaborador|
 
 ## 1 Introdução
 O Plano de Gerência de Configuração do SIGS (Sistema Inteligente de Gestão de Salas) apresenta todas as tarefas do Gerenciamento de configuração e mudanças no projeto, para garantir a sua integridade e manter o domínio das mudanças ocorridas durante o desenvolvimento. Neste documento detalha-se toda a infraestrutura utilizada nesse projeto. São definidos itens como: uma padronização para os documentos, uma ferramenta de controle da instalação da aplicação, preparo do ambiente de desenvolvimento de forma otimizada, integração ferramenta de controle de testes e por fim relatar os resultados da implantação da gerência de configuração de software. Para isso, devem ser seguidas diretrizes apresentadas em tópicos pelo plano de gerência.
@@ -70,11 +71,28 @@ A _issue_ deve ser ligada a sua _milestone_. O uso da _milestone_ é para agrupa
 
 ## 4. Commits
 
-### 4.1 Casos de uso
+### 4.1 Comentário do _commit_
 Os nomes dos commits devem ser relevantes ao conteúdo inserido ou retirado do repositório. Devem ser inscritos em língua Inglesa e conteúdo significativo, suficiente para identificação do que e onde houve alteração de código.
 > Exemplo: ` git commit -m "Added first list of mailing lists in manage subscriptions"`
 
-### 4.2 Solicitação de Mudanças
+### 4.2 Política de Commits
+Quando houver pareamento em um _commit_ deve-se usar:
+> Exemplo: ` git commit --author user_name`
+
+Em que o *user_name* é o nome do usuário com o qual está pareando.
+> Exemplo: ` git commit --author vinisilvacar`
+
+O commit deverá estar associado diretamente a um membro da equipe. No caso de pareamento, o commit deve possuir a assinatura de ambos. O _commit_ deverá ter uma descrição para indicar o que foi solucionado.
+
+Outra forma de editar um _commit_ seria o uso do comando:
+> Exemplo: ` git commit -s`
+
+Este comando abrirá o editor de texto e deverá seguir o seguinte padrão:
+O título para o commit, o nome da tarefa em desenvolvimento, uma breve descrição para o que foi feito naquele commit e o `Signed-off-by: "Nome do Usuario" example@email.com` mesmo se o commit foi dado apenas por uma pessoa. Ao fazer pareamento ou dojo deve haver o Signed-off-by com todos os contribuidores.
+
+![Editor de Texto com comando -s](https://raw.githubusercontent.com/wiki/fga-gpp-mds/2017.1-SIGS/images/comandoGitCommitS.png)
+
+### 4.3 Solicitação de Mudanças
 Deve seguir o tópico 4.1 e no conteúdo do _commit_ e deve haver o código da _issue_ gerado pelo Github.
 > Exemplo: ` git commit -m "issue #X Added first list of mailing lists in manage subscriptions"`
 
