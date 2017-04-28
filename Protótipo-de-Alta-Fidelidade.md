@@ -8,7 +8,7 @@
 |**14/04/17**|  Iasmin Mendes e Rodrigo Dadamos     | 2.0  | Reestilização do Protótipo |
 
 
-[Protótio de Alta Fidelidade - Verão 1.0](Protótipo-de-Alta-Fidelidade-Primeira-Versão)
+[Protótio de Alta Fidelidade - Versão 1.0](Protótipo-de-Alta-Fidelidade-Primeira-Versão)
 
 ------
 

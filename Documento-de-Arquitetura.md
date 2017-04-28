@@ -15,6 +15,7 @@
 |**04/04/17**| Bruno Matias Casas |1.0| Refatoração - Descrição dos Casos de Uso |
 |**08/04/17**| Bruno Matias Casas |1.1| Refatoração - Diagrama e Descrição dos Casos de Uso |
 |**15/04/17**| Bruno Matias Casas |1.2| Refatoração - Introdução, Atores, Diagrama e Descrição dos Casos de Uso |
+|**28/04/17**| Rodrigo Dadamos e Vinícius Carvalho |1.3| Atualização - Diagrama de Caso de Uso |
 -----
 
 [1. Introdução](#1-introdução)<br>
@@ -91,7 +92,7 @@ O Auxiliar do departamento pode fazer tudo que um coordenador faz no sistema.Com
 
 ### 4.2   Diagrama de caso de uso
 
-![UFSCar_SAS](https://raw.githubusercontent.com/wiki/fga-gpp-mds/2017.1-SIGS/images/UseCase_Diagrams/UseCase_Diagram18.0.png)
+![UFSCar_SAS](https://raw.githubusercontent.com/wiki/fga-gpp-mds/2017.1-SIGS/images/UseCase_Diagrams/UseCase_Diagram19.0.png)
 
 ### 4.3  Descrição dos Casos de Uso
 
