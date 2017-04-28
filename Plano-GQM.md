@@ -58,7 +58,7 @@ durante o processo e a revisão do plano GQM representando uma visão simplifica
 
 |Métrica|M.1.1.2 - Complexidade ciclomática (Flog)|
 |---|---|
-|**Objetivo da Medição**|Garantir a manutenibilidade do código, garantindo que o cliente será capaz de evoluir o código.|
+|**Objetivo da Medição**|Verificar a quantidade de caminhos de execução independentes.|
 |**Descrição**|Complexidade ciclomática é o número de caminhos independentes dentro do grafo de nós dentro do sistema. Cada nó é um bloco de código sequencial do sistema.<br/>De forma resumida e sucinta, complexidade ciclomática equivale ao número de desvios (ou estruturas condicionais) mais 1. Como a coleta consiste em contar o número de condicionais, a métrica também é chamada de complexidade condicional. Ela indica o número de testes que o fragmento de software precisa ter para cobrir todos caminhos linearmente independentes de execução.|
 |**Fórmula**|V(G) = e - n + p<br/>Onde V(G) é a complexidade ciclomática, n = vértice, e = aresta, p = componentes conectados<br/> A média é feita, M(V(G)), dando a complexidade ciclomática média.|
 |**Escala da Medição**|Racional|
