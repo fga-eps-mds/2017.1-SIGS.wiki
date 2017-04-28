@@ -95,3 +95,13 @@
 
 ![MVC Ruby on Rails](https://raw.githubusercontent.com/wiki/fga-gpp-mds/Grupo---7-GPP-MDS/images/UseCase_Diagrams/UseCase_Diagram17.0.png)
 [Ampliar Imagem](https://raw.githubusercontent.com/wiki/fga-gpp-mds/2017.1-SIGS/images/UseCase_Diagram17.0.png)
+
+## Diagrama de Casos de Usos - Versão 17.0
+
+![MVC Ruby on Rails](https://raw.githubusercontent.com/wiki/fga-gpp-mds/Grupo---7-GPP-MDS/images/UseCase_Diagrams/UseCase_Diagram18.0.png)
+[Ampliar Imagem](https://raw.githubusercontent.com/wiki/fga-gpp-mds/2017.1-SIGS/images/UseCase_Diagram18.0.png)
+
+## Diagrama de Casos de Usos - Versão 18.0
+
+![MVC Ruby on Rails](https://raw.githubusercontent.com/wiki/fga-gpp-mds/Grupo---7-GPP-MDS/images/UseCase_Diagrams/UseCase_Diagram18.0.png)
+[Ampliar Imagem](https://raw.githubusercontent.com/wiki/fga-gpp-mds/2017.1-SIGS/images/UseCase_Diagram18.0.png)
