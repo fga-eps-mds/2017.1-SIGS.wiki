@@ -70,12 +70,12 @@ O custo do computador de trabalho foi estimado em R$ 2.000,00 para cada integran
 | Plano                                     | Descrição |
 |-------------------------------------------|------------|
 | [Gerenciamento de Escopo](https://github.com/fga-gpp-mds/2017.1-SIGS/wiki/Plano-de-Gerenciamento-de-Escopo)                   | Estabelecer como o escopo do projeto pode ser controlado e validado. |
-| [Plano de Gerenciamento de Comunicação](https://github.com/fga-gpp-mds/2017.1-SIGS/wiki/Plano-de-Gerenciamento-de-Comunica%C3%A7%C3%A3o)              | Define como a comunicação do grupo irá ocorrer. Define ferramentas e finalidade de cada uma. |
-| Gerenciamento de Tempo                    | Estabelecer um processo de gerência de tempo do projeto. |
-| [Plano de Gerenciamento de Aquisições](https://github.com/fga-gpp-mds/2017.1-SIGS/wiki/Plano-de-Gerenciamento-de-Aquisi%C3%A7%C3%B5es)               | Estabelecer um processo de como as aquisições durante o projeto deverão ocorrer. |
+| [Gerenciamento de Comunicação](https://github.com/fga-gpp-mds/2017.1-SIGS/wiki/Plano-de-Gerenciamento-de-Comunica%C3%A7%C3%A3o)              | Define como a comunicação do grupo irá ocorrer. Define ferramentas e finalidade de cada uma. |
+| [Gerenciamento de Cronograma](https://github.com/fga-gpp-mds/2017.1-SIGS/wiki/Plano-de-Gerenciamento-de-Cronograma)                    | Estabelecer um processo de gerência de tempo do projeto. |
+| [Gerenciamento de Aquisições](https://github.com/fga-gpp-mds/2017.1-SIGS/wiki/Plano-de-Gerenciamento-de-Aquisi%C3%A7%C3%B5es)               | Estabelecer um processo de como as aquisições durante o projeto deverão ocorrer. |
 | [Gerenciamento de Custos](https://github.com/fga-gpp-mds/2017.1-SIGS/wiki/Plano-de-Gerenciamento-de-Custo)                   | Estabelecer um processo para definir como a gestão dos custos será executada. |
-| [Plano de Gerenciamento de Recursos Humanos](https://github.com/fga-gpp-mds/2017.1-SIGS/wiki/Plano-de-Gerenciamento-de-Recursos-Humanos)         | Estabelecer um panorama da equipe que trabalhará sob o projeto. |
-| Gerenciamento de Riscos                   | Estabelecer o procedimento que deve ser adotado para gestão, prevenção e mitigação dos riscos. |
+| [Gerenciamento de Recursos Humanos](https://github.com/fga-gpp-mds/2017.1-SIGS/wiki/Plano-de-Gerenciamento-de-Recursos-Humanos)         | Estabelecer um panorama da equipe que trabalhará sob o projeto. |
+| [Gerenciamento de Riscos](https://github.com/fga-gpp-mds/2017.1-SIGS/wiki/Plano-de-Gerenciamento-de-Riscos)                   | Estabelecer o procedimento que deve ser adotado para gestão, prevenção e mitigação dos riscos. |
 | [Gerenciamento de Configuração de Software](https://github.com/fga-gpp-mds/Grupo---7-GPP-MDS/wiki/Plano-de-Gerenciamento-de-Configura%C3%A7%C3%A3o-de-Software) | Estabelece as diretrizes de como a acontecerá a gerência de configuração de software. |
 | [Gerenciamento de Qualidade](https://github.com/fga-gpp-mds/2017.1-SIGS/wiki/Plano-de-Gerenciamento-de-Qualidade)                | Estabelecer o processo e as diretrizes necessárias para a definição de qualidade, para que possa prevalecer a qualidade de software.|
 | [Plano de Gerenciamento de Requisitos](https://github.com/fga-gpp-mds/2017.1-SIGS/wiki/Plano-de-Gerenciamento-de-Requisitos)               | Estabelecer o processo e as diretrizes, bem como as variáveis para avaliação e validação dos requisitos de software, além de sua rastreabilidade.|
