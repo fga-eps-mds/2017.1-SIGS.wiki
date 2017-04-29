@@ -14,12 +14,12 @@
 | 08/04/2017 | 1.3    | Refatoração do documento                        | Daniel Marques                 |
 | 15/04/2017 | 1.4    | Revisão                                         | Carlos Aragon                  |
 | 19/04/2017 | 1.5    | Atualização da funcionalidade Exclusão e Regra de Negócio                                         | Daniel Marques                  |
-
+| 29/04/2017 | 1.6    | Revisão | Rodrigo Dadamos e Vinícius Carvalho |
 
 ## Descrição:
-Realizar as funções de gerenciamento de conta do usuário, sendo elas alteração dos dados, visualização dos dados e  exclusão da conta.
+Realizar as funções de gerenciamento de conta do usuário sendo elas: alteração dos dados, visualização dos dados e  exclusão da conta.
 
-**Alteração:** o usuário pode alterar dados da sua conta.
+**Alteração:** o usuário pode alterar os dados da sua conta.
 
 **Visualização:** o usuário pode visualizar os dados da sua conta.
 
@@ -31,14 +31,12 @@ Realizar as funções de gerenciamento de conta do usuário, sendo elas alteraç
 * Assistente Administrativo
 
 
-## Precondição:
+## Pre-condição:
 Para realizar as operações de gerenciamento de conta é necessário estar cadastrado no banco de dados do sistema.
 
 ## Pós-Condição:
 
 **Alteração:** Abrir a página inicial do sistema.
-
-**Visualização:** Abrir a página inicial do sistema.
 
 **Exclusão:** Abrir página inicial do sistema.
 
@@ -54,38 +52,38 @@ Para realizar as operações de gerenciamento de conta é necessário estar cada
 
 ### Exclusão:
 
-* [RN02] O Assistente Administrativo só poderá excluir a si mesmo se houver mais de um do mesmo tipo cadastrado no sistema.
+* [RN02] O Assistente Administrativo só poderá excluir sua conta se houver pelo menos mais um Assistente Administrativo cadastrado no sistema.
 
 ## Fluxo Principal:
 
 ### Alteração:
-1. O usuário acessa sua página de perfil.
-2. O usuário acessa a opção Minha Conta.
+1. O usuário acessa o sistema.
+2. O usuário clica em "Minha Conta".
 3. O sistema solicita ao usuário o preenchimento dos campos.
 4. O usuário altera os dados [RN01].
-5. O usuário clica em Salvar.
+5. O usuário clica em "Salvar".
 6. O sistema irá validar os campos do formulário [FA01] [FA02].
 7. O sistema salva as alterações no usuário.
 8. O sistema redireciona o usuário para a página de usuário.
 9. O caso de uso é encerrado.
 
 ### Visualização:
-1. O usuário acessa sua página de perfil.
-2. O usuário visualiza seus dados.
-3. O usuário clica para voltar para a página inicial.
-4. O sistema retorna para a página inicial.
-5. O caso de uso é encerrado.
+1. O usuário acessa o sistema.
+2. O usuário clica em "Minha Conta".
+3. O usuário visualiza seus dados.
+4. O caso de uso é encerrado.
 
 
 ### Exclusão:
-1. O usuário acessa sua página de perfil.
-2. O usuário clica em Excluir.
-3. O sistema mostra uma mensagem de confirmação [M2].
-3. O usuário clica em Confirmar.
-3. O sistema irá validar a [RN02] [FA01].
-4. O sistema exclui o usuário.
-5. O sistema retorna para a página inicial com [M4].
-6. O caso de uso é encerrado.
+1. O usuário acessa o sistema.
+2. O usuário clica em "Minha Conta".
+3. O usuário clica em "Excluir Conta".
+4. O sistema mostra uma mensagem de confirmação [M2].
+5. O usuário clica em Confirmar.
+6. O sistema irá validar a [RN02] [FA01].
+7. O sistema exclui o usuário.
+8. O sistema retorna para a página inicial com [M4].
+9. O caso de uso é encerrado.
 
 ## Fluxo Alternativo:
 
@@ -99,7 +97,7 @@ Para realizar as operações de gerenciamento de conta é necessário estar cada
 2. O sistema retorna para o passo 2 do fluxo principal com [M1].
 
 ### Exclusão:
-#### [FA01] O  Assistente Administrativo tenta excluir a si mesmo, sendo a única conta do mesmo tipo:
+#### [FA01] O Assistente Administrativo tenta excluir a si mesmo, sendo a única conta do tipo Assistente Administrativo:
 1. O sistema detecta que há somente uma conta do tipo Assistente Administrativo no banco de dados.
 2. O sistema retorna para o passo 2 do fluxo principal com [M3].
 
