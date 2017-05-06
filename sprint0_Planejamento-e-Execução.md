@@ -44,14 +44,18 @@ Eu, como desenvolvedor,    desejo reduzir as duplicações de código das contro
 3 pontos <br>
 Wallacy/Vinicius Pinheiro <br>
 Eu, como desenvolvedor,    desejo reduzir as duplicações de código das models/helpers, para garantir a qualidade do código.
+
+#### Total de pontos = 21 pontos
 <br><br>
 ## Pontos Planejados vs Realizados
 |Atividade |Responsáveis |Planejados| Realizados|
 |----------|-------------|----------|-----------|
-|TS01| Ateldy e Daniel   |5|5|
-|TS02| Bruna Matias e Iasmin|8||
+|TS01| Ateldy e Daniel   |5         |5|
+|TS02| Bruna Matias e Iasmin|8      |8|
 |TS03| Rodrigo e Vinícius Carvalho|2|2|
-|TS06| Gesiel, Busche e Carlos |3|2 |
+|TS06| Gesiel, Busche e Carlos |3   |2 |
 |TS07| Wallacy e Vinicius Pinheiro |3|3|
 
+
 ## Gráfico do BurnDown
+![Gráfico Real e Planejado vs Dias](https://raw.githubusercontent.com/wiki/fga-gpp-mds/Grupo---7-GPP-MDS/images/burndown/BurnDownSprint0.png)
