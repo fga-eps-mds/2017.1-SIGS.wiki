@@ -3,7 +3,7 @@
 * [Home](https://github.com/fga-gpp-mds/2017.1-SIGS/wiki)
 ## Release 2
 * [Planejamento da Release](https://github.com/fga-gpp-mds/2017.1-SIGS/wiki/Planejamento-da-Release)
-  * [Backlog do Produto](https://github.com/fga-gpp-mds/2017.1-SIGS/wiki/Backlog-do-Produto.md)
+  * [Backlog do Produto](https://github.com/fga-gpp-mds/2017.1-SIGS/wiki/Backlog-do-Produto)
 
 ### Sprint 0
 
