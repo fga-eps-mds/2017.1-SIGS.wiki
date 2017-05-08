@@ -4,12 +4,16 @@
 
 ## Release 2
 * [Planejamento da Release](https://github.com/fga-gpp-mds/2017.1-SIGS/wiki/Planejamento-da-Release)
-* [Backlog do Produto](https://github.com/fga-gpp-mds/2017.1-SIGS/wiki/Backlog-do-Produto)
+  * [[Adaptações da Metodologia]]
+  * [Backlog do Produto](https://github.com/fga-gpp-mds/2017.1-SIGS/wiki/Backlog-do-Produto)
+  * [[Roadmap]]
+* [[EVM (Earned Value Management)]]
+* [[Acompanhamento da Release]]
 
 ### Sprint 0
 
 * [Planejamento e Execução da Sprint0](https://github.com/fga-gpp-mds/2017.1-SIGS/wiki/sprint0_Planejamento-e-Execução)
-* [Resultados da Sprint 0](https://github.com/fga-gpp-mds/Grupo---7-GPP-MDS/wiki/Resultados-da-sprint-0.md)
+* [Resultados](https://github.com/fga-gpp-mds/2017.1-SIGS/wiki/Resultados-da-sprint-0)
 
 ### Sprint 1
 * [[Planejamento]]
@@ -20,6 +24,32 @@
 * [[Planejamento]]
 * [[Processos]]
 * [[Resultados]]
+
+### Sprint 3
+* [[Planejamento]]
+* [[Processos]]
+* [[Resultados]]
+
+### Sprint 4
+* [[Planejamento]]
+* [[Processos]]
+* [[Resultados]]
+
+### Sprint 5
+* [[Planejamento]]
+* [[Processos]]
+* [[Resultados]]
+
+### Sprint 6
+* [[Planejamento]]
+* [[Processos]]
+* [[Resultados]]
+
+### Sprint 7
+* [[Planejamento]]
+* [[Processos]]
+* [[Resultados]]
+
 
 ## Release 1
 * [Glossário](https://github.com/fga-gpp-mds/Grupo---7-GPP-MDS/wiki/Gloss%C3%A1rio)

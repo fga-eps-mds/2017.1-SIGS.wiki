@@ -1,12 +1,13 @@
 | Data       | Responsável          |Versão   | Mudança realizada                            |  
 |------------|----------------------|---|--------------------------------------------------- |
 |**08/05/17**| Vinícius Pinheiro    | 0.1  | Criação   |
+|**08/05/17**| Vinícius Pinheiro    | 0.2  | Adicionando Histórias Técnicas   |
 
 # 1. Backlog do Produto
 
 Abaixo se encontram as histórias de usuário elicitadas para a Release 2 do projeto SIGS. O backlog pode ter seu desenvolvimento acompanhado em nosso [KanBan](https://github.com/fga-gpp-mds/2017.1-SIGS/projects/1)
 
-## User Stories
+## 1.1 User Stories
 <table>
 <tr>
 <th>Épicos</th>
@@ -122,7 +123,66 @@ Abaixo se encontram as histórias de usuário elicitadas para a Release 2 do pro
   <td>US24 -  Gerar relatórios de alocação por sala API</td>
   <td>5pt</td>
 </tr>
+<tr>
+<td colspan="3" align="right"><b>Total:</b></td>
+<td>143</td>
+</tr>
 
 </table>
 
-Com isso, o total de pontos previstos para a _Release_ é <b>143</b>.
+## Technical Stories
+
+<table>
+<tr>
+<th>Features</th>
+<th>User Stóries</th>
+<th>Especificação</th>
+<th>Pontos</th>
+</tr>
+<tr>
+  <td rowspan="7">FE06 - Pendências Técnicas Release 1</td>
+  <td>TS01 - Fazer Testes de Aceitação</td>
+  <td>Eu, como desenvolvedor, desejo concluir os testes de aceitação, para garantir a qualidade do código.</td>
+  <td>5pt</td>
+</tr>
+<tr>
+  <td>TS02 - Fazer Testes Unitários</td>
+  <td>Eu, como desenvolvedor, desejo concluir os testes unitários, para garantir a qualidade do código.</td>
+  <td>8pt</td>
+</tr>
+<tr>
+  <td>TS03 - Refatorar Docs</td>
+  <td>Eu, como desenvolvedor, desejo corrigir os documentos, para manter a visão alinhada do projeto.</td>
+  <td>2pt</td>
+</tr>
+<tr>
+  <td>TS04 - Refatorar Folha de Estilo</td>
+  <td>Eu, como desenvolvedor, desejo adequar o projeto à folha de estilo, para manter a padronização do código.</td>
+  <td>13pt</td>
+</tr>
+<tr>
+  <td>TS05 - Refatorar "Smells"</td>
+  <td>Eu, como desenvolvedor, desejo corrigir as smells do código, para manter a padronização do código. </td>
+  <td>13pt</td>
+</tr>
+<tr>
+  <td>TS06 - Refatorar duplicações de código das controllers</td>
+  <td>Eu, como desenvolvedor, desejo reduzir as duplicações de código das controllers, para garantir a qualidade do código.</td>
+  <td>3pt</td>
+</tr>
+<tr>
+  <td>TS07 - Refatorar duplicações de código das models/helpers</td>
+  <td>Eu, como desenvolvedor,    desejo reduzir as duplicações de código das models/helpers, para garantir a qualidade do código.</td>
+  <td>3pt</td>
+</tr>
+<tr>
+<td colspan="3" align="right"><b>Total:</b></td>
+<td>47</td>
+</tr>
+
+
+</table>
+
+As _Technical_ _Stories_ foram pontuadas com a finalidade de planejamento, tendo em vista que ao planejar as _sprints_ levamos em consideração o _velocity_ da equipe.
+
+Com esses dados temos <b>143 pontos</b> que agregam valor ao cliente e <b>190 pontos</b> planejados para serem implementados na Release
