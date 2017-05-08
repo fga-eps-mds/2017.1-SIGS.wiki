@@ -1,17 +1,14 @@
 ![logo](https://raw.githubusercontent.com/wiki/fga-gpp-mds/2017.1-SIGS/images/logo/cerebro_black.png)
 
 * [Home](https://github.com/fga-gpp-mds/2017.1-SIGS/wiki)
+
 ## Release 2
 * [Planejamento da Release](https://github.com/fga-gpp-mds/2017.1-SIGS/wiki/Planejamento-da-Release)
-
-* [Planejamento e Execução da Sprint0](https://github.com/fga-gpp-mds/2017.1-SIGS/wiki/sprint0_Planejamento-e-Execução)
-
 * [Backlog do Produto](https://github.com/fga-gpp-mds/2017.1-SIGS/wiki/Backlog-do-Produto)
 
 ### Sprint 0
 
 * [Planejamento e Execução da Sprint0](https://github.com/fga-gpp-mds/2017.1-SIGS/wiki/sprint0_Planejamento-e-Execução)
-
 * [Resultados da Sprint 0](https://github.com/fga-gpp-mds/Grupo---7-GPP-MDS/wiki/Resultados-da-sprint-0.md)
 
 ### Sprint 1
