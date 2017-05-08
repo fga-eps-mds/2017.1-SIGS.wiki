@@ -26,32 +26,73 @@ Vale ressaltar que nem todos os arquivos do projeto serão considerados nas toma
 
 ## 3.1 Cobertura de testes
 
-## 3.2 Complexidade Ciclomática (Flog)
+De acordo com o contexto das disciplinas, é necessário que na entrega da Release 1 ( R1 ) a cobertura de teste seja de, no mínimo, 30 %. De acordo com as métricas coletadas nesse ponto do projeto, a cobertura de teste era de 84%.
 
-![Complexidade](images/qualidade1.png)
-![Complexidade](images/qualidade2.png)
+![Cobertura](images/cobertura1.png)
+![Cobertura](images/cobertura2.png)
 
-- Durante a coleta de métricas de complexidade, foram identificados arquivos onde a complexidade dos métodos alcançou índices que, de acordo com o plano GQM, exigem refatoração dos métodos. Por isso serão elaboradas atividades de análise e refatoração baseados nos problemas apontados.
+Entretanto, a proposta da equipe era de ter conseguido a cobertura máxima de 100% em relação aos casos de uso que foram entregues. Por isso, durante a Sprint 0, a equipe definiu atividade de elaboração dos testes, para alcançar a cobertura proposta.
 
-## 3.3 Duplicações de Código (*Flay*)
+## 3.2 Complexidade Ciclomática (_Flog_) e Duplicações de Código (_Flay_)
 
-- Durante a coleta de métricas foram identificados arquivos com duplicação de código extremamente elevada, o que indica necessidade de atividades rápidas de análise e refatoração destes arquivos. A maioria deles entretanto, aconteceu em arquivos de testes (Spec), o que pode amenizar a preocupação da equipe em relação a essa duplicação devido a maneira como os testes funcionam. Entretanto, a equipe tentará ao máximo reduzir esses índices.
+A tabela abaixo (1) mostra os indicadores de complexidade e duplicação de código de todos os arquivos considerados para análise de qualidade:
 
-## 3.4 Turbulência (*Churn* x Complexidade)
+|          Arquivo        |Flog|Flay|
+|-------------------------|----|---|
+|users_controller.rb      |16.5|32 |
+|parsers_controller.rb    |13.0|155|
+|parser.rb                |12.0|68 |
+|application_controller.rb|0   |0  |
+|sessions_controller.rb   |11.3|0  |
+|department_assistants_controller.rb|0 | 0 |
+|coordinators_controller.rb|0  |0  |
+|administrative_assistants_controller.rb|5.2|0|
+|sessions_helper.rb       |5.8|0   |
+|department_assistant_helper.rb|0|0|
+|application_helper.rb    |8   | 0 |
+|coordinator_helper.rb    |0   | 0 |
+|user_helper.rb           |6   | 0 |
+|administrative_assistant_helper|0 | 0 |
+|parsers_helper.rb        |0   | 0 |
+|discipline.rb            |0   | 0 |
+|course.rb                |0   | 0 |
+|administrative_assistant.rb|0 | 0 |
+|user.rb                  |0   |34 |
+|department.rb            |0   | 0 |
+|department_assistant.rb  |0   | 0 |
+|room.rb                  |2   | 0 |
+|coordinator.rb           |0   | 0 |
+|building.rb              |4   | 0 |
+
+Pela análise dos dados encontrados, identifica-se que não existe necessidade de refatoração no âmbito da complexidade, mas é extremamente necessária refatoração para redução dos índices de duplicação de códigos identificados. Com isso, serão definidas atividades de refatoração destas classes.
+
+## 3.3 Turbulência (*Churn* x Complexidade)
 
 ![Turbulência](images/churn.png)
 
-- De acordo com o gráfico de turbulência apresentado, existem arquivos com alta complexidade e que tem sido modificados diversas vezes, o que pode indicar dificuldade da equipe em manutenções relacionadas a estes arquivos. Também indica arquivos complexos que não tem sido muito modificados, mas que precisam de refatoração para reduzir ainda mais os indicadores.
+Visualizando o gráfico, podemos ver alguns potenciais pontos de refatoração que devem ser tratados. Estes pontos são:
+UsersController
+SessionsControllerSpec
+SessionsHelperSpec
+Schema
+Routes
+
+Os outros arquivos monitorados indicam uma quantidade baixa ou mediana de modificações, mas isso se dá pela necessidade de alterações nesses arquivos para construção da arquitetura do sistema, e a tendência é que esse índice naturalmente reduza ou mantenha-se estável, sendo apenas uma necessidade do sistema.
+
+Entre os arquivos monitorados, 3 deles (SessionsControllerSpec, SessionsHelperSpec e Schema) são arquivos de teste ou configuração/banco de dados. O “Schema” é representa a estrutura do banco de dados que é gerado pela aplicação, e não cabe refatorar este arquivo a nível de complexidade. Em relação a quantidade de alterações, isto deve-se ao fato da arquitetura do sistema e o banco de dados terem sido moldados, e esse índice será reduzido naturalmente. Em relação aos outros dois arquivos de teste, são classes de testes da aplicação, e sua complexidade não será considerada para análise da qualidade do produto. Em relação a quantidade de modificações, este arquivo está sujeito a ter uma oscilação nos índices de acordo com que os respectivos arquivos a que eles estão ligados (SessionsController e SessionsHelper) são alterados, surgindo a necessidade de novos testes.
+
+O arquivo “Routes” indica níveis altos de modificações, e isso é justificado devido a adição de novas rotas em relação ao crescimento da aplicação. Entretanto, pode significar também imaturidade da equipe de desenvolvido em relação a tecnologia escolhida, e por isso faremos análise com a própria equipe a fim de sanar dúvidas em relação a tecnologia e reduzir este indicador conforme for possível.
+
+O gráfico nos mostra ainda uma alta complexidade no arquivo UsersController, e uma alta quantidade de alterações no mesmo. Por isso os esforços serão focados em analisar diretamente este ponto e refatorá-lo no que for necessário.
 
 ## 3.5 Checkstyles
+
+Baseado na folha de estilo do projeto, foi definido um arquivo de configuração para a ferramenta Rubocop, que identifica as definições elaboradas e trás uma avaliação baseada nelas. Com isso, o grupo pode acompanhar a qualidade do código em relação a padronização e aplicação da folha de estilo. O resultado da análise é:
 
 ![Checkstyle1](images/rubocop1.png)
 ![Checkstyle2](images/rubocop2.png)
 
-
-- Diversas ofensas de estilos foram apontadas pela ferramenta em relação a folha de estilo baseadas nas convenções do Rails. Como isso afeta diretamente a equipe de desenvolvimento e não o funcionamento do projeto em si, as correções deste tipo serão inclusivas em atividades de refatoração do código mais preocupantes e posteriormente, contemplar as correções que faltarem, bem como alocar tempo para treinamento da equipe em relação dessas boas práticas de forma a evitar a repetição dos mesmos erros.
-
-A ferramenta utilizada, *"Rubocop"*, permite uma configuração extremamente abrangente, caso haja necessidade de modificação de quais arquivos serão monitorados e quais convenções e medidas serão consideradas. Com isso, o arquivo de configuração seguirá a folha de estilo definida pela equipe, além de convenções padrões da linguagem que agreguem valor ao projeto.
+Devido a configuração elaborada para o Rubocop, muitos destes arquivos serão desconsiderados, pois foram gerados pela convenção sobre configuração do Rails, e não agregam em relação a qualidade. Com esses resultados, serão definidas atividades de refatoração da folha de estilo.
 
 ## 3.6 Falhas de Segurança
 
@@ -63,7 +104,9 @@ De acordo com a ferramenta, não foram identificados _warnings_ de segurança na
 
 ![Smells](images/smells.png)
 
-- Diversas *"smells"* foram identificadas pela ferramenta *Rubycritic*, de forma a fazer apontas em relação ao código. Vamos considerar alguns desses apontamentos dentro dos arquivos que estamos monitorando, desde que eles indiquem mudanças que realmente afetarem a qualidade do projeto em relação a manutenibilidade.
+De acordo com o relatório gerado pela ferrament RubyCritic, várias “smells” foram identificadas no projeto, indicando possíveis pontos de refatoração. Foram consideradas Smells nos mesmos arquivos da tabela 1.
+
+Diversas *"smells"* foram identificadas pela ferramenta *Rubycritic*, de forma a fazer apontas em relação ao código. Vamos considerar alguns desses apontamentos dentro dos arquivos que estamos monitorando, desde que eles indiquem mudanças que realmente afetarem a qualidade do projeto em relação a manutenibilidade.
 
 ## 4. Considerações Finais
 
