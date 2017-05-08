@@ -3,12 +3,11 @@
 * [Home](https://github.com/fga-gpp-mds/2017.1-SIGS/wiki)
 ## Release 2
 * [Planejamento da Release](https://github.com/fga-gpp-mds/2017.1-SIGS/wiki/Planejamento-da-Release)
-<<<<<<< HEAD
+
 * [Resultados da Sprint 0](https://github.com/fga-gpp-mds/Grupo---7-GPP-MDS/wiki/Resultados-da-sprint-0.md)
-* [Resultados da Sprint 1]()
-=======
- * * [Planejamento e Execução da Sprint0](https://github.com/fga-gpp-mds/2017.1-SIGS/wiki/sprint0_Planejamento-e-Execução)
->>>>>>> 3e613db0ca60e4506df95e3b12cbca29cc83d2c2
+
+* [Planejamento e Execução da Sprint0](https://github.com/fga-gpp-mds/2017.1-SIGS/wiki/sprint0_Planejamento-e-Execução)
+
 
 ## Release 1
 * [Glossário](https://github.com/fga-gpp-mds/Grupo---7-GPP-MDS/wiki/Gloss%C3%A1rio)
