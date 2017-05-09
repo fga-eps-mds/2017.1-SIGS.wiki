@@ -5,7 +5,7 @@
 | Papel | Responsável |
 |--------|-------------|
 | Scrum Master| Lucas Andrade|
-| Traker      | Caio |
+| Tracker      | Caio |
 | Desenvolvedor | Gesiel |
 | Desenvolvedor | Vinícius Carvalho |
 | Desenvolvedor | Vinícius Pinheiro |
@@ -17,7 +17,7 @@
 | Desenvolvedor | Rodrigo |
 | Desenvolvedor | Wallacy |
 
-## User Stories (Tenicnics Stories)
+## User Stories (Technics Stories)
 Devido ao resultado da coleta de métricas (link) as User Stories foram atacas nas sprint 0 são apenas técnicas, como refatoração e conclusão de testes.
 
 ### TS01 - Concluir os testes de aceitação
