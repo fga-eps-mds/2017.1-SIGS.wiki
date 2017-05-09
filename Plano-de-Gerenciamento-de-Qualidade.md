@@ -102,5 +102,21 @@ Métricas são sistemas de mensuração que quantificam uma tendência, comporta
 
 Estas métricas serão avaliadas durante a fase de codificação do projeto, e as especificações das métricas e indicadores se encontram no [plano GQM](https://github.com/fga-gpp-mds/Grupo---7-GPP-MDS/wiki/Plano-GQM).
 
+Para execução das métricas, os seguintes comandos são executados:
+
+1. Rubycritic
+
+Comando: rubycritic
+Saída: na pasta tmp/rubycritic, arquivo "overview.html" que mostra a análise da ferramenta.
+
+2. Rubocop
+
+Comando: rubocop --format html -o <nome_desejado>.html.  
+Saída: Arquivo "<nome_desejado>.html" no diretório onde o comando foi executado.  
+
+3. Brakeman
+Comando: brakeman -o <nome_desejado>.html
+Saída: Arquivo "<nome_desejado>.html" no diretório onde o comando foi executado.
+
 ### 6. Referências Bibliográficas
 * PMI. Um guia do conhecimento em gerenciamento de projetos. Guia PMBOK 5a. ed. - EUA: Project Management Institute, 2013.
