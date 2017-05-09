@@ -21,7 +21,7 @@
 * [[Resultados]]
 
 ### Sprint 2
-* [[Planejamento]]
+* [Planejamento](Planejamento-Sprint-2)
 * [[Processos]]
 * [[Resultados]]
 
