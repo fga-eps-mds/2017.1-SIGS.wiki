@@ -21,7 +21,8 @@ A sprint, no geral, foi produtiva, mas lenta. De acordo com o BurnDown, as hist√
 
 ## 2.4. Velocity da Sprint
 
-Nesta sprint, o Velocity da equipe foi de 23,5.
+Nesta sprint, o Velocity da equipe foi de 37 pontos.
+O velocity total √© de 23,5 pontos.
 
 ## 2.5. Quadro de Conhecimento
 
