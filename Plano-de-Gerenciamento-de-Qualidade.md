@@ -116,7 +116,7 @@ Saída: Arquivo "<nome_desejado>.html" no diretório onde o comando foi executad
 
 3. Brakeman
 Comando: brakeman -o <nome_desejado>.html
-Saída: Arquivo "<nome_desejado>.html" no diretório onde o comando foi executado.
+Saída: Arquivo "<nome_desejado> .html" no diretório onde o comando foi executado.
 
 ### 6. Referências Bibliográficas
 * PMI. Um guia do conhecimento em gerenciamento de projetos. Guia PMBOK 5a. ed. - EUA: Project Management Institute, 2013.
