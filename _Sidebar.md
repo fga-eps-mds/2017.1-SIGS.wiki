@@ -16,7 +16,7 @@
 * [Resultados](https://github.com/fga-gpp-mds/2017.1-SIGS/wiki/Resultados-da-sprint-0)
 
 ### Sprint 1
-* [[Planejamento]]
+* [Planejamento](Planejamento-sprint1)
 * [[Processos]]
 * [[Resultados]]
 
