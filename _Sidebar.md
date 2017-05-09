@@ -18,7 +18,7 @@
 ### Sprint 1
 * [Planejamento](Planejamento-sprint1)
 * [[Processos]]
-* [[Resultados]]
+* [Resultados](Resultados-Sprint-1)
 
 ### Sprint 2
 * [Planejamento](Planejamento-Sprint-2)

@@ -37,7 +37,7 @@
 
 # 3. Histórias Planejadas
 
-## 3.1 [EP01FE02US09 - Criar Turma]() (8 pontos)
+## 3.1 EP01FE02US09 - Criar Turma (8 pontos)
 
 ### 3.1.1. User Story
 Eu, como coordenador(a) e assistente de departamento desejo criar uma turma no sistema, para alocar uma sala para essa turma.
@@ -52,7 +52,7 @@ Eu, como coordenador(a) e assistente de departamento desejo criar uma turma no s
 3. Rodrigo
 4. Ateldy
 
-## 3.2 [EP01FE02US17 - Visualizar Sala]() (2 pontos)
+## 3.2 EP01FE02US17 - Visualizar Sala (2 pontos)
 
 ### 3.2.1 User Story
 Eu, como coordenador(a), Assistente de departamento[coordenação] e assistente administrativo desejo visualizar as informações de uma sala, com a finalidade de obter informações sobre seus recursos.
@@ -65,7 +65,7 @@ Eu, como coordenador(a), Assistente de departamento[coordenação] e assistente 
 1. Vinícius Pinheiro
 2. Daniel  
 
-## 3.3 [EP01FE02US18 - Alterar sala]() (3 pontos)
+## 3.3 EP01FE02US18 - Alterar sala (3 pontos)
 
 ### 3.3.1 User Story
 Eu, como coordenador(a), Assistente de departamento e assistente administrativo desejo alterar as informações de uma sala, com a finalidade de detalhar informações sobre seus recursos.
@@ -81,7 +81,7 @@ Eu, como coordenador(a), Assistente de departamento e assistente administrativo 
 
 # 4. Histórias Adicionadas
 
-## 4.1 [TS02 - Fazer Testes Unitários]() (8 pontos)
+## 4.1 TS02 - Fazer Testes Unitários (8 pontos)
 
 ### 4.1.1 Technical Story
 Eu, como desenvolvedor, desejo concluir os testes unitários, para garantir a qualidade do código.
@@ -90,7 +90,7 @@ Eu, como desenvolvedor, desejo concluir os testes unitários, para garantir a qu
 1. Bruno Matias
 2. Iasmin  
 
-## 4.2 [TS05 - Refatorar "Smells"]() (13 pontos)
+## 4.2 TS05 - Refatorar "Smells" (13 pontos)
 
 ### 4.2.1 Technical Story
 Eu, como desenvolvedor,    desejo reduzir as duplicações de código das controllers, para garantir a qualidade do código.        
@@ -101,7 +101,7 @@ Eu, como desenvolvedor,    desejo reduzir as duplicações de código das contro
 3. Vinícius Carvalho  
 4. Wallacy  
 
-## 4.3 [TS06 - Refatorar duplicações de código das controllers]() (3 pontos)
+## 4.3 TS06 - Refatorar duplicações de código das controllers (3 pontos)
 
 ### 4.3.1 Technical Story
 Eu, como desenvolvedor, desejo reduzir as duplicações de código das controllers, para garantir a qualidade do código.        
