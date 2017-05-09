@@ -79,17 +79,6 @@ Eu, como coordenador(a), Assistente de departamento e assistente administrativo 
 1. Vinícius Pinheiro  
 2. Daniel   
 
-# 4. Histórias Adicionadas
-
-## 4.1 TS02 - Fazer Testes Unitários (8 pontos)
-
-### 4.1.1 Technical Story
-Eu, como desenvolvedor, desejo concluir os testes unitários, para garantir a qualidade do código.
-
-### 4.1.2 Responsáveis
-1. Bruno Matias
-2. Iasmin  
-
 ## 4.2 TS05 - Refatorar "Smells" (13 pontos)
 
 ### 4.2.1 Technical Story
@@ -100,6 +89,17 @@ Eu, como desenvolvedor,    desejo reduzir as duplicações de código das contro
 2. Carlos  
 3. Vinícius Carvalho  
 4. Wallacy  
+
+# 4. Histórias Adicionadas
+
+## 4.1 TS02 - Fazer Testes Unitários (8 pontos)
+
+### 4.1.1 Technical Story
+Eu, como desenvolvedor, desejo concluir os testes unitários, para garantir a qualidade do código.
+
+### 4.1.2 Responsáveis
+1. Bruno Matias
+2. Iasmin  
 
 ## 4.3 TS06 - Refatorar duplicações de código das controllers (3 pontos)
 
