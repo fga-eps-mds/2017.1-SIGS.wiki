@@ -115,3 +115,5 @@ Eu, como desenvolvedor, desejo adequar o projeto à folha de estilo, para manter
 |![presente](images/presente.png)|[Vinicius Pinheiro da Silva Correa](https://github.com/vinypinheiro)|
 
 # Quadro de conhecimento do Inicio da Sprint
+![quadro de conhecimentos](images/Conhecimento_inicio_S2.jpg)
+[Clique aqui para visualizar maior](images/Conhecimento_inicio_S2.jpg)
