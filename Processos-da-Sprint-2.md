@@ -48,3 +48,11 @@
   ![Processo de Alterar Turma](https://raw.githubusercontent.com/wiki/fga-gpp-mds/2017.1-SIGS/images/processos/visualizar_alocações.png)
 
   [Ampliar Imagem](https://raw.githubusercontent.com/wiki/fga-gpp-mds/2017.1-SIGS/images/processos/alterar_turma.png)
+
+## 4. Processo Excluir Turma
+
+  **História Associada:** EP01FE02US12 - Excluir Turma
+
+  ![Processo de Excluir Turma](https://raw.githubusercontent.com/wiki/fga-gpp-mds/2017.1-SIGS/images/processos/excluir_turma.png)
+
+  [Ampliar Imagem](https://raw.githubusercontent.com/wiki/fga-gpp-mds/2017.1-SIGS/images/processos/excluir_turma.png)
