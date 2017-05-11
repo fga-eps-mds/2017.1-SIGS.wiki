@@ -3,6 +3,7 @@
 ## 1. Processo Geral de Alocação
 
 ![Processo de Alocação](https://raw.githubusercontent.com/wiki/fga-gpp-mds/2017.1-SIGS/images/processos/processo_geral_de_alocação.png)
+
 [Ampliar Imagem](https://raw.githubusercontent.com/wiki/fga-gpp-mds/2017.1-SIGS/images/processos/processo_geral_de_alocação.png)
 
 ### 1.1 Subprocesso Criar Turma
@@ -10,6 +11,7 @@
   **História Associada:** EP01FE02US09 - Criar Turma
 
   ![Processo de Criar Turma](https://raw.githubusercontent.com/wiki/fga-gpp-mds/2017.1-SIGS/images/processos/criar_turma.png)
+
   [Ampliar Imagem](https://raw.githubusercontent.com/wiki/fga-gpp-mds/2017.1-SIGS/images/processos/criar_turma.png)
 
 
@@ -18,13 +20,15 @@
   **História Associada:** [EP01FE01US01 - Realizar/Confirmar alocação](https://github.com/fga-gpp-mds/2017.1-SIGS/issues/24)
 
   ![Processo de definir horários](https://raw.githubusercontent.com/wiki/fga-gpp-mds/2017.1-SIGS/images/processos/criar_turma.png)
+
   [Ampliar Imagem](https://raw.githubusercontent.com/wiki/fga-gpp-mds/2017.1-SIGS/images/processos/criar_turma.png)
 
 ### 1.3 Subprocesso Alocar Salas
 
-  **História Associada:** [EP01FE01US01 - Realizar/Confirmar
+  **História Associada:** EP01FE01US01 - Realizar/Confirmar
 
   ![Processo de Alocar Sala](https://raw.githubusercontent.com/wiki/fga-gpp-mds/2017.1-SIGS/images/processos/alocar_sala.png)
+
   [Ampliar Imagem](https://raw.githubusercontent.com/wiki/fga-gpp-mds/2017.1-SIGS/images/processos/alocar_sala.png)
 
 
@@ -33,6 +37,7 @@
   **História Associada:** [EP01FE02US11 - Alterar Turma](https://github.com/fga-gpp-mds/2017.1-SIGS/issues/26)
 
   ![Processo de Alterar Turma](https://raw.githubusercontent.com/wiki/fga-gpp-mds/2017.1-SIGS/images/processos/alterar_turma.png)
+
   [Ampliar Imagem](https://raw.githubusercontent.com/wiki/fga-gpp-mds/2017.1-SIGS/images/processos/alterar_turma.png)
 
 
@@ -41,4 +46,5 @@
   **História Associada:** [EP01FE01US02 - Visualizar alocação](https://github.com/fga-gpp-mds/2017.1-SIGS/issues/25)
 
   ![Processo de Alterar Turma](https://raw.githubusercontent.com/wiki/fga-gpp-mds/2017.1-SIGS/images/processos/visualizar_alocações.png)
+
   [Ampliar Imagem](https://raw.githubusercontent.com/wiki/fga-gpp-mds/2017.1-SIGS/images/processos/alterar_turma.png)
