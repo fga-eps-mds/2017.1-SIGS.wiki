@@ -7,7 +7,7 @@
   * [Metodologia](Metodologia)
   * [Backlog do Produto](https://github.com/fga-gpp-mds/2017.1-SIGS/wiki/Backlog-do-Produto)
   * [[Roadmap]]
-* [[EVM (Earned Value Management)]]
+* [EVM (Earned Value Management)](EVM)
 
 ### Sprint 0
 

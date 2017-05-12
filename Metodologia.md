@@ -28,7 +28,7 @@ A técnica de pareamento não será sempre obrigatória. Ela será aplicada apen
 ## 2.2. Integração Contínua
 Para a integração contínua será utilizado o travis-ci, que implementa a verificação do build e do teste unitário. Ele será executado em todas as _branchs_ do projeto e pode ser acompanhado [aqui](https://travis-ci.org/fga-gpp-mds/2017.1-SIGS/)
 
-# Kanban
-Foi utilizado o kanban para que o time pudesse ter um controle e monitoramente melhor do fluxo de trabalho. A ferramenta adotada foi o project deste github. O fluxo foi dividido em _To_ _do_ que é onde estavam as atividades planejadas para a _sprint_ corrente, _Doing_ que é onde as atividades em andamento estavam, atividades em andamento englobam protótipo, desenvolvimento, testes e revisão. O _Done_ são as atividades concluídas, revisadas e aprovadas pelo _Product_ _Owner_.
+# 3. Kanban
+Foi utilizado o kanban para que o time pudesse ter um controle e monitoramente melhor do fluxo de trabalho. A ferramenta adotada foi o [project](https://github.com/fga-gpp-mds/2017.1-SIGS/projects/1) deste github. O fluxo foi dividido em _To_ _do_ que é onde estavam as atividades planejadas para a _sprint_ corrente, _Doing_ que é onde as atividades em andamento estavam, atividades em andamento englobam protótipo, desenvolvimento, testes e revisão. O _Done_ são as atividades concluídas, revisadas e aprovadas pelo _Product_ _Owner_.
 
 ![kanban](images/Kanban_sprin0.png)
