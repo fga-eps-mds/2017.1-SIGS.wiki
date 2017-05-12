@@ -44,23 +44,10 @@ Uma história técnica (_Technical_ _Stories_) são atividades que não agregam 
 
 Todas as histórias podem ser localizadas em nosso [Backlog do produto](Backlog-do-Produto)
 
-## 3. Papéis
-Papéis no desenvolvimento de software significa uma ocupação, uma responsabilidade. Cada papel representa uma parte da metodologia ágil e isso faz com que ela funcione. Cada papel tem responsabilidades distintas onde todos juntos fazem com que as diversas partes dessa metodologia funcionem harmoniosamente.
+## 3. Conhecimento
 
-Os papéis utilizados serão:
-
-- **Scrum Master:** Será representado a cada Sprint por um membro, preferencialmente aluno de GPP. O Scrum Master é responsável por garantir que os princípios do Scrum sejam seguidos, auxiliar o time com problemas que estejam afetando a equipe e garantir o bom desenvolvimento da sprint, acompanhando, cobrando e solucionando problemas que os desenvolvedores estejam tendo. O Scrum Master precisa estar presente, full-time, para o Time de desenvolvimento e para o Product Owner. Estando presente o mesmo sabe na hora dos obstáculos que podem impedir o trabalho do time, garantindo entrega de valor.
-
-- **Product Owner:** Será representado por um membro da equipe que será responsável pelo contato com os _stakeholders_, trazendo informações de decisão e auxilio para o time. O Product Owner gerencia o backlog, priorizando-o e atualizando-o, valida os incrementos do produto a cada Sprint, escreve junto aos _stakeholders_ as _User_ _Stories_ e desenvolve para os _stakeholders_ o processo que ditam as _User_ _Stories_ da Sprint corrente.
-
-- **Tracker:** Será representado a cada Sprint por um membro, preferencialmente aluno de GPP.  O Tracker acompanha, nos _pull_ _requests_, a qualidade de código, verificando as métricas, a qualidade dos testes e com isso dando o _feedback_ constante para que os desenvolvedores possam em seus entregáveis terem maior qualidade de código evitando atividades futuras de refatoração. Sua função é também auxiliar o time para atingir a qualidade de código esperada e auxiliar o _Scrum_ _Master_ nas tomadas de decisão.
-
-- **Time de Desenvolvimento:** Será representado pela equipe de GPP e MDS. O Time é responsável por desenvolver as histórias de usuário, testá-las, coletar e analisar métricas de código a fim de garantir a qualidade do produto, se autogerenciar através dos eventos do Scrum (Planejamento, Retrospectiva e Review da Sprint, além da Reunião Diária) e dos kanbans, quadros de conhecimento, pareamento, presença, entre outros.
-
-## 4. Conhecimento
-
-### 4.1. Quadro de conhecimento inicial
+### 3.1. Quadro de conhecimento inicial
 ![quadro de conhecimentos](images/conhecimento_R1.jpg)
 [Clique aqui para visualizar maior](images/conhecimento_R1.jpg)
 
-### 4.2. Quadro de conhecimento final
+### 3.2. Quadro de conhecimento final

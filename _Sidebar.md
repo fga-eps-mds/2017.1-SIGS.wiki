@@ -4,11 +4,10 @@
 
 ## Release 2
 * [Planejamento da Release](https://github.com/fga-gpp-mds/2017.1-SIGS/wiki/Planejamento-da-Release)
-  * [[Adaptações da Metodologia]]
+  * [Metodologia](Metodologia)
   * [Backlog do Produto](https://github.com/fga-gpp-mds/2017.1-SIGS/wiki/Backlog-do-Produto)
   * [[Roadmap]]
 * [[EVM (Earned Value Management)]]
-* [[Acompanhamento da Release]]
 
 ### Sprint 0
 
