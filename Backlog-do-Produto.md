@@ -125,13 +125,13 @@ A coluna prioridade varia de 1 (Extremamente importante) até 28 (Não tão impo
 <td>US14 - Gerar relatórios de alocação por disciplina</td>
   <td>5</td>
   <td>Pendente</td>
-  <td>24</td>
+  <td>25</td>
 </tr>
 <tr>
   <td>US15 - Gerar relatórios de alocação por prédio</td>
   <td>5</td>
   <td>Pendente</td>
-  <td>25</td>
+  <td>26</td>
 </tr>
 <tr>
   <td>US28 - Gerar relatório de turmas</td>
@@ -194,19 +194,19 @@ A coluna prioridade varia de 1 (Extremamente importante) até 28 (Não tão impo
 <td>US21 - Gerar relatórios de alocação por departamento API</td>
   <td>3</td>
   <td>Pendente</td>
-  <td>26</td>
+  <td>27</td>
 </tr>
 <tr>
 <td>US22 - Gerar relatórios de alocação por disciplina API</td>
   <td>3</td>
   <td>Pendente</td>
-  <td>28</td>
+  <td>29</td>
 </tr>
 <tr>
 <td>US23 - Gerar relatórios de alocação por prédio API</td>
   <td>3</td>
   <td>Pendente</td>
-  <td>27</td>
+  <td>28</td>
 </tr>
 <tr>
   <td>US29 - Gerar relatório de turmas API</td>

@@ -1,7 +1,7 @@
-# Acompanhamento da EVM (Earned Value Management)
+# 1. Acompanhamento da EVM (Earned Value Management)
 A EVM pode ser encontrada com seu desenvolvimento em tempo real [aqui](https://docs.google.com/spreadsheets/d/1wU-TGfiVB6OY84-vCvqgftFxlfYRqcV_2YKkJzEjgBU/edit?usp=sharing)
 
-# Definições iniciais
+# 1.1.Definições iniciais
 Conforme o [Termo de Abertura](https://github.com/fga-gpp-mds/2017.1-SIGS/wiki/Termo-de-Abertura-do-Projeto), o projeto todo teve um orçamento de recursos humanos de R$ 36.563,40 e ao fim da Release 1 em seu [Relatório de Custos](https://github.com/fga-gpp-mds/2017.1-SIGS/wiki/Relatorio-de-Custos) foi gasto com recursos humanos o valor de R$ 13.466,55 sobrando assim como orçamento de recursos humanos para a Release 2 o montante de R$ 22.178,85.
 
 Todo o custo da Release foi feito sobre a definição de esforço. Esta definição foi feita internamente sob o aspecto de esforço necessário para o desenvolvimento das funcionalidades. Essa medida de esforço é apenas uma estimativa baseada no empirismo do time. O esforço mais básico é cotado como "1 ponto" e a partir dele é efetuado a estima de esforço para cada funcionalidade que deve ser implementada. A estimativa foi feita utilizando a técnica do _Planning_ _Poker_ e o esforço necessário para cada história planejada pode ser encontrado em nosso [Backlog do Produto](https://github.com/fga-gpp-mds/2017.1-SIGS/wiki/Backlog-do-Produto).
@@ -10,22 +10,38 @@ Foi feito para definição do custo, o valor do ponto que é baseado sob a razã
 
   Caso o time efetue a repontuação das histórias, o somatório dos pontos será alterado e consequentemente o valor do ponto.
 
-# Tipos de Pontos em uma Sprint
-* **Pontos** **Planejados** **(US):**
-* **Pontos** **Planejados** **(TS):**
-* **Pontos** **Adicionados** **(Dívida US):**
-* **Pontos** **Adicionados** **(Dívida TS):**
-* **Pontos** **Adicionados** **(US):**
+# 2. Tipos de Pontos em uma Sprint
+* **Pontos** **Planejados** **(US):** São todos os pontos de _User_ _Stories_ que foram planejadas serem feitas na _Sprint_;
+* **Pontos** **Planejados** **(TS):** São todos os pontos de _Techinical_ _Stories_ que foram planejadas serem feitas na _Sprint_;
+* **Pontos** **Adicionados** **(Dívida US):** São todos os pontos de _User_ _Stories_ que são pendencias de _Sprints_ anteriores;
+* **Pontos** **Adicionados** **(Dívida TS):** São todos os pontos de _Techinical_ _Stories_ que são pendencias de _Sprints_ anteriores;
+* **Pontos** **Adicionados** **(US):** São apenas _User_ _Stories_ que são adicionadas durante a _Sprint_ e não foram planejadas.
 
-# Cálculos:
+# 3. Cálculos:
 
 * **Porcentagem** **Planejada** **de** **Concluído** **do** **Projeto:**
+![concluido planejado](images/f_concluido_planejado.png)
 * **Porcentagem** **Real** **de** **Concluído** **do** **Projeto:**
+![concluido real](images/f_concluido_total.png)
 * **Custo** **Planejado** **da** **Sprint:**
+![Valor Planejado sprint](images/f_valor_planejado_sprint.png)
 * **Custo** **Planejado** **do** **Projeto:**
+![Valor Planejado total](images/f_valor_planejado_total.png)
 * **Valor** **Agregado** **da** **Sprint:**
+![Valor agregado sprint](images/f_valor_agregado_sprint.png)
 * **Valor** **Agregado** **do** **Projeto:**
+![Valor agregado total](images/f_valor_agregado_total.png)
 * **Custo** **Real** **da** **Sprint:**
+![Valor real sprint](images/f_valor_real_sprint.png)
 * **Custo** **Real** **do** **Projeto:**
+![Valor real total](images/f_valor_real_total.png)
 
-# Custo da Release
+# 4. Justificativa dos Cálculos
+
+## 4.1. Valor Planejado
+
+## 4.2. Valor Agregado
+
+## 4.3. Valor Real
+
+# 5. Custo da Release
