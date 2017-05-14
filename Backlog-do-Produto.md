@@ -42,7 +42,7 @@ Esta versão contem o backlog atual (atualizado no planejamento da Sprint 3 e co
 <tr>
   <td>US03 - Alterar alocação</td>
   <td></td>
-  <td>Removida</td>
+  <td style="color:red;">Removida</td>
   <td>-</td>
 </tr>
 <tr>
@@ -60,13 +60,13 @@ Esta versão contem o backlog atual (atualizado no planejamento da Sprint 3 e co
 <tr>
   <td>US06 - Aprovar solicitação de alocação</td>
   <td></td>
-  <td>Removida</td>
+  <td style="color:red;">Removida</td>
   <td>-</td>
 </tr>
 <tr>
   <td>US07 - Negar solicitação de alocação</td>
   <td></td>
-  <td>Removida</td>
+  <td style="color:red;">Removida</td>
   <td>-</td>
 </tr>
 <tr>
@@ -177,7 +177,7 @@ Esta versão contem o backlog atual (atualizado no planejamento da Sprint 3 e co
 <tr>
   <td>US25 - Visualizar local da sala no mapa</td>
   <td></td>
-  <td>Removida</td>
+  <td style="color:red;">Removida</td>
   <td>-</td>
 </tr>
 <tr>
