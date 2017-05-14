@@ -98,6 +98,8 @@ Todas as histórias de usuário contem um processo que indica seu funcionamento 
 |![presente](images/presente.png)|[Vinicius Pinheiro da Silva Correa](https://github.com/vinypinheiro)|
 
 # 6. Quadro de conhecimento do Inicio da Sprint
+![quadro de conhecimentos](images/Conhecimento_inicio_s3.jpg)
+[Clique aqui para visualizar maior](images/Conhecimento_inicio_s3.jpg)
 
 # 7. Mudanças
 ## 7.1. Repontuação do Backlog

@@ -45,6 +45,8 @@ Nessa Sprint foram concluídos apenas 13 pontos. O velocity do time pode ser vis
 
 
 ## 2.5. Quadro de Conhecimento
+![quadro de conhecimentos](images/Conhecimento_fim_s2.jpg)
+[Clique aqui para visualizar maior](images/Conhecimento_fim_s2.jpg)
 
 # 3. Retrospectiva
 ## 3.1. Pontos Positivos:
