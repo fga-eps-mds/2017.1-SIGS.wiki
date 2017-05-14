@@ -112,5 +112,5 @@ Eu, como desenvolvedor, desejo reduzir as duplicações de código das controlle
 3. Carlos
 
 # Quadro de conhecimento do Início da Sprint
-![quadro de conhecimentos](images/conhecimento_inicio_sprint0.jpg)
-[Clique aqui para visualizar maior](images/conhecimento_inicio_sprint0.jpg)
+![quadro de conhecimentos](images/Conhecimento_inicio_s1.jpg)
+[Clique aqui para visualizar maior](images/Conhecimento_inicio_s1.jpg)

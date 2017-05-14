@@ -1,4 +1,4 @@
-Essa é a metodologia adotada no início da release e poderá sofrer mudanças. Essas mudanças serão apresentadas na sprint que ocorreu no link **Planejamento** na sessão **Mudanças** **na** **Metodologia** quando houver.
+Essa é a metodologia adotada no início da release e poderá sofrer mudanças. Essas mudanças serão apresentadas na sprint que ocorreu no link **Planejamento** na sessão **Mudanças** quando houver.
 
 # 1. Scrum
 

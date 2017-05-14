@@ -26,8 +26,8 @@ O velocity total é de 23,5 pontos.
 
 ## 2.5. Quadro de Conhecimento
 
-![quadro de conhecimentos](images/Conhecimento_inicio_S2.jpg)
-[Clique aqui para visualizar maior](images/Conhecimento_inicio_S2.jpg)
+![quadro de conhecimentos](images/Conhecimento_fim_s1.jpg)
+[Clique aqui para visualizar maior](images/Conhecimento_fim_s1.jpg)
 
 # 3. Retrospectiva
 

@@ -97,7 +97,7 @@ Eu, como desenvolvedor, desejo adequar o projeto à folha de estilo, para manter
 * [Bruno Matias Casas](https://github.com/Matias0422)
 * [Carlos Enrique Rodrigues Aragon](https://github.com/carlosaragon)
 
-# Presença na reunião de Planejamento
+# 4. Presença na reunião de Planejamento
 |Presente|Membro|
 |---|---|
 |![presente](images/presente.png)|[Ateldy Borges Brasil Filho](https://github.com/ateldyfilho)|
@@ -114,6 +114,27 @@ Eu, como desenvolvedor, desejo adequar o projeto à folha de estilo, para manter
 |![presente](images/presente.png)|[Vinícius da Silva Carvalho](https://github.com/vinisilvacar)|
 |![presente](images/presente.png)|[Vinicius Pinheiro da Silva Correa](https://github.com/vinypinheiro)|
 
-# Quadro de conhecimento do Inicio da Sprint
-![quadro de conhecimentos](images/Conhecimento_inicio_S2.jpg)
-[Clique aqui para visualizar maior](images/Conhecimento_inicio_S2.jpg)
+# 5. Quadro de conhecimento do Inicio da Sprint
+![quadro de conhecimentos](images/Conhecimento_inicio_s2.jpg)
+[Clique aqui para visualizar maior](images/Conhecimento_inicio_s2.jpg)
+
+# 6. Mudanças
+## 6.1. Dayle Meeting
+Foi acordado no começo da sprint um horário fixo e um local fixo para todos os standups. Tendo como foco uma melhor organização de seu funcionamento.
+
+## 6.2. Integração Contínua
+Foi adicionado ao travis-ci a verificação e validação dos testes de aceitação automatizados
+
+## 6.3. Kanban
+Para melhor identificar os gargalos do time, o kanban foi refatorado de modo que os _boards_ direcionassem o trabalho. A nova segmentação do kanban contempla _Sprint_ _Backlog_, atividades da sprint que devem ser feitas, _Prototype_, momento em que será desenvolvido o protótipo da funcionalidade, _Development_, momento em que o time estará efetivamente desenvolvendo a funcionalidade (_full-stack_), _Unit_ _Test_, momento em que os testes unitários estarão sendo feitos, _Acceptance_ _Test_ momento em que os testes de aceitação estarão sendo feitos, _Revision_, momento em que é aberto o _Pull_ _Request_ para a branch _development_ e o Tracker da sprint irá analisar no código os indicadores de qualidade, podendo solicitar refatoração ao time ou aceitar o _pull_ _request_ e movendo o cartão para _Done_.
+
+![Kanban novo](images/Kanban_s2.png)
+[Clique aqui para visualizar maior](images/Kanban_s2.png)
+
+## 6.4. Uso de _Issues_ e _Milestones_
+Para melhor rastreabilidade foi definido que seriam adotados a utilização de _Issues_ e _Milestones_. Em nosso contexto foi definido como _Milestone_ o Épico e como _Issue_ a história de usuário. Cada _issue_ deve estar em sua _milestone_ e conter os membros do time responsáveis por ela.
+
+## 6.5. _Commits_
+Com a implementação de _issues_ por historia, foi definido um novo formato no commit, onde utilizaríamos a rastreabilidade do commit na _issue_. O novo formato é:
+
+  issue #< número >: < mensagem >
