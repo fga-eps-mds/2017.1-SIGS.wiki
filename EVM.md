@@ -20,20 +20,35 @@ Foi feito para definição do custo, o valor do ponto que é baseado sob a razã
 # 3. Cálculos:
 
 * **Porcentagem** **Planejada** **de** **Concluído** **do** **Projeto:**
+
 ![concluido planejado](images/f_concluido_planejado.png)
+
 * **Porcentagem** **Real** **de** **Concluído** **do** **Projeto:**
+
 ![concluido real](images/f_concluido_total.png)
+
 * **Custo** **Planejado** **da** **Sprint:**
+
 ![Valor Planejado sprint](images/f_valor_planejado_sprint.png)
+
 * **Custo** **Planejado** **do** **Projeto:**
+
 ![Valor Planejado total](images/f_valor_planejado_total.png)
+
 * **Valor** **Agregado** **da** **Sprint:**
+
 ![Valor agregado sprint](images/f_valor_agregado_sprint.png)
+
 * **Valor** **Agregado** **do** **Projeto:**
+
 ![Valor agregado total](images/f_valor_agregado_total.png)
+
 * **Custo** **Real** **da** **Sprint:**
+
 ![Valor real sprint](images/f_valor_real_sprint.png)
+
 * **Custo** **Real** **do** **Projeto:**
+
 ![Valor real total](images/f_valor_real_total.png)
 
 # 4. Justificativa dos Cálculos
