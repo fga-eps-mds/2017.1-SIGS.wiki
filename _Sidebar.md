@@ -6,7 +6,7 @@
 * [Planejamento da Release](https://github.com/fga-gpp-mds/2017.1-SIGS/wiki/Planejamento-da-Release)
   * [Metodologia](Metodologia)
   * [Backlog do Produto](https://github.com/fga-gpp-mds/2017.1-SIGS/wiki/Backlog-do-Produto)
-  * [[Roadmap]]
+  * [Roadmap](Planejamento-da-Release#3-roadmap)
 * [EVM (Earned Value Management)](EVM)
 
 ### Sprint 0

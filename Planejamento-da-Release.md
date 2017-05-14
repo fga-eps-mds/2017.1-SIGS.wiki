@@ -28,7 +28,7 @@ Feature representa um agrupamento de _User_ _Stories_ e _Technical_ _Stories_ co
 Serão abordados 5 Features:
 * [EP01FE01] gerenciar alocações
 * [EP01FE02] manter Turma
-* [EP01FE03] Gerar relatório -> visualizar entra aqui.
+* [EP01FE03] Gerar relatório
 * [EP01FE04] Gerenciar salas
 * [EP02FE05] Fazer API
 
@@ -44,10 +44,17 @@ Uma história técnica (_Technical_ _Stories_) são atividades que não agregam 
 
 Todas as histórias podem ser localizadas em nosso [Backlog do produto](Backlog-do-Produto)
 
-## 3. Conhecimento
+## 3. Roadmap
+Para melhor organização do time, foi definido o Roadmap inicial do projeto, tendo assim um controle sob as metas de cada sprint.
 
-### 3.1. Quadro de conhecimento inicial
+As últimas sprints planejadas tem uma carga menor, tendo em vista a possibilidade de atrasos e necessidade de adição de histórias técnicas, atitudes que podem gerar atrasos.
+![Roadmap](images/roadmap_inicial.jpg)
+[Clique aqui para visualizar maior](images/roadmap_inicial.jpg)
+
+## 4. Conhecimento
+
+### 4.1. Quadro de conhecimento inicial
 ![quadro de conhecimentos](images/conhecimento_R1.jpg)
 [Clique aqui para visualizar maior](images/conhecimento_R1.jpg)
 
-### 3.2. Quadro de conhecimento final
+### 4.2. Quadro de conhecimento final
