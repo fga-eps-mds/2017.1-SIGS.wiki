@@ -12,6 +12,8 @@ Esta versão contem o backlog atual (atualizado no planejamento da Sprint 3 e co
 
 * [Versão inicial](https://github.com/fga-gpp-mds/2017.1-SIGS/wiki/Backlog-do-Produto-(inicial))
 
+A coluna prioridade varia de 1 (Extremamente importante) até 28 (Não tão importante), sendo essa escala o grau de importância da história, segundo o _Product_ _Owner_.
+
 ## 1.1 User Stories
 <table>
 <tr>
