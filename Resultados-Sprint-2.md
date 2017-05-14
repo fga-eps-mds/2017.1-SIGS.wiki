@@ -33,11 +33,14 @@ Pode-se notar que até então o time esteve defasado em relação a estes artefa
 
 ## 2.3. Burndown da sprint
 ![burndown](images/burndown_s2.png)
+
 [Clique aqui para ver maior](images/burndown_s2.png)
 
 ## 2.4. Velocity da Sprint
 Nessa Sprint foram concluídos apenas 13 pontos. O velocity do time pode ser visto no gráfico abaixo.
+
 ![velocity](images/velocity_s2.png)
+
 [Clique aqui para ver maior](images/velocity_s2.png)
 
 

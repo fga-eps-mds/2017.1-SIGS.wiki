@@ -36,6 +36,8 @@
 
 # 3. Histórias planejadas
 
+Todas as histórias de usuário contem um processo que indica seu funcionamento e este pode ser encontrado em [Processos](Processos-da-Sprint-2)
+
 ## 3.1. [EP01FE01US01 - Realizar/Confirmar alocação](https://github.com/fga-gpp-mds/2017.1-SIGS/issues/24) (8pt)
 
 ### 3.1.1. User Story
