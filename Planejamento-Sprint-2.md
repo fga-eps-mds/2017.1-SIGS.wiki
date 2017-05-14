@@ -119,7 +119,7 @@ Eu, como desenvolvedor, desejo adequar o projeto à folha de estilo, para manter
 [Clique aqui para visualizar maior](images/Conhecimento_inicio_s2.jpg)
 
 # 6. Mudanças
-## 6.1. Dayle Meeting
+## 6.1. Daily Meeting
 Foi acordado no começo da sprint um horário fixo e um local fixo para todos os standups. Tendo como foco uma melhor organização de seu funcionamento.
 
 ## 6.2. Integração Contínua

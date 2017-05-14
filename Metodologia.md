@@ -15,7 +15,7 @@ Os papéis utilizados serão:
 
 - **Time de Desenvolvimento:** Será representado pela equipe de GPP e MDS. O Time é responsável por desenvolver as histórias de usuário, testá-las, coletar e analisar métricas de código a fim de garantir a qualidade do produto, se autogerenciar através dos eventos do Scrum (Planejamento, Retrospectiva e Review da Sprint, além da Reunião Diária) e dos kanbans, quadros de conhecimento, pareamento, presença, entre outros.
 
-## 1.2. Dayle Meeting
+## 1.2. Daily Meeting
 As reuniões diárias ocorrerão segundo a disponibilidade do **Scrum** **Master** da _sprint_ corrente, sendo que estas serão comunicadas no dia anterior de sua ocorrência e deverão acontecer todos os dias exceto sábado, pois é nossa reunião semanal, e domingo, pela dificuldade de encontro do time.
 
 ## 1.3. Sprint Review
