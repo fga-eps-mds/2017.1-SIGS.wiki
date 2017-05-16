@@ -63,6 +63,7 @@ Nessa Sprint foram concluídos apenas 13 pontos. O velocity do time pode ser vis
 * Mudanças na regra de negócio
 * Pontualidade
 * Aumento do escopo
+* _Product_ _Owner_ rotativo
 
 ## 3.3. Melhorias:
 
