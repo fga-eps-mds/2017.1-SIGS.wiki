@@ -31,6 +31,14 @@ Pode-se notar que até então o time esteve defasado em relação a estes artefa
 
 ## 2.2. Analise do Product Owner
 
+Do ponto de vista colaborativo, esta sprint caracterizou-se por maior organização e comunicação entre os membros da equipe, quando comparada as sprints passadas. A partir da modelagem dos processos notou-se da equipe de desenvolvimento maior preocupação em alinhar a visão do projeto com o _Product_ _Owner_, o que refletiu em um fluxo de desenvolvimento e validação mais rápido do protótipo, antes da implementação da _user_ _storie_ em si.
+
+Nesta sprint foi almejado implementar a história de realizar alocação, a qual se tornou um gargalo no meio da sprint diante a existência de diferentes visões sobre como ocorria e como deveria ser implementado o processo de alocação de salas no sistema. Mediante a esta limitação sobre o processo a ser implementado, não foi possível avançar sobre as funcionalidades desta sprint e nem trazer novas funcionalidades, uma vez que a visão sobre as regras de funcionamento do sistema não estavam alinhadas entre cliente e a equipe.
+
+Diante desta situação, notou-se a dificuldade de trabalhar com o _Product_ _Owner_ rotativo dentro do projeto. Primeiro, por não haver uma constância no fluxo de informações trocados entre o próprio cliente e o _Porduct_ _Owner_, somado ao fato do cliente também não possuir a visão completa sobre todo o processo de alocação, trazendo responsáveis de outras áreas para tentar suprir essa dificuldade. De forma que, o _Product_ _Owner_ rotativo perde a visão global do problema por acabar não tendo contato com todos os envolvidos no processo de alocação. Outro ponto negativo nesta rotatividade esta relacionado ao fato das reuniões com a cliente ocorrerem nas sexta-feira, um dia antes do fechamento da sprint, ou seja, o _Product_ _Owner_ que iniciou da sprint, somente irá ter contato de fato com o cliente no final da sprint, de forma que a adaptação do _Product_ _Owner_ a visão de fato do cliente se dá somente quando o mesmo já está chegando ao fim do seu período de representação.
+
+Dado estas difilcudades enfrentadas, a equipe reuniu-se com o cliente, visando esclarecer passo a passo o processo de alocação e optou por manter o _Product_ _Owner_ e _Scrum_ _Master_ na sprint seguinte, visando aproveitar o processo de adpatação e compreensão sobre o sistema sofrido por ambos. Tendo a finalidade de passar a visão geral sobre o processo de alocação obtida para todos os membros, antes de realizar uma quebra de novo na troca de papéis.
+
 ## 2.3. Burndown da sprint
 ![burndown](images/burndown_s2.png)
 
