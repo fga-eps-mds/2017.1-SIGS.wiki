@@ -76,3 +76,62 @@ Nessa Sprint foram concluídos apenas 13 pontos. O velocity do time pode ser vis
 ## 3.3. Melhorias:
 
 # 4. Métricas
+# 4.1 Cobertura de Testes
+![Cobertura](images/CoberturaSprint2.png)
+
+A cobertura manteve-se a mesma da *sprint* passada, isso decorre que apenas a história técnica de refatoração de folha de estilo foi concluída, a qual não acarretava em nenhuma mudança nos testes.
+
+## 4.2 Complexidade Ciclomática (_Flog_) e Duplicações de Código (_Flay_)
+|          Arquivo        |Flog|Flay|
+|-------------------------|----|---|
+|users_controller.rb      |13.8|32 |
+|parsers_controller.rb    |4.6 |0  |
+|application_controller.rb|0   |0  |
+|sessions_controller.rb   |8.5 |0  |
+|department_assistants_controller.rb|0 | 0 |
+|coordinators_controller.rb|0  |0  |
+|administrative_assistants_controller.rb|6.3|0|
+|courses_controller.rb    |0   |0  |
+|rooms_controller.rb      |4   |0  |
+|school_rooms_controller.rb|3.3|0  |
+|sessions_helper.rb       |5.4 |0  |
+|department_assistant_helper.rb|0|0|
+|application_helper.rb    |7   | 0 |
+|coordinator_helper.rb    |0   | 0 |
+|user_helper.rb           |0   | 0 |
+|administrative_assistant_helper|0 | 0 |
+|parsers_helper.rb        |0   | 0 |
+|courses_helper.rb        |17  |36 |
+|school_rooms_helper.rb   |0   | 0 |
+|discipline.rb            |0   | 0 |
+|course.rb                |0   | 0 |
+|administrative_assistant.rb|0 | 0 |
+|user.rb                  |0   | 0 |
+|parser.rb                |11.6|0  |
+|department.rb            |0   | 0 |
+|department_assistant.rb  |0   | 0 |
+|room.rb                  |0   | 0 |
+|coordinator.rb           |0   | 0 |
+|building.rb              |4   | 0 |
+|school_room.rb           |0   | 0 |
+|application_record.rb    |0   | 0 |
+
+Nessa *sprint* a complexidade diminiu um pouco em alguns arquivos, isso se da pelo fato que ao adequar o projeto a folha de estilo, algumas *smells* são retiradas.
+
+## 4.3 Turbulência (*Churn* x Complexidade)
+![Turbulência](images/TurbulenciaSprint2.png)
+
+De acordo com os apomtamentos do gráfico, ainda existem problemas, porém esses problemas são irrelevantes para o projeto, já que a maioria ocorre em arquivos de testes, onde a uma complexidade mínima não e exigida.
+
+## 4.4 Checkstyles
+![Checkstyle](images/CheckstyleSprint2.png)
+
+Após a conclusão da história técnica de refatoração da folha de estilo, não há mais ofensas detectadas no projeto em relação a folha de estilo.
+
+## 4.5 Falhas de Segurança
+![Brakeman](images/BrakemanSprint2.png)
+
+A segurança do projeto continua a mesma desde a primeira *release
+
+## 4.6 *Smells*
+Houve uma pequena diminuição no numero de *smells*, isso decore pelo fato da conclusão da história técnica de refatoração de folha de estilo.
