@@ -59,3 +59,63 @@ O velocity total é de 23,5 pontos.
 * Falta de foco na reunião semanal.
 
 # 4. Métricas
+
+## 4.1 Cobertura de Testes
+![Cobertura](images/CoberturaSprint1.png)
+
+Em relação a _sprint_ passada, podemos concluir que a cobertura aumentou, já que a história técnica de fazer os testes unitários foram concluidos, porém ainda não alcançamos a cobertura de 100%, devido a dificuldade da equipe em realizar certos testes para a *session_helper.rb*.
+
+## 4.2 Complexidade Ciclomática (_Flog_) e Duplicações de Código (_Flay_)
+|          Arquivo        |Flog|Flay|
+|-------------------------|----|---|
+|users_controller.rb      |13.8|32 |
+|parsers_controller.rb    |4.6 |0  |
+|application_controller.rb|0   |0  |
+|sessions_controller.rb   |8.5 |0  |
+|department_assistants_controller.rb|0 | 0 |
+|coordinators_controller.rb|0  |0  |
+|administrative_assistants_controller.rb|6.3|0|
+|courses_controller.rb    |0   |0  |
+|rooms_controller.rb      |4   |0  |
+|school_rooms_controller.rb|3.3|0  |
+|sessions_helper.rb       |5.7 |0  |
+|department_assistant_helper.rb|0|0|
+|application_helper.rb    |8   | 0 |
+|coordinator_helper.rb    |0   | 0 |
+|user_helper.rb           |0   | 0 |
+|administrative_assistant_helper|0 | 0 |
+|parsers_helper.rb        |0   | 0 |
+|courses_helper.rb        |17  |36 |
+|school_rooms_helper.rb   |0   | 0 |
+|discipline.rb            |0   | 0 |
+|course.rb                |0   | 0 |
+|administrative_assistant.rb|0 | 0 |
+|user.rb                  |0   | 0 |
+|parser.rb                |11.6|0  |
+|department.rb            |0   | 0 |
+|department_assistant.rb  |0   | 0 |
+|room.rb                  |0   | 0 |
+|coordinator.rb           |0   | 0 |
+|building.rb              |4   | 0 |
+|school_room.rb           |0   | 0 |
+|application_record.rb    |0   | 0 |
+
+Podemos observar a complexidade ainda está em nivéis aceitavéis, e que a duplicação de código agora so existe nos arquivos: *users_controller.rb*, onde essa duplicação é necessária para o funcionamente do *software*, por isso ele não diminiu, mesmo com a história técnica de refatorar duplicações de código das *controllers* tenha sido concluída. E *courses_helper*, que foi adicionado nessa *sprint*.
+
+## 4.3 Turbulência (*Churn* x Complexidade)
+![Turbulência](images/TurbulenciaSprint1.png)
+
+De acordo com os apontamentos do gráfico, ainda existem problemas significativos no arquivo "UsersControllerSpec.rb", o que é justificado pois, para que os testes sejam feitas, há a ocorrência de muitas duplicações.
+
+## 4.4 Checkstyles
+![Checkstyle](images/CheckstyleSprint1.png)
+
+Foi definida uma história técnica de refatoração da folha de estilo, mas ela ainda não foi alocada para esta sprint,e por isso, ainda apresenta problemas em relação a folha de estilo.
+
+## 4.5 Falhas de Segurança
+![Brakeman](images/BrakemanSprint1.png)
+
+Mesmo após a inserção de novos arquivos, a segurança do projeto continua a mesma desde a primeira *release*.
+
+## 4.6 *Smells*
+Após a conclusão da história técnica de refatoração das *smells*, podemos concluir uma redução significativa no número de *smells* presentes nos projeto.
