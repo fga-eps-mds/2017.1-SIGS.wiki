@@ -1,0 +1,135 @@
+# 1. Resultados da _Sprint_
+
+|ID          |História                          |Status  |
+|------------|----------------------------------|--------|
+|EP01FE01US01|Realizar alocação                 |Não Concluído|
+|EP01FE01US02|Visualizar alocação               |Não Concluído|
+|EP01FE04US31|Manter Categoria                  |Concluído    |
+|EP01FE02US12|Excluir turma                     |Não Concluído|
+|EP01FE04US19|Excluir sala                      |Concluído    |
+|EP01FE01US27|Registrar Período de Alocação     |Não Concluído|
+|EP01FE04TS10|Refatorar sala                    |Concluído    |
+|EP01FE02TS09|Refatorar turma                   |Concluído    |
+
+Total de pontos concluídos: **18**
+# 2. Histórias Adicionadas
+Algumas histórias foram adicionadas durante a _Sprint_. No caso da EP01FE01US27, ela surgiu na última reunião com o cliente e na nova regra de negócio ela se tornou pré requisito da história Realizar Alocação. Por ser uma história simples, foi dada aos mesmos responśaveis da EP01FE01US01. Ela foi adicionada 15/05/2017. No caso das EP01FE04TS10 e EP01FE02TS09, elas foram adicionadas, pois os responsáveis da história EP01FE04US31 pediram para fazê-la junto com sua história. Elas foram adicionadas no dia 16/05/2017.
+
+## 2.1. [EP01FE01US27 - Registrar Período de Alocação](https://github.com/fga-gpp-mds/2017.1-SIGS/issues/32) (3pt)
+
+### 2.1.1. User Story
+Eu como PRC desejo cadastrar os períodos nos quais o sistema estará liberado para alocação com a finalidade de controlar o processo de alocação no sistema.
+
+### 2.1.2. Critérios de Aceitação
+* O usuário deve estar logado
+* Somente a PRC tem autorização para editar os períodos
+* Deve haver um período de alocação, de ajuste de alocação e letivo
+* As datas de início e fim de cada período devem ser registradas
+* O usuário PRC deve poder alterar o período
+
+### 2.1.3 Responsáveis
+* [Daniel Marques Rangel](https://github.com/danielmarques28)
+* [Francisco Wallacy Coutinho Braz](https://github.com/wallacybraz)
+* [Gesiel dos Santos Freitas](https://github.com/GesielFreitas)
+
+## 2.2. EP01FE04TS10 - Refatorar sala (5pt)
+
+### 2.2.1. User Story
+Eu como desenvolvedor desejo refatorar sala com a finalidade de adicionar categoria às salas.
+
+### 2.2.2 Responsáveis
+* [Ateldy Borges Brasil Filho](https://github.com/ateldyfilho)
+* [Bruno Matias Casas](https://github.com/Matias0422)
+
+## 2.3. EP01FE02TS09 - Refatorar turma (5pt)
+
+### 2.3.1. User Story
+Eu como desenvolvedor desejo refatorar turma com a finalidade de adicionar categoria às turmas.
+
+### 2.3.2 Responsáveis
+* [Ateldy Borges Brasil Filho](https://github.com/ateldyfilho)
+* [Bruno Matias Casas](https://github.com/Matias0422)
+
+# 2. Indicadores do processo
+## 2.1. Análise do Scrum Master
+Houve uma repontuação de todo o _backlog_, tendo em vista que o time percebeu que a pontuação inicial não refletia na melhor estimativa da dificuldade real. Pode-se notar bem isso na TS04 - Refatorar Folha de Estilo que sua primeira pontuação foi 13pt e depois da repontuação se tornou 1pt. Com isso foi verificado o mau planejamento em _sprints_ anteriores e foi notado o atraso do time em relação ao concluído total do projeto. O _velocity_ do time teve um baixo rendimento, já que as histórias concluídas passadas foram repontuadas e em media diminuíram seus pontos e as não concluídas aumentaram.
+
+Esse replanejamento dos pontos culminou na produção de um segundo [Roadmap](Planejamento-da-Release#3-roadmap) para que a equipe pudesse ter uma visão das metas para a produção deste projeto. Devido aos atrasos, foram planejadas nessa _sprint_ mais pontos que do que o velocity propõe. Isso aconteceu devido a duas histórias que foram repontuadas muito acima do anterior e estavam de dívida da sprint anterior. Essas histórias são EP01FE01US01 - Realizar alocação e EP01FE01US02 - Visualizar alocação que juntas somam 34pt. Tendo em vista a dificuldade dela foram alocados três membros para sua realização. Elas não foram concluídas, pois houve a necessidade de remodelar os relacionamentos das classes do projeto, o que ocupou tempo. Nesse período foram desenvolvidas duas versões de um modelo que exemplifica visualmente os relacionamentos.
+
+**Versão 1.0**
+
+![versão 1](images/escopo_us01.jpg)
+
+**Versão 2.0**
+
+![versão 2](images/escopo_us01v2.0.jpg)
+
+Foi desenvolvido também parte do código deste. Ficou acordado (para o bom andamento das histórias) a troca de alguns membros dessas histórias.
+
+As histórias técnicas adicionadas durante a _sprint_ ocorreram por pedido, devido a grande relação com a história EP01FE04US31 - Manter Categoria, pelo [Bruno Matias Casas](https://github.com/Matias0422) que se comprometeu com a entrega e teve nesta sprint uma alta produtividade, junto ao [Ateldy Borges Brasil Filho](https://github.com/ateldyfilho). A história adicionada no primeiro standup, teve que ser adicionada para que as historias da FE01 pudessem evoluir. Esta também foi concluída com sucesso.
+
+Nessa _sprint_ tivemos os primeiros grandes problemas com falta de comprometimento, onde nos standups muitos membros faltavam e não avisavam. Os que faltavam e não avisavam foram em sua maioria desenvolvedores de GPP, os que tiveram maior falta nos standups sem avisar foram os membros [Gesiel dos Santos Freitas](https://github.com/GesielFreitas) e [Lucas Andrade Oliveira](https://github.com/lucasandrad). No caso do Gesiel, os membros que deveriam ter trabalhado com ele, não sabiam informar as atividades dele, pois ele estava ausente. No caso do Lucas, ele trabalhou só em uma história de pontuação baixa, contudo não houve nenhum _feedback_ deste e em certo momento eu pedi para que outros membros o ajudassem quando terminasse, mas isso não ocorreu, pois todos estavam com muita carga e o Lucas também não se fazia presente.
+
+Durante os standups teve também o problema de em uma de suas ocorrências ter que ser remarcado por falta de membros, que não justificaram. Nessa ocorrência, no local marcado haviam apenas:
+* [Vinicius Pinheiro da Silva Correa](https://github.com/vinypinheiro)
+* [Iasmin Santos Mendes](https://github.com/mendesiasmin)
+* [Ateldy Borges Brasil Filho](https://github.com/ateldyfilho)
+
+Os que não foram, mas avisaram foram:
+* [Caio Felipe Dias Nunes](https://github.com/CaioNunes)
+* [Rodrigo Dadamos Lopes da Silva](https://github.com/Rdadamos)
+
+Os que nem avisaram, ou falaram depois do horário foram:
+* [Bruno Matias Casas](https://github.com/Matias0422)
+* [Carlos Enrique Rodrigues Aragon](https://github.com/carlosaragon)
+* [Daniel Marques Rangel](https://github.com/danielmarques28)
+* [Francisco Wallacy Coutinho Braz](https://github.com/wallacybraz)
+* [Gesiel dos Santos Freitas](https://github.com/GesielFreitas)
+* [Lucas Andrade Oliveira](https://github.com/lucasandrad)
+* [Vinícius da Silva Carvalho](https://github.com/vinisilvacar)
+
+Pode-se notar que no geral houve uma falta de comprometimento nesta _sprint_, mas que em alguns casos ocorreu devido a provas. Contudo alguns membros se afastaram por completo.
+
+
+## 2.2. Analise do Product Owner
+
+## 2.3. Burndown da sprint
+![burndown](images/burndown_s3.png)
+
+[Clique aqui para ver maior](images/burndown_s3.png)
+
+## 2.4. Velocity da Sprint
+Nessa Sprint foram concluídos apenas 18 pontos. O velocity do time pode ser visto no gráfico abaixo.
+
+![velocity](images/velocity_s3.png)
+
+[Clique aqui para ver maior](images/velocity_s3.png)
+
+
+## 2.5. Quadro de Conhecimento
+![quadro de conhecimentos](images/Conhecimento_fim_s3.jpg)
+[Clique aqui para visualizar maior](images/Conhecimento_fim_s3.jpg)
+
+# 3. Retrospectiva
+## 3.1. Pontos Positivos:
+* Aprimoramento no framework rails
+* Pareamento
+* Membros multitasks
+* Maior comunicação entre os membros com a _Product_ _Owner_
+* Fluxo do kanban
+* Colaboração intensa entre alguns membros
+
+## 3.2. Pontos Negativos:
+* Nivelamento do conhecimento no front
+* Falta de Tempo (Faculdade)
+* Falta de comprometimento com os standups
+* Falta de comprometimento dos desenvolvedores de GPP
+* [Lucas Andrade Oliveira](https://github.com/lucasandrad) não contactou a _Product_ _Owner_ para verificar protótipo
+* Poucos participaram (desenvolvedores de GPP)
+
+## 3.3. Melhorias:
+* Participação dos membros (GPP)
+*	Foco nas reviews
+*	Maior comunicação
+
+# 4. Métricas

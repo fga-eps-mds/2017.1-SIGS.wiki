@@ -74,6 +74,7 @@ Nessa Sprint foram concluídos apenas 13 pontos. O velocity do time pode ser vis
 * _Product_ _Owner_ rotativo
 
 ## 3.3. Melhorias:
+Não houve sugestões
 
 # 4. Métricas
 # 4.1 Cobertura de Testes
