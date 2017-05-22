@@ -30,7 +30,7 @@
 * [[Resultados]]
 
 ### Sprint 4
-* [[Planejamento]]
+* [[Planejamento]](Planejamento-Sprint-4)
 * [[Processos]]
 * [[Resultados]]
 
