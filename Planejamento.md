@@ -85,7 +85,7 @@ Todas as histórias de usuário contêm um processo que indica seu funcionamento
 * [João Paulo Busche da Cruz](https://github.com/jpbusche)
 * [Rodrigo Dadamos Lopes da Silva](https://github.com/Rdadamos)
 
-## 4.3. [EP01FE01US11 - Alterar Turma](https://github.com/fga-gpp-mds/2017.1-SIGS/issues/) (3pt)
+## 4.3. [EP01FE01US11 - Alterar Turma](https://github.com/fga-gpp-mds/2017.1-SIGS/issues/26) (3pt)
 ### 4.1.2. Responsáveis
 * [Iasmin Santos Mendes](https://github.com/mendesiasmin)
 * [Lucas Andrade Oliveira](https://github.com/lucasandrad)
