@@ -1,0 +1,116 @@
+# 1. Introdução
+**Número da _Sprint_**: 4
+
+**Data de Início**: 20/05/2017
+
+**Data de Término**: 27/05/2017
+
+**Duração**: Uma semana
+
+**Pontos Planejados**: 10
+
+**Pontos Adicionados (Dívida)**: 37
+
+-------
+# 2. Papéis
+**Scrum Master:**
+* [Vinicius da Silva Carvalho](https://github.com/vinisilvacar)
+
+**Tracker:**
+* [Carlos Enrique Rodrigues Aragon](https://github.com/carlosaragon)
+
+**Product Owner:**
+* [Daniel Marques Rangel](https://github.com/danielmarques28)
+
+**Desenvolvedores**
+* [Ateldy Borges Brasil Filho](https://github.com/ateldyfilho)
+* [Bruno Matias Casas](https://github.com/Matias0422)
+* [Caio Felipe Dias Nunes](https://github.com/CaioNunes)
+* [Daniel Marques Rangel](https://github.com/danielmarques28)
+* [Francisco Wallacy Coutinho Braz](https://github.com/wallacybraz)
+* [Gesiel dos Santos Freitas](https://github.com/GesielFreitas)
+* [Iasmin Santos Mendes](https://github.com/mendesiasmin)
+* [João Paulo Busche da Cruz](https://github.com/jpbusche)
+* [Lucas Andrade Oliveira](https://github.com/lucasandrad)
+* [Rodrigo Dadamos Lopes da Silva](https://github.com/Rdadamos)
+* [Vinicius Pinheiro da Silva Corrêa](https://github.com/vinypinheiro)
+
+# 3. Histórias planejadas
+
+Todas as histórias de usuário contêm um processo que indica seu funcionamento e este pode ser encontrado em [[Processos]].
+
+## 3.1. [EP01FE02US10 - Visualizar Turma](https://github.com/fga-gpp-mds/2017.1-SIGS/issues/) (2pt)
+
+### 3.1.1. User Story
+
+### 3.1.2. Critérios de Aceitação
+
+### 3.1.3. Responsáveis
+* [Iasmin Santos Mendes](https://github.com/mendesiasmin)
+* [Lucas Andrade Oliveira](https://github.com/lucasandrad)
+* [Vinicius Pinheiro da Silva Corrêa](https://github.com/vinypinheiro)
+
+## 3.2. [EP01FE04TS08 - Adicionar Filtros no Visualizar Sala](https://github.com/fga-gpp-mds/2017.1-SIGS/issues/) (3pt)
+
+### 3.2.1. User Story
+
+### 3.2.2. Critérios de Aceitação
+
+### 3.2.3. Responsáveis
+* [Ateldy Borges Brasil Filho](https://github.com/ateldyfilho)
+* [Caio Felipe Dias Nunes](https://github.com/CaioNunes)
+
+## 3.3. [EP01FE04TS11 - Alterar Regra de Negócio](https://github.com/fga-gpp-mds/2017.1-SIGS/issues/) (5pt)
+
+### 3.3.1. User Story
+
+### 3.3.2. Critérios de Aceitação
+
+### 3.3.3. Responsáveis
+* [Iasmin Santos Mendes](https://github.com/mendesiasmin)
+* [Lucas Andrade Oliveira](https://github.com/lucasandrad)
+* [Vinicius Pinheiro da Silva Corrêa](https://github.com/vinypinheiro)
+
+# 4. Histórias Adicionadas (Dívida)
+
+## 4.1. [EP01FE01US01 - Realizar alocação](https://github.com/fga-gpp-mds/2017.1-SIGS/issues/24) (21pt)
+### 4.1.1 Responsáveis
+* [Bruno Matias Casas](https://github.com/Matias0422)
+* [Daniel Marques Rangel](https://github.com/danielmarques28)
+* [Francisco Wallacy Coutinho Braz](https://github.com/wallacybraz)
+
+## 4.2. [EP01FE01US02 - Visualizar alocação](https://github.com/fga-gpp-mds/2017.1-SIGS/issues/25) (13pt)
+### 4.1.2. Responsáveis
+* [Gesiel dos Santos Freitas](https://github.com/GesielFreitas)
+* [João Paulo Busche da Cruz](https://github.com/jpbusche)
+* [Rodrigo Dadamos Lopes da Silva](https://github.com/Rdadamos)
+
+## 4.3. [EP01FE01US11 - Alterar Turma](https://github.com/fga-gpp-mds/2017.1-SIGS/issues/) (3pt)
+### 4.1.2. Responsáveis
+* [Iasmin Santos Mendes](https://github.com/mendesiasmin)
+* [Lucas Andrade Oliveira](https://github.com/lucasandrad)
+* [Vinicius Pinheiro da Silva Corrêa](https://github.com/vinypinheiro)
+
+# 5. Presença na reunião de Planejamento (20/05)
+|Presente|Membro|
+|---|---|
+|![presente](images/presente.png)|[Ateldy Borges Brasil Filho](https://github.com/ateldyfilho)|
+|![presente](images/presente.png)|[Bruno Matias Casas](https://github.com/Matias0422)|
+|![ausente](images/ausente.png)|[Caio Felipe Dias Nunes](https://github.com/CaioNunes)|
+|![presente](images/presente.png)|[Carlos Enrique Rodrigues Aragon](https://github.com/carlosaragon)|
+|![presente](images/presente.png)|[Daniel Marques Rangel](https://github.com/danielmarques28)|
+|![presente](images/presente.png)|[Francisco Wallacy Coutinho Braz](https://github.com/wallacybraz)|
+|![ausente](images/ausente.png)|[Gesiel dos Santos Freitas](https://github.com/GesielFreitas)|
+|![presente](images/presente.png)|[Iasmin Santos Mendes](https://github.com/mendesiasmin)|
+|![presente](images/presente.png)|[João Paulo Busche da Cruz](https://github.com/jpbusche)|
+|![presente](images/presente.png)|[Lucas Andrade Oliveira](https://github.com/lucasandrad)|
+|![presente](images/presente.png)|[Rodrigo Dadamos Lopes da Silva](https://github.com/Rdadamos)|
+|![ausente](images/ausente.png)|[Vinícius da Silva Carvalho](https://github.com/vinisilvacar)|
+|![presente](images/presente.png)|[Vinicius Pinheiro da Silva Correa](https://github.com/vinypinheiro)|
+
+# 6. Quadro de conhecimento do Início da Sprint
+![quadro de conhecimentos](images/Conhecimento_inicio_s4.jpg)
+[Clique aqui para visualizar maior](images/Conhecimento_inicio_s4.jpg)
+
+# 7. Mudanças
+
