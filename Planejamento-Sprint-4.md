@@ -9,7 +9,7 @@
 
 **Pontos Planejados**: 10
 
-**Pontos Adicionados (Dívida)**: 37
+**Pontos Adicionados (Dívida)**: 38
 
 -------
 # 2. Papéis
@@ -80,13 +80,19 @@ Todas as histórias de usuário contêm um processo que indica seu funcionamento
 * [Francisco Wallacy Coutinho Braz](https://github.com/wallacybraz)
 
 ## 4.2. [EP01FE01US02 - Visualizar alocação](https://github.com/fga-gpp-mds/2017.1-SIGS/issues/25) (13pt)
-### 4.1.2. Responsáveis
+### 4.2.1. Responsáveis
 * [Gesiel dos Santos Freitas](https://github.com/GesielFreitas)
 * [João Paulo Busche da Cruz](https://github.com/jpbusche)
 * [Rodrigo Dadamos Lopes da Silva](https://github.com/Rdadamos)
 
-## 4.3. [EP01FE01US11 - Alterar Turma](https://github.com/fga-gpp-mds/2017.1-SIGS/issues/26) (3pt)
-### 4.1.2. Responsáveis
+## 4.3. [EP01FE02US11 - Alterar Turma](https://github.com/fga-gpp-mds/2017.1-SIGS/issues/26) (3pt)
+### 4.3.1. Responsáveis
+* [Iasmin Santos Mendes](https://github.com/mendesiasmin)
+* [Lucas Andrade Oliveira](https://github.com/lucasandrad)
+* [Vinicius Pinheiro da Silva Corrêa](https://github.com/vinypinheiro)
+
+## 4.4. [EP01FE02US12 - Excluir Turma](https://github.com/fga-gpp-mds/2017.1-SIGS/issues/29) (1pt)
+### 4.4.1. Responsáveis
 * [Iasmin Santos Mendes](https://github.com/mendesiasmin)
 * [Lucas Andrade Oliveira](https://github.com/lucasandrad)
 * [Vinicius Pinheiro da Silva Corrêa](https://github.com/vinypinheiro)
