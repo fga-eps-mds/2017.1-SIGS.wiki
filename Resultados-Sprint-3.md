@@ -50,8 +50,8 @@ Eu como desenvolvedor desejo refatorar turma com a finalidade de adicionar categ
 * [Ateldy Borges Brasil Filho](https://github.com/ateldyfilho)
 * [Bruno Matias Casas](https://github.com/Matias0422)
 
-# 2. Indicadores do processo
-## 2.1. Análise do Scrum Master
+# 3. Indicadores do processo
+## 3.1. Análise do Scrum Master
 Houve uma repontuação de todo o _backlog_, tendo em vista que o time percebeu que a pontuação inicial não refletia na melhor estimativa da dificuldade real. Pode-se notar bem isso na TS04 - Refatorar Folha de Estilo que sua primeira pontuação foi 13pt e depois da repontuação se tornou 1pt. Com isso foi verificado o mau planejamento em _sprints_ anteriores e foi notado o atraso do time em relação ao concluído total do projeto. O _velocity_ do time teve um baixo rendimento, já que as histórias concluídas passadas foram repontuadas e em media diminuíram seus pontos e as não concluídas aumentaram.
 
 Esse replanejamento dos pontos culminou na produção de um segundo [Roadmap](Planejamento-da-Release#3-roadmap) para que a equipe pudesse ter uma visão das metas para a produção deste projeto. Devido aos atrasos, foram planejadas nessa _sprint_ mais pontos que do que o velocity propõe. Isso aconteceu devido a duas histórias que foram repontuadas muito acima do anterior e estavam de dívida da sprint anterior. Essas histórias são EP01FE01US01 - Realizar alocação e EP01FE01US02 - Visualizar alocação que juntas somam 34pt. Tendo em vista a dificuldade dela foram alocados três membros para sua realização. Elas não foram concluídas, pois houve a necessidade de remodelar os relacionamentos das classes do projeto, o que ocupou tempo. Nesse período foram desenvolvidas duas versões de um modelo que exemplifica visualmente os relacionamentos.
@@ -72,12 +72,13 @@ Nessa _sprint_ tivemos os primeiros grandes problemas com falta de comprometimen
 
 Durante os standups teve também o problema de em uma de suas ocorrências ter que ser remarcado por falta de membros, que não justificaram. Nessa ocorrência, no local marcado haviam apenas:
 * [Vinicius Pinheiro da Silva Correa](https://github.com/vinypinheiro)
-* [Iasmin Santos Mendes](https://github.com/mendesiasmin)
+* [Iasmin Santos Mendes](https://github.com/mendesiasmin)(Não obrigatória a presença)
 * [Ateldy Borges Brasil Filho](https://github.com/ateldyfilho)
 
 Os que não foram, mas avisaram foram:
 * [Caio Felipe Dias Nunes](https://github.com/CaioNunes)
 * [Rodrigo Dadamos Lopes da Silva](https://github.com/Rdadamos)
+* [João Paulo Busche da Cruz](https://github.com/jpbusche) (Não obrigatória a presença)
 
 Os que nem avisaram, ou falaram depois do horário foram:
 * [Bruno Matias Casas](https://github.com/Matias0422)
@@ -91,14 +92,14 @@ Os que nem avisaram, ou falaram depois do horário foram:
 Pode-se notar que no geral houve uma falta de comprometimento nesta _sprint_, mas que em alguns casos ocorreu devido a provas. Contudo alguns membros se afastaram por completo.
 
 
-## 2.2. Analise do Product Owner
+## 3.3. Analise do Product Owner
 
-## 2.3. Burndown da sprint
+## 3.3. Burndown da sprint
 ![burndown](images/burndown_s3.png)
 
 [Clique aqui para ver maior](images/burndown_s3.png)
 
-## 2.4. Velocity da Sprint
+## 3.4. Velocity da Sprint
 Nessa Sprint foram concluídos apenas 18 pontos. O velocity do time pode ser visto no gráfico abaixo.
 
 ![velocity](images/velocity_s3.png)
@@ -106,12 +107,12 @@ Nessa Sprint foram concluídos apenas 18 pontos. O velocity do time pode ser vis
 [Clique aqui para ver maior](images/velocity_s3.png)
 
 
-## 2.5. Quadro de Conhecimento
+## 3.5. Quadro de Conhecimento
 ![quadro de conhecimentos](images/Conhecimento_fim_s3.jpg)
 [Clique aqui para visualizar maior](images/Conhecimento_fim_s3.jpg)
 
-# 3. Retrospectiva
-## 3.1. Pontos Positivos:
+# 4. Retrospectiva
+## 4.1. Pontos Positivos:
 * Aprimoramento no framework rails
 * Pareamento
 * Membros multitasks
@@ -119,7 +120,7 @@ Nessa Sprint foram concluídos apenas 18 pontos. O velocity do time pode ser vis
 * Fluxo do kanban
 * Colaboração intensa entre alguns membros
 
-## 3.2. Pontos Negativos:
+## 4.2. Pontos Negativos:
 * Nivelamento do conhecimento no front
 * Falta de Tempo (Faculdade)
 * Falta de comprometimento com os standups
@@ -127,9 +128,9 @@ Nessa Sprint foram concluídos apenas 18 pontos. O velocity do time pode ser vis
 * [Lucas Andrade Oliveira](https://github.com/lucasandrad) não contactou a _Product_ _Owner_ para verificar protótipo
 * Poucos participaram (desenvolvedores de GPP)
 
-## 3.3. Melhorias:
+## 4.3. Melhorias:
 * Participação dos membros (GPP)
 *	Foco nas reviews
 *	Maior comunicação
 
-# 4. Métricas
+# 5. Métricas
