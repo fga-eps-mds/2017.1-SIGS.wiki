@@ -7,7 +7,7 @@
 |EP01FE04US31|Manter Categoria                  |Concluído    |
 |EP01FE02US12|Excluir turma                     |Não Concluído|
 |EP01FE04US19|Excluir sala                      |Concluído    |
-|EP01FE01US27|Registrar Período de Alocação     |Não Concluído|
+|EP01FE01US27|Registrar Período de Alocação     |Concluído    |
 |EP01FE04TS10|Refatorar sala                    |Concluído    |
 |EP01FE02TS09|Refatorar turma                   |Concluído    |
 
