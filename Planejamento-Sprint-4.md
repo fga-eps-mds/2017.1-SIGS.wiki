@@ -39,7 +39,7 @@
 
 Todas as histórias de usuário contêm um processo que indica seu funcionamento e este pode ser encontrado em [[Processos]].
 
-## 3.1. [EP01FE02US10 - Visualizar Turma](https://github.com/fga-gpp-mds/2017.1-SIGS/issues/) (2pt)
+## 3.1. [EP01FE02US10 - Visualizar Turma](https://github.com/fga-gpp-mds/2017.1-SIGS/issues/35) (2pt)
 
 ### 3.1.1. User Story
 
@@ -50,7 +50,7 @@ Todas as histórias de usuário contêm um processo que indica seu funcionamento
 * [Lucas Andrade Oliveira](https://github.com/lucasandrad)
 * [Vinicius Pinheiro da Silva Corrêa](https://github.com/vinypinheiro)
 
-## 3.2. [EP01FE04TS08 - Adicionar Filtros no Visualizar Sala](https://github.com/fga-gpp-mds/2017.1-SIGS/issues/) (3pt)
+## 3.2. [EP01FE04TS08 - Adicionar Filtros no Visualizar Sala](https://github.com/fga-gpp-mds/2017.1-SIGS/issues/36) (3pt)
 
 ### 3.2.1. User Story
 
@@ -60,7 +60,7 @@ Todas as histórias de usuário contêm um processo que indica seu funcionamento
 * [Ateldy Borges Brasil Filho](https://github.com/ateldyfilho)
 * [Caio Felipe Dias Nunes](https://github.com/CaioNunes)
 
-## 3.3. [EP01FE04TS11 - Alterar Regra de Negócio](https://github.com/fga-gpp-mds/2017.1-SIGS/issues/) (5pt)
+## 3.3. [EP01FE04TS11 - Alterar Regra de Negócio](https://github.com/fga-gpp-mds/2017.1-SIGS/issues/37) (5pt)
 
 ### 3.3.1. User Story
 
