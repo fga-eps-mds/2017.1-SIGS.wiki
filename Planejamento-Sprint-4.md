@@ -113,4 +113,11 @@ Todas as histórias de usuário contêm um processo que indica seu funcionamento
 [Clique aqui para visualizar maior](images/Conhecimento_inicio_s4.jpg)
 
 # 7. Mudanças
+* Product Owner também faz parte do Desenvolvimento do Produto
+A decisão foi tomada em grupo mediante os atrasos ocorridos no projeto, a dificuldade de implementação de parte da equipe, o que ocasiona em maior necessidade de "mão-de-obra".
 
+Benefícios: Maior interação de membros no desenvolvimento, maior proximidade do "cliente" ao projeto.
+
+* Adição de Novas Histórias
+
+* Uso do Planning Poker na pontuação de histórias.
