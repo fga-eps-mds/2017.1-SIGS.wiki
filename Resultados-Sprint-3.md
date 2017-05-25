@@ -28,9 +28,9 @@ Eu como PRC desejo cadastrar os períodos nos quais o sistema estará liberado p
 * O usuário PRC deve poder alterar o período
 
 ### 2.1.3 Responsáveis
-* [Daniel Marques Rangel](https://github.com/danielmarques28)
-* [Francisco Wallacy Coutinho Braz](https://github.com/wallacybraz)
-* [Gesiel dos Santos Freitas](https://github.com/GesielFreitas)
+* Daniel Marques Rangel
+* Francisco Wallacy Coutinho Braz
+* Gesiel dos Santos Freitas
 
 ## 2.2. EP01FE04TS10 - Refatorar sala (5pt)
 
@@ -38,8 +38,8 @@ Eu como PRC desejo cadastrar os períodos nos quais o sistema estará liberado p
 Eu como desenvolvedor desejo refatorar sala com a finalidade de adicionar categoria às salas.
 
 ### 2.2.2 Responsáveis
-* [Ateldy Borges Brasil Filho](https://github.com/ateldyfilho)
-* [Bruno Matias Casas](https://github.com/Matias0422)
+* Ateldy Borges Brasil Filho
+* Bruno Matias Casas
 
 ## 2.3. EP01FE02TS09 - Refatorar turma (5pt)
 
@@ -47,8 +47,8 @@ Eu como desenvolvedor desejo refatorar sala com a finalidade de adicionar catego
 Eu como desenvolvedor desejo refatorar turma com a finalidade de adicionar categoria às turmas.
 
 ### 2.3.2 Responsáveis
-* [Ateldy Borges Brasil Filho](https://github.com/ateldyfilho)
-* [Bruno Matias Casas](https://github.com/Matias0422)
+* Ateldy Borges Brasil Filho
+* Bruno Matias Casas
 
 # 3. Indicadores do processo
 ## 3.1. Análise do Scrum Master
@@ -66,28 +66,28 @@ Esse replanejamento dos pontos culminou na produção de um segundo [Roadmap](Pl
 
 Foi desenvolvido também parte do código deste. Ficou acordado (para o bom andamento das histórias) a troca de alguns membros dessas histórias.
 
-As histórias técnicas adicionadas durante a _sprint_ ocorreram por pedido, devido a grande relação com a história EP01FE04US31 - Manter Categoria, pelo [Bruno Matias Casas](https://github.com/Matias0422) que se comprometeu com a entrega e teve nesta sprint uma alta produtividade, junto ao [Ateldy Borges Brasil Filho](https://github.com/ateldyfilho). A história adicionada no primeiro standup, teve que ser adicionada para que as historias da FE01 pudessem evoluir. Esta também foi concluída com sucesso.
+As histórias técnicas adicionadas durante a _sprint_ ocorreram por pedido, devido a grande relação com a história EP01FE04US31 - Manter Categoria, pelo Bruno Matias Casas que se comprometeu com a entrega e teve nesta sprint uma alta produtividade, junto ao Ateldy Borges Brasil Filho. A história adicionada no primeiro standup, teve que ser adicionada para que as historias da FE01 pudessem evoluir. Esta também foi concluída com sucesso.
 
-Nessa _sprint_ tivemos os primeiros grandes problemas com falta de comprometimento, onde nos standups muitos membros faltavam e não avisavam. Os que faltavam e não avisavam foram em sua maioria desenvolvedores de GPP, os que tiveram maior falta nos standups sem avisar foram os membros [Gesiel dos Santos Freitas](https://github.com/GesielFreitas) e [Lucas Andrade Oliveira](https://github.com/lucasandrad). No caso do Gesiel, os membros que deveriam ter trabalhado com ele, não sabiam informar as atividades dele, pois ele estava ausente. No caso do Lucas, ele trabalhou sozinho em uma história de pontuação baixa, e devido a provas e ele estar sozinho com a história, não ocorreram os _feedbacks_, e em certo momento eu pedi para que outros membros o ajudassem quando terminasse, mas isso não ocorreu, pois todos estavam com muita carga e o Lucas também não se fazia presente.
+Nessa _sprint_ tivemos os primeiros grandes problemas com falta de comprometimento, onde nos standups muitos membros faltavam e não avisavam. Os que faltavam e não avisavam foram em sua maioria desenvolvedores de GPP, os que tiveram maior falta nos standups sem avisar foram os membros Gesiel dos Santos Freitas e Lucas Andrade Oliveira. No caso do Gesiel, os membros que deveriam ter trabalhado com ele, não sabiam informar as atividades dele, pois ele estava ausente. No caso do Lucas, ele trabalhou só em uma história de pontuação baixa, em certo momento eu pedi para que outros membros o ajudassem quando terminasse, mas isso não ocorreu, pois todos estavam com muita carga.
 
 Durante os standups teve também o problema de em uma de suas ocorrências ter que ser remarcado por falta de membros, que não justificaram. Nessa ocorrência, no local marcado haviam apenas:
-* [Vinicius Pinheiro da Silva Correa](https://github.com/vinypinheiro)
-* [Iasmin Santos Mendes](https://github.com/mendesiasmin)(Não obrigatória a presença)
-* [Ateldy Borges Brasil Filho](https://github.com/ateldyfilho)
+* Vinicius Pinheiro da Silva Correa
+* Iasmin Santos Mendes (Não obrigatória a presença)
+* Ateldy Borges Brasil Filho
 
 Os que não foram, mas avisaram foram:
-* [Caio Felipe Dias Nunes](https://github.com/CaioNunes)
-* [Rodrigo Dadamos Lopes da Silva](https://github.com/Rdadamos)
-* [João Paulo Busche da Cruz](https://github.com/jpbusche) (Não obrigatória a presença)
+* Caio Felipe Dias Nunes
+* Rodrigo Dadamos Lopes da Silva
+* Lucas Andrade Oliveira
+* João Paulo Busche da Cruz (Não obrigatória a presença)
 
 Os que nem avisaram, ou falaram depois do horário foram:
-* [Bruno Matias Casas](https://github.com/Matias0422)
-* [Carlos Enrique Rodrigues Aragon](https://github.com/carlosaragon)
-* [Daniel Marques Rangel](https://github.com/danielmarques28)
-* [Francisco Wallacy Coutinho Braz](https://github.com/wallacybraz)
-* [Gesiel dos Santos Freitas](https://github.com/GesielFreitas)
-* [Lucas Andrade Oliveira](https://github.com/lucasandrad)
-* [Vinícius da Silva Carvalho](https://github.com/vinisilvacar)
+* Bruno Matias Casas
+* Carlos Enrique Rodrigues Aragon
+* Daniel Marques Rangel
+* Francisco Wallacy Coutinho Braz
+* Gesiel dos Santos Freitas
+* Vinícius da Silva Carvalho
 
 Pode-se notar que no geral houve uma falta de comprometimento nesta _sprint_, mas que em alguns casos ocorreu devido a provas. Contudo alguns membros se afastaram por completo.
 
@@ -125,7 +125,7 @@ Nessa Sprint foram concluídos apenas 18 pontos. O velocity do time pode ser vis
 * Falta de Tempo (Faculdade)
 * Falta de comprometimento com os standups
 * Falta de comprometimento dos desenvolvedores de GPP
-* [Lucas Andrade Oliveira](https://github.com/lucasandrad) não contactou a _Product_ _Owner_ para verificar protótipo
+* Lucas Andrade Oliveira não contactou a _Product_ _Owner_ para verificar protótipo (o protótipo era apenas o botão excluir)
 * Poucos participaram (desenvolvedores de GPP)
 
 ## 4.3. Melhorias:
