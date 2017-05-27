@@ -9,7 +9,7 @@
 
 **Pontos Planejados**: 10
 
-**Pontos Adicionados (Dívida)**: 37
+**Pontos Adicionados (Dívida)**: 38
 
 -------
 # 2. Papéis
@@ -39,7 +39,7 @@
 
 Todas as histórias de usuário contêm um processo que indica seu funcionamento e este pode ser encontrado em [[Processos]].
 
-## 3.1. [EP01FE02US10 - Visualizar Turma](https://github.com/fga-gpp-mds/2017.1-SIGS/issues/) (2pt)
+## 3.1. [EP01FE02US10 - Visualizar Turma](https://github.com/fga-gpp-mds/2017.1-SIGS/issues/35) (2pt)
 
 ### 3.1.1. User Story
 Eu como Coordenação desejo visualizar minhas turmas com a finalidade de ter conhecimento sobre as características da mesma.
@@ -53,7 +53,7 @@ Eu como Coordenação desejo visualizar minhas turmas com a finalidade de ter co
 * [Lucas Andrade Oliveira](https://github.com/lucasandrad)
 * [Vinicius Pinheiro da Silva Corrêa](https://github.com/vinypinheiro)
 
-## 3.2. [EP01FE04TS08 - Adicionar Filtros no Visualizar Sala](https://github.com/fga-gpp-mds/2017.1-SIGS/issues/) (3pt)
+## 3.2. [EP01FE04US32 - Adicionar Filtros no Visualizar Sala](https://github.com/fga-gpp-mds/2017.1-SIGS/issues/36) (3pt)
 
 ### 3.2.1. User Story
 Eu como Coordenação e PRC desejo filtrar salas com a finalidade de melhorar a facilidade e rapidez da busca das salas.
@@ -65,7 +65,7 @@ Eu como Coordenação e PRC desejo filtrar salas com a finalidade de melhorar a 
 * [Ateldy Borges Brasil Filho](https://github.com/ateldyfilho)
 * [Caio Felipe Dias Nunes](https://github.com/CaioNunes)
 
-## 3.3. [EP01FE04TS11 - Alterar Regra de Negócio](https://github.com/fga-gpp-mds/2017.1-SIGS/issues/) (5pt)
+## 3.3. [EP01FE04US35 - Alterar Regra de Negócio](https://github.com/fga-gpp-mds/2017.1-SIGS/issues/37) (5pt)
 
 ### 3.3.1. User Story
 Eu como Coordenação posso criar turmas do meu departamento, e não mais somente do meu curso
@@ -86,13 +86,19 @@ Eu como Coordenação posso criar turmas do meu departamento, e não mais soment
 * [Francisco Wallacy Coutinho Braz](https://github.com/wallacybraz)
 
 ## 4.2. [EP01FE01US02 - Visualizar alocação](https://github.com/fga-gpp-mds/2017.1-SIGS/issues/25) (13pt)
-### 4.1.2. Responsáveis
+### 4.2.1. Responsáveis
 * [Gesiel dos Santos Freitas](https://github.com/GesielFreitas)
 * [João Paulo Busche da Cruz](https://github.com/jpbusche)
 * [Rodrigo Dadamos Lopes da Silva](https://github.com/Rdadamos)
 
 ## 4.3. [EP01FE01US11 - Alterar Turma](https://github.com/fga-gpp-mds/2017.1-SIGS/issues/26) (3pt)
-### 4.1.2. Responsáveis
+### 4.3.1. Responsáveis
+* [Iasmin Santos Mendes](https://github.com/mendesiasmin)
+* [Lucas Andrade Oliveira](https://github.com/lucasandrad)
+* [Vinicius Pinheiro da Silva Corrêa](https://github.com/vinypinheiro)
+
+## 4.4. [EP01FE02US12 - Excluir Turma](https://github.com/fga-gpp-mds/2017.1-SIGS/issues/29) (1pt)
+### 4.4.1. Responsáveis
 * [Iasmin Santos Mendes](https://github.com/mendesiasmin)
 * [Lucas Andrade Oliveira](https://github.com/lucasandrad)
 * [Vinicius Pinheiro da Silva Corrêa](https://github.com/vinypinheiro)
@@ -119,11 +125,14 @@ Eu como Coordenação posso criar turmas do meu departamento, e não mais soment
 [Clique aqui para visualizar maior](images/Conhecimento_inicio_s4.jpg)
 
 # 7. Mudanças
-* Product Owner também faz parte do Desenvolvimento do Produto
-A decisão foi tomada em grupo mediante os atrasos ocorridos no projeto, a dificuldade de implementação de parte da equipe, o que ocasiona em maior necessidade de "mão-de-obra".
-
-Benefícios: Maior interação de membros no desenvolvimento, maior proximidade do "cliente" ao projeto.
+* Product Owner (PO) também faz parte do Desenvolvimento do Produto
+A decisão foi tomada em grupo mediante os atrasos ocorridos no projeto, a dificuldade de implementação de parte da equipe, o que ocasiona em maior necessidade de "mão-de-obra". Como benefícios foram listados a maior interação de membros no desenvolvimento, a maior proximidade do "cliente" ao projeto, mais pessoas com foco em desenvolvimento e não em documentação.
 
 * Adição de Novas Histórias
+Devido ao feedback da cliente, houveram mudanças de escopo mediante acordos entre a cliente e o time de desenvolvedores. Com isso, na última reunião, observou-se a necessidade da criação de 2(duas) novas Histórias de Usuários que representavam o aperfeiçoamento do domínio do projeto.
+Essas histórias incluíram mudanças na Regra de Negócio da aplicação atingindo diretamente ou indiretamente outras Histórias de Usuário. As histórias incluídas foram:
+** EP01FE04US35 - Alterar Regra de Negócio
+** EP01FE07US36 - Alterar Tipos de Usuário
 
-* Uso do Planning Poker na pontuação de histórias.
+* Uso do _Planning Poker_ na pontuação de histórias.
+O uso da técnica de Poker de Planejamento já está constituída na Reunião de Planejamento das Sprints, utilizada principalmente por ser baseada no consenso para estimar. Desta forma, podemos estimar o esforço necessário para determinada quantidade de trabalho, tendo como base informações colhidas do cliente e a experiência da equipe.
