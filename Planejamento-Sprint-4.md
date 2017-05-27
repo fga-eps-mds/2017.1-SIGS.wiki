@@ -42,8 +42,11 @@ Todas as histórias de usuário contêm um processo que indica seu funcionamento
 ## 3.1. [EP01FE02US10 - Visualizar Turma](https://github.com/fga-gpp-mds/2017.1-SIGS/issues/) (2pt)
 
 ### 3.1.1. User Story
-
+Eu como Coordenação desejo visualizar minhas turmas com a finalidade de ter conhecimento sobre as características da mesma.
 ### 3.1.2. Critérios de Aceitação
+* O usuário deve estar logado
+* Somente as turmas do departamento da Coordenação, que está logado, devem ser mostradas
+* O usuário poderá buscar ás salas relacionas a determinada disciplina
 
 ### 3.1.3. Responsáveis
 * [Iasmin Santos Mendes](https://github.com/mendesiasmin)
@@ -53,8 +56,10 @@ Todas as histórias de usuário contêm um processo que indica seu funcionamento
 ## 3.2. [EP01FE04TS08 - Adicionar Filtros no Visualizar Sala](https://github.com/fga-gpp-mds/2017.1-SIGS/issues/) (3pt)
 
 ### 3.2.1. User Story
-
+Eu como Coordenação e PRC desejo filtrar salas com a finalidade de melhorar a facilidade e rapidez da busca das salas.
 ### 3.2.2. Critérios de Aceitação
+* O usuário deve estar logado
+* O usuário pode filtrar por nome, ala, prédio, vagas, categoria e funcionamento da sala
 
 ### 3.2.3. Responsáveis
 * [Ateldy Borges Brasil Filho](https://github.com/ateldyfilho)
@@ -63,8 +68,9 @@ Todas as histórias de usuário contêm um processo que indica seu funcionamento
 ## 3.3. [EP01FE04TS11 - Alterar Regra de Negócio](https://github.com/fga-gpp-mds/2017.1-SIGS/issues/) (5pt)
 
 ### 3.3.1. User Story
-
+Eu como Coordenação posso criar turmas do meu departamento, e não mais somente do meu curso
 ### 3.3.2. Critérios de Aceitação
+* O usuário Coordenação deve gerenciar as turmas do seu departamento e não mais somente do seu curso
 
 ### 3.3.3. Responsáveis
 * [Iasmin Santos Mendes](https://github.com/mendesiasmin)
