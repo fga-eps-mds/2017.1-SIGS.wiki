@@ -17,14 +17,17 @@ Não houve histórias adicionadas nessa _Sprint_.
 
 # 3. Indicadores do processo
 ## 3.1. Análise do Scrum Master
+Na _sprint_ foi possível observar pontos positivos e negativos em relação ao time. Alguns membros se engajaram mais e foram em busca de resultados, alguns foram mais ausentes durante esse período. 
 
-**Versão 1.0**
+Principais problemas encontrados no time:
+* Falta de Comunicação entre os membros, inclusive com o _Scrum Master_
+* Falta de Comprometimento de parte da equipe com as entregas
+* Membros possuem dúvidas e não se comunicam o restante do time
+* Está ocorrendo demora para início das atividades, o que ocasiona a não preparação para imprevistos.
 
-![versão 1](images/escopo_us01.jpg)
-
-**Versão 2.0**
-
-![versão 2](images/escopo_us01v2.0.jpg)
+Principais problemas encontrados no projeto:
+* Mudanças de Regra de Negócio constantes
+* Planejamento de _Sprint_ mal elaborado.
 
 ## 3.3. Análise do Product Owner
 
