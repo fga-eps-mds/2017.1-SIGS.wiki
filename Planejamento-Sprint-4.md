@@ -36,9 +36,6 @@
 * [Vinicius Pinheiro da Silva Corrêa](https://github.com/vinypinheiro)
 
 # 3. Histórias planejadas
-
-Todas as histórias de usuário contêm um processo que indica seu funcionamento e este pode ser encontrado em [[Processos]].
-
 ## 3.1. [EP01FE02US10 - Visualizar Turma](https://github.com/fga-gpp-mds/2017.1-SIGS/issues/35) (2pt)
 
 ### 3.1.1. User Story
