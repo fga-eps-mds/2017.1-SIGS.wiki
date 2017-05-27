@@ -31,22 +31,18 @@
 
 ### Sprint 4
 * [Planejamento](Planejamento-Sprint-4)
-* [[Processos]]
 * [[Resultados]]
 
 ### Sprint 5
 * [[Planejamento]]
-* [[Processos]]
 * [[Resultados]]
 
 ### Sprint 6
 * [[Planejamento]]
-* [[Processos]]
 * [[Resultados]]
 
 ### Sprint 7
 * [[Planejamento]]
-* [[Processos]]
 * [[Resultados]]
 
 
