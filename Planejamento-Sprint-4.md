@@ -123,13 +123,13 @@ Eu como Coordenação posso criar turmas do meu departamento, e não mais soment
 
 # 7. Mudanças
 * Product Owner (PO) também faz parte do Desenvolvimento do Produto
-A decisão foi tomada em grupo mediante os atrasos ocorridos no projeto, a dificuldade de implementação de parte da equipe, o que ocasiona em maior necessidade de "mão-de-obra". Como benefícios foram listados a maior interação de membros no desenvolvimento, a maior proximidade do "cliente" ao projeto, mais pessoas com foco em desenvolvimento e não em documentação.
+<p align='justify'>A decisão foi tomada em grupo mediante os atrasos ocorridos no projeto, a dificuldade de implementação de parte da equipe, o que ocasiona em maior necessidade de "mão-de-obra". Como benefícios foram listados a maior interação de membros no desenvolvimento, a maior proximidade do "cliente" ao projeto, mais pessoas com foco em desenvolvimento e não em documentação.</p>
 
 * Adição de Novas Histórias
-Devido ao feedback da cliente, houveram mudanças de escopo mediante acordos entre a cliente e o time de desenvolvedores. Com isso, na última reunião, observou-se a necessidade da criação de 2(duas) novas Histórias de Usuários que representavam o aperfeiçoamento do domínio do projeto.
-Essas histórias incluíram mudanças na Regra de Negócio da aplicação atingindo diretamente ou indiretamente outras Histórias de Usuário. As histórias incluídas foram:
-** EP01FE04US35 - Alterar Regra de Negócio
-** EP01FE07US36 - Alterar Tipos de Usuário
+<p align='justify'>Devido ao feedback da cliente, houveram mudanças de escopo mediante acordos entre a cliente e o time de desenvolvedores. Com isso, na última reunião, observou-se a necessidade da criação de 2(duas) novas Histórias de Usuários que representavam o aperfeiçoamento do domínio do projeto.</p>
+<p align='justify'>Essas histórias incluíram mudanças na Regra de Negócio da aplicação atingindo diretamente ou indiretamente outras Histórias de Usuário. As histórias incluídas foram:</p>
+    <p>1. EP01FE04US35 - Alterar Regra de Negócio</p>
+    <p>2. EP01FE07US36 - Alterar Tipos de Usuário</p>
 
 * Uso do _Planning Poker_ na pontuação de histórias.
-O uso da técnica de Poker de Planejamento já está constituída na Reunião de Planejamento das Sprints, utilizada principalmente por ser baseada no consenso para estimar. Desta forma, podemos estimar o esforço necessário para determinada quantidade de trabalho, tendo como base informações colhidas do cliente e a experiência da equipe.
+<p align='justify'>O uso da técnica de Poker de Planejamento já está constituída na Reunião de Planejamento das <i>Sprints</i>, utilizada principalmente por ser baseada no consenso para estimar. Desta forma, podemos estimar o esforço necessário para determinada quantidade de trabalho, tendo como base informações colhidas do cliente e a experiência da equipe.</p>
