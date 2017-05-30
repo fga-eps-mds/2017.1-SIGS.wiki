@@ -30,6 +30,17 @@ Principais problemas encontrados no projeto:
 * Planejamento de _Sprint_ mal elaborado.
 
 ## 3.3. Análise do Product Owner
+A sprint 4 notou-se uma piora na parte de comunicação e integração
+do time, gerando discussões a mais do que deveria ter. Um dos motivos 
+da piora foi membros ausentes nos stand-ups da semana, gerando dúvidas
+sobre determinada forma de implementação da issue, além de essas mesmas
+dúvidas não serem informadas da existência delas para o restante da
+equipe.
+
+A história EP01FE01US01 - Realizar alocação novamente não foi
+concluida por motivos de complexidade alta, além da história ser
+muito extensa. Uma das soluções foi dividir essa user storie em duas,
+para que seja completa com mais facilidade dentro do prazo de 1 semana.
 
 ## 3.3. _Burndown_ da _Sprint_
 ![burndown](images/burndown/BurnDownSprint4.png)
