@@ -5,13 +5,13 @@
 |EP01FE01US01|Realizar alocação                    |Não Concluído|
 |EP01FE01US02|Visualizar alocação                  |Não Concluído|
 |EP01FE04US32|Adicionar Filtros no Visualizar Sala |Não Concluído|
-|EP01FE02US10|Visualizar turma                     |Não Concluído|
+|EP01FE02US10|Visualizar turma                     |Concluído    |
 |EP01FE02US11|Alterar turma                        |Concluído    |
 |EP01FE02US35|Alterar Regra de Negócio             |Concluído    |
 |EP01FE02US12|Excluir turma                        |Concluído    |
 
 
-Total de pontos concluídos: **9**
+Total de pontos concluídos: **11**
 # 2. Histórias Adicionadas
 Não houve histórias adicionadas nessa _Sprint_.
 
@@ -32,16 +32,16 @@ Principais problemas encontrados no projeto:
 ## 3.3. Análise do Product Owner
 
 ## 3.3. _Burndown_ da _Sprint_
-![burndown](images/burndown_s4.png)
+![burndown](images/burndown/BurnDownSprint4.png)
 
-[Clique aqui para ver maior](images/burndown_s4.png)
+[Clique aqui para ver maior](images/burndown/BurnDownSprint4.png)
 
 ## 3.4. _Velocity_ da _Sprint_
 Nessa Sprint foram concluídos apenas 9 pontos. O _velocity_ do time pode ser visto no gráfico abaixo.
 
-![velocity](images/velocity_s3.png)
+![velocity](images/velocity_s4.png)
 
-[Clique aqui para ver maior](images/velocity_s3.png)
+[Clique aqui para ver maior](images/velocity_s4.png)
 
 
 ## 3.5. Quadro de Conhecimento
