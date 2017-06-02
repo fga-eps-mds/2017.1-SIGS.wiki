@@ -90,7 +90,7 @@ Eu como assistente administrativo(ou usuário equivalente ao da prefeitura) dese
 * [Francisco Wallacy Coutinho Braz](https://github.com/wallacybraz)
 * [Iasmin Santos Mendes](https://github.com/mendesiasmin)
 
-## 4.2 [ EP01FE04US32 - Adicionar Filtros no Visualizar Sala](https://github.com/fga-gpp-mds/2017.1-SIGS/issues/36)
+## 4.2 [ EP01FE04US32 - Adicionar Filtros no Visualizar Sala](https://github.com/fga-gpp-mds/2017.1-SIGS/issues/36) (3pt)
 ### 4.2.1 Responsáveis
 * [Lucas Andrade Oliveira](https://github.com/lucasandrad)
 * [Vinicius da Silva Carvalho](https://github.com/vinisilvacar)
