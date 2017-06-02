@@ -31,10 +31,10 @@
 
 ### Sprint 4
 * [Planejamento](Planejamento-Sprint-4)
-* [Resultados](https://github.com/fga-gpp-mds/2017.1-SIGS/wiki/Resultados-Sprint-4)
+* [Resultados](Resultados-Sprint-4)
 
 ### Sprint 5
-* [[Planejamento]]
+* [Planejamento](Planejamento-Sprint-5)
 * [[Resultados]]
 
 ### Sprint 6
