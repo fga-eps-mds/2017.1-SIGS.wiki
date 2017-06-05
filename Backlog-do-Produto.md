@@ -30,7 +30,7 @@ A coluna prioridade varia de 1 (Extremamente importante) até 29 (Não tão impo
 <tr>
   <td rowspan="25">EP01 - Coordenação de alocação</td>
   <td rowspan="10">FE01 - Gerenciar alocações</td>
-  <td>US01 - Realizar alocação</td>
+  <td>US01 - Realizar alocação de Turma (Graduação)</td>
   <td>21</td>
   <td>Pendente</td>
   <td>1</td>
