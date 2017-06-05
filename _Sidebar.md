@@ -38,7 +38,7 @@
 * [[Resultados]]
 
 ### Sprint 6
-* [[Planejamento]]
+* [Planejamento](Planejamento-Sprint-6)
 * [[Resultados]]
 
 ### Sprint 7
