@@ -29,7 +29,6 @@
 * [Bruno Matias Casas](https://github.com/Matias0422)
 * [Caio Felipe Dias Nunes](https://github.com/CaioNunes)
 * [Carlos Enrique Rodrigues Aragon](https://github.com/carlosaragon)
-* [Daniel Marques Rangel](https://github.com/danielmarques28)
 * [Francisco Wallacy Coutinho Braz](https://github.com/wallacybraz)
 * [Iasmin Santos Mendes](https://github.com/mendesiasmin)
 * [João Paulo Busche da Cruz](https://github.com/jpbusche)
