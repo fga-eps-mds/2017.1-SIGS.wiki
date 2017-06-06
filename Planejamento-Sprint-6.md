@@ -89,7 +89,7 @@ Eu como usuário externo ao sistema desejo saber quais turmas foram alocadas em 
 ### 3.3.2. Critérios de Aceitação
 * A API deve estar disponivel para quem ter o token de acesso.
 * A API deve retornar dados em json.
-* A API DEVE estar disponivel por get (verbo).
+* A API deve estar disponivel por verbo get.
 * O token deve ser passado pelo header.
 
 ### 3.3.3. Responsáveis
