@@ -44,6 +44,7 @@
 Eu como como coordenação desejo solicitar uma alocação de sala em outro departamento pertencente a um outro coordenador ou a área comum do Darcy Ribeiro pertencente a Prefeitura (PRC), para fim de alocar uma turma em uma sala que não é possível no meu departamento.
 
 ### 3.1.2. Critérios de Aceitação
+* O usuário deve estar logado.
 * O usuário coordenação deve mandar uma justificativa escrita da solicitação de alocação.
 * A solicitação de alocação deve levar em conta a variável distância entre ala norte e sul.
 
@@ -58,6 +59,7 @@ Eu como como coordenação desejo solicitar uma alocação de sala em outro depa
 Eu como coordenação ou Prefeitura desejo excluir uma alocação feita por mim antes, a fim de garantir a veracidade das alocações.
 
 ### 3.2.2. Critérios de Aceitação
+* O usuário deve estar logado.
 * O usuário pode escolher qual tipo de exclusão ele pode executar, como excluir alocações de um dia, de uma sala ou uma única alocação específica.
 
 ### 3.2.3. Responsáveis
@@ -70,6 +72,7 @@ Eu como coordenação ou Prefeitura desejo excluir uma alocação feita por mim 
 Eu como coordenação ou PRC desejo gerar um relatório de alocação por prédio, com o objetivo de divulgar quais alocações estão ocorrendo nas salas de um determinado prédio.
 
 ### 3.2.2. Critérios de Aceitação
+* O usuário deve estar logado.
 * O relatório deve ser gerado em PDF.
 * O usuário PRC pode gerar o relatório de qualquer prédio.
 * O usuário coordenação pode gerar relatórios apenas referente ao seu prédio do seu departamento.
@@ -84,7 +87,10 @@ Eu como coordenação ou PRC desejo gerar um relatório de alocação por prédi
 Eu como usuário externo ao sistema desejo saber quais turmas foram alocadas em uma determinada sala, para fim de utilizar as informações para divulgar em outro meio.
 
 ### 3.3.2. Critérios de Aceitação
-* 
+* A API deve estar disponivel para quem ter o token de acesso.
+* A API deve retornar dados em json.
+* A API DEVE estar disponivel por get (verbo).
+* O token deve ser passado pelo header.
 
 ### 3.3.3. Responsáveis
 * [Caio Felipe Dias Nunes](https://github.com/CaioNunes)
