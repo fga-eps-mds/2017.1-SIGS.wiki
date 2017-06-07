@@ -8,6 +8,60 @@
 | EP01FE03US16 | Gerar relatórios de alocação por sala | Concluído |
 | EP01FE04US32 | Adicionar filtros no visualizar sala | Não Concluído |
 
+Total de pontos concluídos: **36**
+# 2. Histórias Adicionadas
+Não houve histórias adicionadas nessa _Sprint_.
+
+# 3. Indicadores do processo
+## 3.1. Análise do Scrum Master
+Nessa _sprint_ foi possivel visualizar uma maior integração entre a equipe, isso é visivel na conclusão da história de realizar alocação de turma, que vem sendo pendência deste a _sprint_ 2, poren ainda são detectados alguns pontos negativos como:
+
+* Atrasos na submissão dos _pull requests_.
+* Trabalho ainda está atrasado.
+* Histórias ainda estão virando dívidas.
+
+## 3.3. Análise do Product Owner
+
+## 3.3. _Burndown_ da _Sprint_
+![burndown](images/burndown_s5.png)
+
+[Clique aqui para ver maior](images/burndown_s5.png)
+
+## 3.4. _Velocity_ da _Sprint_
+Nessa Sprint foram concluídos 36 pontos. O _velocity_ do time pode ser visto no gráfico abaixo.
+
+![velocity](images/velocity_s5.png)
+
+[Clique aqui para ver maior](images/velocity_s5.png)
+
+
+## 3.5. Quadro de Conhecimento
+![quadro de conhecimentos](images/Conhecimento_inicio_s5.jpg)
+[Clique aqui para visualizar maior](images/Conhecimento_inicio_s5.jpg)
+
+# 4. Retrospectiva
+## 4.1. Pontos Positivos:
+* Maior comunicação entre a equipe.
+* Maior facilidade do time em relação com o pareamento.
+* Maior nivelamento de conhecimentos entre a equipe.
+* Trabalho mais fluido dos membros da equipe.
+* História de grande importância para o projeto finalizada.
+* Maior proatividade nos pareamentos.
+* Reunião com a cliente foi boa.
+
+## 4.2. Pontos Negativos:
+* Entregas demoradas, _pull requests_ sendo submetidos muito tarde.
+* Procura tardia sobre resoluções de problemas das histórias.
+* Outras matérias causando sobrepeso nos membros da equipe.
+* Histórias mal entendidas, causando subestimação da mesma.
+* Trabalho com ritmo lerdo, causando atrasos.
+
+## 4.3. Melhorias:
+* Melhorar produtividade da equipe.
+* Melhorar a comunicação entre a equipe.
+*	Detalhar melhor as histórias.
+* Definir melhor a complexidade das histórias.
+
 # 5 Métricas
 
 # 5.1 Cobertura de Testes

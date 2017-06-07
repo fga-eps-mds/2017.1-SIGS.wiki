@@ -17,7 +17,7 @@ Não houve histórias adicionadas nessa _Sprint_.
 
 # 3. Indicadores do processo
 ## 3.1. Análise do Scrum Master
-Na _sprint_ foi possível observar pontos positivos e negativos em relação ao time. Alguns membros se engajaram mais e foram em busca de resultados, alguns foram mais ausentes durante esse período. 
+Na _sprint_ foi possível observar pontos positivos e negativos em relação ao time. Alguns membros se engajaram mais e foram em busca de resultados, alguns foram mais ausentes durante esse período.
 
 Principais problemas encontrados no time:
 * Falta de Comunicação entre os membros, inclusive com o _Scrum Master_
@@ -31,7 +31,7 @@ Principais problemas encontrados no projeto:
 
 ## 3.3. Análise do Product Owner
 A sprint 4 notou-se uma piora na parte de comunicação e integração
-do time, gerando discussões a mais do que deveria ter. Um dos motivos 
+do time, gerando discussões a mais do que deveria ter. Um dos motivos
 da piora foi membros ausentes nos stand-ups da semana, gerando dúvidas
 sobre determinada forma de implementação da issue, além de essas mesmas
 dúvidas não serem informadas da existência delas para o restante da
@@ -48,7 +48,7 @@ para que seja completa com mais facilidade dentro do prazo de 1 semana.
 [Clique aqui para ver maior](images/burndown/BurnDownSprint4.png)
 
 ## 3.4. _Velocity_ da _Sprint_
-Nessa Sprint foram concluídos apenas 9 pontos. O _velocity_ do time pode ser visto no gráfico abaixo.
+Nessa Sprint foram concluídos apenas 11 pontos. O _velocity_ do time pode ser visto no gráfico abaixo.
 
 ![velocity](images/velocity_s4.png)
 
