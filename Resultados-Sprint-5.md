@@ -1,4 +1,4 @@
-# 1. Resultados da _Sprint_
+# 1 Resultados da _Sprint_
 
 |ID            |História                             |Status  |
 |:------------:| ----------------------------------- | ------ |
@@ -7,3 +7,87 @@
 | EP01FE03US14 | Gerar relatórios de alocação por disciplina | Concluído |
 | EP01FE03US16 | Gerar relatórios de alocação por sala | Concluído |
 | EP01FE04US32 | Adicionar filtros no visualizar sala | Não Concluído |
+
+# 5 Métricas
+
+# 5.1 Cobertura de Testes
+
+![Coverage 5 Parte 1](images/coverall/coverage_sprint05_1.jpg)
+
+![Coverage 5 Parte 2](images/coverall/coverage_sprint05_2.jpg)
+
+A cobertura desde a sprint passada aumentou, pois foram solucionados os problemas com testes de alguns métodos que a quipe estava com dificuldade para realizar. Um bom resultado visto que histórias foram concluídas e todas funcionalidades acrescentadas foram testadas.
+
+# 5.2 Complexidade Ciclomática (Flog) e Duplicações de Código (Flay)
+
+|          Arquivo        |Flog|Flay|
+|-------------------------|:--:|:--:|
+|extensions_controller.rb |6.0 |0 |
+|reports_school_rooms_controller.rb |2.8 |0 |
+|reports_disciplines_controller.rb |16.2 |0 |
+|reports_controller.rb |14.6 |0  |
+|allocations_controller.rb |14.6 |0  |
+|users_controller.rb      |13.8|32 |
+|periods_controller.rb    |5.5 |0  |
+|categories_controller.rb |5.1 |0  |
+|parsers_controller.rb    |4.6 |0  |
+|application_controller.rb|6.0 |0  |
+|sessions_controller.rb   |8.5 |0  |
+|department_assistants_controller.rb|0 | 0 |
+|coordinators_controller.rb|0  |0  |
+|administrative_assistants_controller.rb|6.3|0|
+|courses_controller.rb    |0   |0  |
+|rooms_controller.rb      |8.1 |0  |
+|school_rooms_controller.rb|9.5  |0  |
+|sessions_helper.rb       |5.9 |0  |
+|department_assistant_helper.rb|0|0|
+|application_helper.rb    |7   | 0 |
+|coordinator_helper.rb    |10.0| 0 |
+|user_helper.rb           |0   | 0 |
+|periods_helper.rb        |0   | 0 |
+|administrative_assistant_helper.rb|0 | 0 |
+|parsers_helper.rb        |0   | 0 |
+|categories_helper.rb     |1.0 | 0 |
+|courses_helper.rb        |17.0|36.0|
+|school_rooms_helper.rb   |2.0 | 0 |
+|allocation_helper.rb     |0   | 0 |
+|discipline.rb            |0   | 0 |
+|course.rb                |0   | 0 |
+|administrative_assistant.rb|0 | 0 |
+|user.rb                  |0   | 0 |
+|parser.rb                |11.6|0  |
+|department.rb            |0   | 0 |
+|department_assistant.rb  |0   | 0 |
+|room.rb                  |0   | 0 |
+|coordinator.rb           |0   | 0 |
+|category.rb              |0   | 0 |
+|period.rb                |0   | 0 |
+|building.rb              |4.0 | 0 |
+|school_room.rb           |0   | 0 |
+|application_record.rb    |0   | 0 |
+|allocation.rb            |0   | 0 |
+|extension.rb             |0   | 0 |
+
+Nessa sprint a complexidade de alguns arquivos foram mais altas, tal como por exemplo o arquivo "allocations_controller.rb" que era parte da  história de Realizar Alocação a qual era composta por várias particularidades. A complexidade ciclomática desse arquivo teve que ser alta por ter vários caminhos e tratamentos no código, assim como o arquivo "reports_disciplines_controller.rb" e o "reports_controller.rb" das histórias de gerar relatórios, pois como as controllers de ambos deveriam gerar um pdf com várias características para cada caso e ainda tratar cada caso, a complexidade foi alta em ambos. Mas mesmo assim foi mantido o limite de complexidade.
+
+# 5.3 Turbulência (Churn x Complexidade)
+
+![Turbulencia 5](images/TurbulenciaSprint5.png)
+
+Como pode-se ver novos arquivos foram adicionados nessa sprint, esses arquivos foram classificados com qualidade "A", exceto alguns arquivos de testes unitários que foram classificados com qualidade "F", pois tiveram que ser testados vários caminhos do código.
+
+# 5.4 Checkstyles
+
+![Checkstyles 5](images/CheckstyleSprint5.png)
+
+Após a inclusão da ferramenta "RuboCop" na integração contínua, para que as histórias sejam dadas como concluída elas não podem mais haver ofensas. Assim mesmo com a adição de arquivos não é detectada nenhuma ofensa.
+
+# 5.5 Falhas de Segurança
+
+![Brakeman 5](images/BrakemanSprint5.png)
+
+A segurança do projeto continua a mesma desde a primeira _release_ do projeto
+
+# 5.6 Smells
+
+Houve uma pequeno aumento no número de smells, isso ocorre pelo fato de mais arquivos terem sidos adicionados no projeto.
