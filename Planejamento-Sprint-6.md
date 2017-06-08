@@ -104,7 +104,7 @@ Eu como usuário externo ao sistema desejo saber quais turmas foram alocadas em 
 
 # 5. Presença na reunião de Planejamento
 |Presente|Membro|
-|---|---|
+|:------:|------|
 |![presente](images/presente.png)|[Ateldy Borges Brasil Filho](https://github.com/ateldyfilho)|
 |![presente](images/presente.png)|[Bruno Matias Casas](https://github.com/Matias0422)|
 |![ausente](images/ausente.png)|[Caio Felipe Dias Nunes](https://github.com/CaioNunes)|
