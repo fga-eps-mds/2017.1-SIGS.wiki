@@ -116,5 +116,5 @@ Eu como usuário externo ao sistema desejo saber quais turmas foram alocadas em 
 |![presente](images/presente.png)|[João Paulo Busche da Cruz](https://github.com/jpbusche)|
 |![presente](images/presente.png)|[Lucas Andrade Oliveira](https://github.com/lucasandrad)|
 |![presente](images/presente.png)|[Rodrigo Dadamos Lopes da Silva](https://github.com/Rdadamos)|
-|![ausente](images/presente.png)|[Vinícius da Silva Carvalho](https://github.com/vinisilvacar)|
-|![presente](images/ausente.png)|[Vinicius Pinheiro da Silva Correa](https://github.com/vinypinheiro)|
+|![ausente](images/ausente.png)|[Vinícius da Silva Carvalho](https://github.com/vinisilvacar)|
+|![presente](images/presente.png)|[Vinicius Pinheiro da Silva Correa](https://github.com/vinypinheiro)|
