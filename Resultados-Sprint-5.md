@@ -62,17 +62,16 @@ Nessa Sprint foram concluídos 36 pontos. O _velocity_ do time pode ser visto no
 *	Detalhar melhor as histórias.
 * Definir melhor a complexidade das histórias.
 
-# 5 Métricas
+# 5. Métricas
 
-# 5.1 Cobertura de Testes
+# 5.1. Cobertura de Testes
 
 ![Coverage 5 Parte 1](images/coverall/coverage_sprint05_1.jpg)
-
 ![Coverage 5 Parte 2](images/coverall/coverage_sprint05_2.jpg)
 
-A cobertura desde a sprint passada aumentou, pois foram solucionados os problemas com testes de alguns métodos que a quipe estava com dificuldade para realizar. Um bom resultado visto que histórias foram concluídas e todas funcionalidades acrescentadas foram testadas.
+A cobertura dessa _Sprint_ 5 aumentou de 99.38% para 99.61% em relação a _Sprint_ 4, pois foram solucionados os problemas de testes de certos métodos, como por exemplo a helper de Turma, que a equipe estava com dificuldade para testar. Mas mesmo assim, as histórias que foram entregues foram implementadas e testadas.
 
-# 5.2 Complexidade Ciclomática (Flog) e Duplicações de Código (Flay)
+# 5.2. Complexidade Ciclomática (Flog) e Duplicações de Código (Flay)
 
 |          Arquivo        |Flog|Flay|
 |-------------------------|:--:|:--:|
@@ -122,21 +121,21 @@ A cobertura desde a sprint passada aumentou, pois foram solucionados os problema
 |allocation.rb            |0   | 0 |
 |extension.rb             |0   | 0 |
 
-Nessa sprint a complexidade de alguns arquivos foram mais altas, tal como por exemplo o arquivo "allocations_controller.rb" que era parte da  história de Realizar Alocação a qual era composta por várias particularidades. A complexidade ciclomática desse arquivo teve que ser alta por ter vários caminhos e tratamentos no código, assim como o arquivo "reports_disciplines_controller.rb" e o "reports_controller.rb" das histórias de gerar relatórios, pois como as controllers de ambos deveriam gerar um pdf com várias características para cada caso e ainda tratar cada caso, a complexidade foi alta em ambos. Mas mesmo assim foi mantido o limite de complexidade.
+Nessa _Sprint_ a complexidade de alguns arquivos foram mais altas, tal como por exemplo o arquivo "allocations_controller.rb" que era parte da  história de Realizar Alocação a qual era composta por várias particularidades. A complexidade ciclomática desse arquivo teve que ser alta por ter vários caminhos e tratamentos no código, assim como o arquivo "reports_disciplines_controller.rb" e o "reports_controller.rb" das histórias de gerar relatórios, pois como as controllers de ambos deveriam gerar um pdf com várias características para cada caso e ainda tratar cada caso, a complexidade foi alta em ambos. Mas mesmo assim foi mantido o limite de complexidade.
 
-# 5.3 Turbulência (Churn x Complexidade)
+# 5.3. Turbulência (Churn x Complexidade)
 
 ![Turbulencia 5](images/TurbulenciaSprint5.png)
 
-Como pode-se ver novos arquivos foram adicionados nessa sprint, esses arquivos foram classificados com qualidade "A", exceto alguns arquivos de testes unitários que foram classificados com qualidade "F", pois tiveram que ser testados vários caminhos do código.
+Como pode-se ver novos arquivos foram adicionados nessa _Sprint_, esses arquivos foram classificados com qualidade "A", exceto alguns arquivos de testes unitários que foram classificados com qualidade "F", pois tiveram que ser testados vários caminhos do código.
 
-# 5.4 Checkstyles
+# 5.4. Checkstyles
 
 ![Checkstyles 5](images/CheckstyleSprint5.png)
 
 Após a inclusão da ferramenta "RuboCop" na integração contínua, para que as histórias sejam dadas como concluída elas não podem mais haver ofensas. Assim mesmo com a adição de arquivos não é detectada nenhuma ofensa.
 
-# 5.5 Falhas de Segurança
+# 5.5. Falhas de Segurança
 
 ![Brakeman 5](images/BrakemanSprint5.png)
 
