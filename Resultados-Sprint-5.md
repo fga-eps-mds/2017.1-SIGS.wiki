@@ -69,6 +69,10 @@ Nessa Sprint foram concluídos 36 pontos. O _velocity_ do time pode ser visto no
 ![Coverage 5 Parte 1](images/coverall/coverage_sprint05_1.jpg)
 ![Coverage 5 Parte 2](images/coverall/coverage_sprint05_2.jpg)
 
+[Clique aqui para aumentar a imagem 1](images/coverall/coverage_sprint05_1.jpg)
+
+[Clique aqui para aumentar a imagem 2](images/coverall/coverage_sprint05_2.jpg)
+
 A cobertura dessa _Sprint_ 5 aumentou de 99.38% para 99.61% em relação a _Sprint_ 4, pois foram solucionados os problemas de testes de certos métodos, como por exemplo a helper de Turma, que a equipe estava com dificuldade para testar. Mas mesmo assim, as histórias que foram entregues foram implementadas e testadas.
 
 # 5.2. Complexidade Ciclomática (Flog) e Duplicações de Código (Flay)
@@ -126,6 +130,8 @@ Nessa _Sprint_ a complexidade de alguns arquivos foram mais altas, tal como por 
 # 5.3. Turbulência (Churn x Complexidade)
 
 ![Turbulencia 5](images/TurbulenciaSprint5.png)
+
+[Clique aqui para aumentar a imagem](images/TurbulenciaSprint5.png)
 
 Como pode-se ver novos arquivos foram adicionados nessa _Sprint_, esses arquivos foram classificados com qualidade "A", exceto alguns arquivos de testes unitários que foram classificados com qualidade "F", pois tiveram que ser testados vários caminhos do código.
 
