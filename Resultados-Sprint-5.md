@@ -14,7 +14,7 @@ Não houve histórias adicionadas nessa _Sprint_.
 
 # 3. Indicadores do processo
 ## 3.1. Análise do Scrum Master
-Nessa _sprint_ foi possivel visualizar uma maior integração entre a equipe, isso é visivel na conclusão da história de realizar alocação de turma, que vem sendo pendência deste a _sprint_ 2, poren ainda são detectados alguns pontos negativos como:
+Nessa _sprint_ foi possivel visualizar uma maior integração entre a equipe, isso é visivel na conclusão da história de realizar alocação de turma, que vem sendo pendência deste a _sprint_ 2, porem ainda são detectados alguns pontos negativos como:
 
 * Atrasos na submissão dos _pull requests_.
 * Trabalho ainda está atrasado.
@@ -36,8 +36,8 @@ Nessa Sprint foram concluídos 36 pontos. O _velocity_ do time pode ser visto no
 
 
 ## 3.5. Quadro de Conhecimento
-![quadro de conhecimentos](images/Conhecimento_inicio_s5.jpg)
-[Clique aqui para visualizar maior](images/Conhecimento_inicio_s5.jpg)
+![quadro de conhecimentos](images/Conhecimento_fim_s5.jpg)
+[Clique aqui para visualizar maior](images/Conhecimento_fim_s5.jpg)
 
 # 4. Retrospectiva
 ## 4.1. Pontos Positivos:
