@@ -39,7 +39,7 @@
 
 ### Sprint 6
 * [Planejamento](Planejamento-Sprint-6)
-* [[Resultados]]
+* [Resultados](Resultados-Sprint-6)
 
 ### Sprint 7
 * [Planejamento](Planejamento-Sprint-7)
