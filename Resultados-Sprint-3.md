@@ -94,6 +94,8 @@ Pode-se notar que no geral houve uma falta de comprometimento nesta _sprint_, ma
 
 ## 3.3. Analise do Product Owner
 
+Mediante as dificuldades enfrentadas na sprint 2 referentes ao alinhamento entre a visão do projeto da cliente com a equipe de desenvolvimento, essa sprint foi marcada pela remodelação e sincronização da visão da equipe sobre o software solicitado. Para tal, desenhou-se os processos de Alocar Sala e Solicitar Sala, os quais ilustraram de maneira clara quais e quando as regras de negócios deviam valer no sistema. Com a aprovação da cliente sobre os processos desenhados, a equipe voltou a desenvolver o software com segurança sobre o produto a ser entregue. Uma mudança adotada em relação as sprints anteriores, é que os processos foram modelados de uma visão genérica independente de como o sistema iria funcionar, o que possibilitou para a equipe o entendimento sobre o contexto do software. Em relação ao desenvolvimento das funcionalidades, a equipe passou a se comunicar bastante com a Product Owner, discutindo bem o protótipo e buscando atender a visão do usuário perante o sistema.
+
 ## 3.3. Burndown da sprint
 ![burndown](images/burndown_s3.png)
 
