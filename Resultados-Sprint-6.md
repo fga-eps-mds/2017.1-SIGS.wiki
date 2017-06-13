@@ -40,6 +40,9 @@ Nessa _Sprint_ foi pontuado 26 pontos do total de 34 pontos, uma pontuação med
 Mas a pesar da conclusão de algumas histórias, duas histórias não foram terminadas, sendo por causa do começo tardio ou a falta de experiência em testes. A história [EP01FE01US04 - Excluir alocação](https://github.com/fga-gpp-mds/2017.1-SIGS/issues/52) e a [EP02FE05US29 - Gerar relatório de turmas API](https://github.com/fga-gpp-mds/2017.1-SIGS/issues/55) foi implementada no final da semana faltando apenas os testes unitários e testes de aceitação.
 
 ## 3.2. Análise do Product Owner
+Analisando a entrega de _issues_ que ficaram por muito tempo como dívidas, esta _Sprint_ obteve destaque pela pontuação das histórias entregues serem relativamente altas. Os protótipos realizados forem apresentados em tempo hábil para as devidas análises e correções. Todas as Histórias de Usuário entregues tiverem os respectivos protótipos aprovados.
+
+A cliente aprovou os protótipos e o desenvolvimento do software em geral e a equipe obteve feedback sobre o trabalho realizado e sua devida validação.
 
 
 
