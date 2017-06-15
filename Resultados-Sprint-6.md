@@ -62,9 +62,9 @@ Nessa _Sprint_ foram concluídos 26 pontos. O _velocity_ do time pode ser visto 
 
 ## 3.5. Quadro de Conhecimento
 
-![quadro de conhecimentos](images/Conhecimento_inicio_s6.jpg)
+![quadro de conhecimentos](images/Conhecimento_fim_s6.jpg)
 
-[Clique aqui para visualizar maior](images/Conhecimento_inicio_s6.jpg)
+[Clique aqui para visualizar maior](images/Conhecimento_fim_s6.jpg)
 
 # 4. Retrospectiva
 

@@ -149,3 +149,9 @@ Eu, como usuário desejo visualizar o que está alocado em um determinado horár
 |![presente](images/presente.png)|[Rodrigo Dadamos Lopes da Silva](https://github.com/Rdadamos)|
 |![ausente](images/ausente.png)|[Vinícius da Silva Carvalho](https://github.com/vinisilvacar)|
 |![presente](images/presente.png)|[Vinicius Pinheiro da Silva Correa](https://github.com/vinypinheiro)|
+
+# 6. Quadro de conhecimento do Inicio da Sprint
+
+![quadro de conhecimentos](images/Conhecimento_inicio_s6.jpg)
+
+[Clique aqui para visualizar maior](images/Conhecimento_inicio_s6.jpg)
