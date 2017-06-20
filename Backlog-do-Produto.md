@@ -3,6 +3,7 @@
 |**08/05/17**| Vinícius Pinheiro    | 0.1  | Criação   |
 |**08/05/17**| Vinícius Pinheiro    | 0.2  | Adicionando Histórias Técnicas   |
 |**13/05/17**| Vinícius Pinheiro    | 0.3  | Atualização do backlog com a versão pós sprint 2 |
+|**19/06/17**| Vinícius Carvalho    | 1.0  | Atualização do backlog com a versão pós sprint 3 - Repontuação |
 
 # 1. Backlog do Produto
 
