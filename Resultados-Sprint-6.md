@@ -89,12 +89,12 @@ Nessa _Sprint_ foram concluídos 26 pontos. O _velocity_ do time pode ser visto 
 
 # 5.1. Cobertura de Testes
 
-![Coverage 6 Parte 1](images/coverage_06_02_01.png)
-![Coverage 6 Parte 2](images/coverage_06_02_02.png)
+![Coverage 6 Parte 1](images/coverage_06_02_02.png)
+![Coverage 6 Parte 2](images/coverage_06_02_01.png)
 
-[Clique aqui para aumentar a imagem 1](images/coverage_06_02_01.png)
+[Clique aqui para aumentar a imagem 1](images/coverage_06_02_02.png)
 
-[Clique aqui para aumentar a imagem 2](images/coverage_06_02_02.png)
+[Clique aqui para aumentar a imagem 2](images/coverage_06_02_01.png)
 
 A cobertura dessa _Sprint_ 6 aumentou de 99.61% para 99.68% em relação a _Sprint_ 5, pois foram implementadas novas histórias que a cobertura de testes atingiu 100% elevando a cobertura total a subi 0,7% em relação a anterior.
 
