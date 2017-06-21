@@ -43,6 +43,10 @@
 
 ### Sprint 7
 * [Planejamento](Planejamento-Sprint-7)
+* [Resultados](Resultados-Sprint-7)
+
+### Sprint 8
+* [[Planejamento]]
 * [[Resultados]]
 
 

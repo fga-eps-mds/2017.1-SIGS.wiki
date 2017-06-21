@@ -34,7 +34,9 @@ Total de pontos concluídos:
 ![Coverage 7 Parte 3](images/CoberturaSprint7_3.png)
 
 [Clique aqui para aumentar a imagem 1](images/CoberturaSprint7_1.png)
+
 [Clique aqui para aumentar a imagem 2](images/CoberturaSprint7_2.png)
+
 [Clique aqui para aumentar a imagem 3](images/CoberturaSprint7_3.png)
 
 A cobertura dessa _Sprint_ atingiu os 100% pois um membro do time descobriu como cobrir as linhas que aplicavam o render de dentro das _helpers_.
