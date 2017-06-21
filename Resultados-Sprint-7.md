@@ -1,0 +1,115 @@
+# 1 Resultados da _Sprint_
+
+|ID            |História                             |Status  |
+|:------------:| ----------------------------------- | ------ |
+| | | |
+
+Total de pontos concluídos:
+# 2. Histórias Adicionadas
+
+# 3. Indicadores do processo
+## 3.1. Análise do Scrum Master
+
+## 3.3. Análise do Product Owner
+
+## 3.3. _Burndown_ da _Sprint_
+
+## 3.4. _Velocity_ da _Sprint_
+
+## 3.5. Quadro de Conhecimento
+
+# 4. Retrospectiva
+## 4.1. Pontos Positivos:
+
+## 4.2. Pontos Negativos:
+
+## 4.3. Melhorias:
+
+# 5. Métricas
+
+# 5.1. Cobertura de Testes
+
+![Coverage 7 Parte 1](images/CoberturaSprint7_1.png)
+![Coverage 7 Parte 2](images/CoberturaSprint7_2.png)
+![Coverage 7 Parte 3](images/CoberturaSprint7_3.png)
+
+[Clique aqui para aumentar a imagem 1](images/CoberturaSprint7_1.png)
+[Clique aqui para aumentar a imagem 2](images/CoberturaSprint7_2.png)
+[Clique aqui para aumentar a imagem 3](images/CoberturaSprint7_3.png)
+
+A cobertura dessa _Sprint_ atingiu os 100% pois um membro do time descobriu como cobrir as linhas que aplicavam o render de dentro das _helpers_.
+
+# 5.2. Complexidade Ciclomática (Flog) e Duplicações de Código (Flay)
+
+|          Arquivo        |Flog|Flay|
+|-------------------------|:--:|:--:|
+|administrative_assistants_controller|6.3|0|
+|allocation_extension_controller|6.7|0|
+|allocations_controller|14.7|0|
+|application_controller.rb|6.0|0|
+|extensions_controller|6.0|19|
+|parsers_controller|4.6|0|
+|periods_controller|5.5|0|
+|prepare_solicitations_to_save|17.5|0|
+|reports_controller|12.9|0|
+|reports_disciplines_controller|16.2|0|
+|reports_school_rooms_controller|2.8|0|
+|rooms_controller|8.6|0|
+|schedule|5.6|0|
+|school_rooms_controller|10.2|0|
+|sessions_controller|8.5|0|
+|solicitation_controller|14.2|0|
+|table_room|22.3|0|
+|users_controller|14.4|0|
+|application_helper|7.0|0|
+|categories_controller|1.0|0|
+|coordinator_helper|10.0|0|
+|courses_helper|10.0|0|
+|school_rooms_helper|2.9|0|
+|sessions_helper|5.3|0|
+|administrative_assistant|0|0|
+|all_allocation_date|0|0|
+|allocation|0|0|
+|allocation_extension|0|0|
+|application_record|0|0|
+|building|2.5|0|
+|category|0|0|
+|coordinator|0|0|
+|course|0|0|
+|deg|0|0|
+|department|0|0|
+|discipline|0|0|
+|extension|0|0|
+|parser|11.6|0|
+|period|6.0|0|
+|room|0|0|
+|room_solicitation|10.3|0|
+|school_room|17.0|0|
+|solicitation|17.0|0|
+|user|0|0|
+
+Nessa _Sprint_ a complexidade se manteve dentro dos conformes, contudo as duplicações tiveram uma melhora nas classes onde tiveram alterações devido as histórias desta sprint. Com a histórioa de adicionar o usuário DEG os desenvolvedores presaram pela qualidade reduzindo a 0 (zero) as duplicações desta classe que mantinha um índice de duplicação inaceitável segundo os indicadores.
+
+# 5.3. Turbulência (Churn x Complexidade)
+
+![Turbulencia 7](images/TurbulenciaSprint7.png)
+
+[Clique aqui para aumentar a imagem](images/TurbulenciaSprint7.png)
+
+Como pode-se ver em relação a _Sprint_ anterior houve uma melhora em alguns arquivos principalmente que partiram de "D" para "C". O aumento na quantidade de "F" ocorreu por causa dos arquivos de teste, tanto unitário quanto de aceitação.
+
+# 5.4. Checkstyles
+
+![Checkstyles 7](images/CheckstyleSprint7.png)
+
+Houveram alguns problemas com as definições da folha de estilo e para alguns arquivos foi necessário, para que a historia fosse concluída, algumas de suas métricas adicionadas à excessões. Essa decisão foi tomada, pois a conclusão dessas histórias eram primordiais e algumas definições da folha de estilo impediam a conclusão a tempo da _Sprint_. O tracker desta então propôs para a _Sprint_ final uma história técnica para adequar estas classes à folha de estilo. Estas classes são a allocations_controller e a solicitation_controller.
+
+# 5.5. Falhas de Segurança
+
+![Brakeman 7](images/BrakemanSprint7.png)
+
+A segurança do projeto se manteve comprometida na classe _ReportsDisciplinesController_, mas foi proposto que o problema de sql injection fosse resolvido na última _sprint_.
+
+# 5.6 Smells
+
+Nos arquivos editados nesta _Sprint_ foi notório que obtiveram algumas Smells, contudo o numero foi controlado devido a estas não impactarem no projeto de maneira significativa.
