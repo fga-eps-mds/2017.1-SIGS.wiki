@@ -2,9 +2,15 @@
 
 |ID            |História                             |Status  |
 |:------------:| ----------------------------------- | ------ |
-| | | |
+|EP01FE07US36|Alterar tipos de usuário|Concluído|
+|EP02FE05US20|Autenticar (tokens) para API|Concluído|
+|FE08TS08|Refatorar Views |Concluído|
+|FE08TS09|Alterar view de Turma|Concluído|
+|EP01FE01US08|Visualizar solicitações de alocação|Concluído|
+|EP01FE01US04|Excluir alocação (Dívida)|Concluído|
+|EP01FE04US32|Adicionar filtros no visualizar sala|Não Concluído|
 
-Total de pontos concluídos:
+Total de pontos concluídos:38
 # 2. Histórias Adicionadas
 
 # 3. Indicadores do processo
@@ -20,7 +26,15 @@ Dessa forma pode ser concluído que a grupo amadureceu muito, mas há ainda prob
 
 ## 3.3. _Burndown_ da _Sprint_
 
+![burndown](images/burndown/BurnDownSprint7.png)
+
+[Clique aqui para ver maior](images/burndown/BurnDownSprint7.png)
+
 ## 3.4. _Velocity_ da _Sprint_
+
+![velocity](images/velocity_s7.png)
+
+[Clique aqui para ver maior](images/velocity_s7.png)
 
 ## 3.5. Quadro de Conhecimento
 
