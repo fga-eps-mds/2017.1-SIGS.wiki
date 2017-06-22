@@ -19,11 +19,13 @@ A sprint, no geral, foi produtiva, mas lenta. De acordo com o BurnDown, as hist�
 A sprint se caracterizou por uma melhor organização se comparado a sprint 0, porém as entregas das histórias ficou para ultima hora, deste modo não foi apresentado melhorias para a cliente na reunião semanal que aconteceu na sexta feira a tarde, um dos fatores destes atrasos se dá pelo fato de uma decisão da equipe de realizar o prototipo de forma incremental, uma vez que os integrantes só estão conseguindo entregar o mesmo depois de tres dias do planejamento sobrando só quatro para a implementação e testes.
 
 ## 2.3. Burndown da sprint
+![burndown](images/burndown_s1.png)
+[Clique aqui para visualizar maior](images/burndown_s1.png)
 
 ## 2.4. Velocity da Sprint
-
 Nesta sprint, o Velocity da equipe foi de 37 pontos.
-O velocity total é de 23,5 pontos.
+![velocity](images/velocity_s1.png)
+[Clique aqui para visualizar maior](images/velocity_s1.png)
 
 ## 2.5. Quadro de Conhecimento
 
