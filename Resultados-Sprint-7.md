@@ -10,6 +10,10 @@ Total de pontos concluídos:
 # 3. Indicadores do processo
 ## 3.1. Análise do Scrum Master
 
+  Nessa sprint foi feita uma adaptação no andamento do projeto em relação a metodologia ágil, em que o scrum master também fez o papel de desenvolvedor, pelo fato de alguns integrantes do grupo de desenvolvimento estarem compromissados durante a semana da sprint e assim não poderem estar 100% envolvidos e responsabilizados pela entrega das historias. 
+  Houve um maior comprometimento por boa parte dos responsáveis pelas entregas das historias, que foram concluídas em sua maioria, ficando apenas uma como divida para próxima sprint. Também foi notado maior aprofundamento em analises do estado do projeto por parte do tracker. 
+  Dessa forma pode ser concluído que a grupo amadureceu muito, mas há ainda problema de comprometimento e comunicação por parte de poucos.
+ 
 ## 3.3. Análise do Product Owner
 
 ## 3.3. _Burndown_ da _Sprint_
