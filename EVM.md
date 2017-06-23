@@ -8,7 +8,7 @@ Todo o custo da Release foi feito sobre a definição de esforço. Esta definiç
 
 Foi feito para definição do custo, o valor do ponto que é baseado sob a razão do orçamento da release pelo somatório do total de pontos.
 
-  Caso o time efetue a repontuação das histórias, o somatório dos pontos será alterado e consequentemente o valor do ponto.
+Caso o time efetue a repontuação das histórias, o somatório dos pontos será alterado e consequentemente o valor do ponto.
 
 # 2. Tipos de Pontos em uma Sprint
 * **Pontos** **Planejados** **(US):** São todos os pontos de _User_ _Stories_ que foram planejadas serem feitas na _Sprint_;
@@ -19,44 +19,47 @@ Foi feito para definição do custo, o valor do ponto que é baseado sob a razã
 
 # 3. Cálculos:
 
-* **Porcentagem** **Planejada** **de** **Concluído** **do** **Projeto:**
+* **Porcentagem** **Planejada** **Concluído** **do** **Projeto:**
 
 ![concluido planejado](images/f_concluido_planejado.png)
 
-* **Porcentagem** **Real** **de** **Concluído** **do** **Projeto:**
+* **Porcentagem** **Real** **Concluído** **do** **Projeto:**
 
 ![concluido real](images/f_concluido_total.png)
 
 * **Custo** **Planejado** **da** **Sprint:**
 
-![Valor Planejado sprint](images/f_valor_planejado_sprint.png)
+![Valor Planejado sprint](images/evm/f_valor_planejado_sprint.png)
 
 * **Custo** **Planejado** **do** **Projeto:**
 
-![Valor Planejado total](images/f_valor_planejado_total.png)
+![Valor Planejado total](images/evm/f_valor_planejado_total.png)
 
 * **Valor** **Agregado** **da** **Sprint:**
 
-![Valor agregado sprint](images/f_valor_agregado_sprint.png)
+![Valor agregado sprint](images/evm/f_valor_agregado_sprint.png)
 
 * **Valor** **Agregado** **do** **Projeto:**
 
-![Valor agregado total](images/f_valor_agregado_total.png)
+![Valor agregado total](images/evm/f_valor_agregado_total.png)
 
 * **Custo** **Real** **da** **Sprint:**
 
-![Valor real sprint](images/f_valor_real_sprint.png)
+![Valor real sprint](images/evm/f_valor_real_sprint.png)
 
 * **Custo** **Real** **do** **Projeto:**
 
-![Valor real total](images/f_valor_real_total.png)
+![Valor real total](images/evm/f_valor_real_total.png)
 
 # 4. Justificativa dos Cálculos
 
 ## 4.1. Valor Planejado
+Para a equipe ficou definido que o valor planejado deve quantificar todos os pontos planejados (que não são dívidas) que foram adicionados na _Sprint_ na reunião de planejamento. Sendo assim os pontos que são utilizados para este cálculo são: **Pontos** **Planejados** **(US)** e **Pontos** **Planejados** **(TS)**. As TS entram no planejado, pois é um esforço que o time terá que fazer para a conclusão da _Sprint_ e este esforço na reunião de planejamento já é considerado.
 
 ## 4.2. Valor Agregado
+O valor agregado é considerado apenas pontos que em sua entrega criem um impacto funcional no cliente e que não seja fruto de historias geradas devido a falhas de desenvolvimento (TS). Sendo assim os pontos que são utilizados para este cálculo são: **Pontos** **Planejados** **(US)**, **Pontos** **Adicionados** **(Dívida US)** e **Pontos** **Adicionados** **(US)**.
 
 ## 4.3. Valor Real
+Para o calculo do valor real foram utilizados todos os pontos concluídos do projeto. Tomamos esta definição do calculo, pois assumimos que o valor real é dado sobre o esforço do time. Como todos os pontos concluídos refletem no esforço que o time teve até o momento, foi definido ele para o cálculo do valor real.
 
 # 5. Custo da Release

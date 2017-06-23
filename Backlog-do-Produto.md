@@ -3,6 +3,7 @@
 |**08/05/17**| Vinícius Pinheiro    | 0.1  | Criação   |
 |**08/05/17**| Vinícius Pinheiro    | 0.2  | Adicionando Histórias Técnicas   |
 |**13/05/17**| Vinícius Pinheiro    | 0.3  | Atualização do backlog com a versão pós sprint 2 |
+|**19/06/17**| Vinícius Carvalho    | 1.0  | Atualização do backlog com a versão pós sprint 3 - Repontuação |
 
 # 1. Backlog do Produto
 
@@ -28,9 +29,16 @@ A coluna prioridade varia de 1 (Extremamente importante) até 29 (Não tão impo
   <th>Prioridade</th>
 </tr>
 <tr>
-  <td rowspan="25">EP01 - Coordenação de alocação</td>
+  <td rowspan="27">EP01 - Coordenação de alocação</td>
+  <td rowspan="1">FE07 - Gerenciar usuários</td>
+  <td>TS12 - Alterar tipos de usuário</td>
+  <td>21</td>
+  <td>Adicionada</td>
+  <td></td>
+</tr>
+<tr>
   <td rowspan="10">FE01 - Gerenciar alocações</td>
-  <td>US01 - Realizar alocação</td>
+  <td>US01 - Realizar alocação de Turma (Graduação)</td>
   <td>21</td>
   <td>Pendente</td>
   <td>1</td>
@@ -90,7 +98,7 @@ A coluna prioridade varia de 1 (Extremamente importante) até 29 (Não tão impo
   <td>3</td>
 </tr>
 <tr>
-<td rowspan="4">FE02 - Manter Turma</td>
+<td rowspan="5">FE02 - Manter Turma</td>
   <td>US09 - Cadastrar turma</td>
   <td>5</td>
   <td>Concluída</td>
@@ -113,6 +121,12 @@ A coluna prioridade varia de 1 (Extremamente importante) até 29 (Não tão impo
   <td>1</td>
   <td>Pendente</td>
   <td>9</td>
+</tr>
+<tr>
+  <td>TS11 - Alterar Regra de Negócio</td>
+  <td>5</td>
+  <td>Adicionada</td>
+  <td></td>
 </tr>
 <tr>
 <td rowspan="5">FE03 - Gerar relatório</td>
