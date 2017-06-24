@@ -59,7 +59,7 @@ Eu, como assistente administrativo ou coordenandor, desejo permitir uma alocaç�
 ## 3.2. [EP01FE01TS11 - Refatorar allocation controller](https://github.com/fga-gpp-mds/2017.1-SIGS/issues/78) (8pt)
 
 ### 3.2.1. Technical Story
-Eu como desenvolvedor, desejo refatorar as views do projeto, para que esse seja adequado ao pedido do cliente.
+Eu como desenvolvedor, desejo refatorar a  allocation controller com a finalidade de melhorar a qualidade de código
 
 ### 3.2.2. Responsáveis
 * [Francisco Wallacy Coutinho Braz](https://github.com/wallacybraz)
