@@ -136,7 +136,7 @@ Como pode-se ver em relação a _Sprint_ anterior houve uma melhora em alguns ar
 
 # 5.4. Checkstyles
 
-![Checkstyles 8](images/CheckstyleSprint8.png)
+![Checkstyles 8](images/rubocop_08.png)
 
 # 5.5. Falhas de Segurança
 
