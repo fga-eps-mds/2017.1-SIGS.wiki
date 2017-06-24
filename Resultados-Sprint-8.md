@@ -35,7 +35,7 @@ Nessa _Sprint_ foram concluídos 42 pontos. O _velocity_ do time pode ser visto 
 [Clique aqui para ver maior](images/velocity_s8.png)
 
 ## 3.5. Quadro de Conhecimento
-Ao final dessa_Sprint_ obteve-se o seguinte quadro de conhecimentos da equipe. 
+Ao final dessa _Sprint_ obteve-se o seguinte quadro de conhecimentos da equipe. 
 ![quadro de conhecimentos](images/Conhecimento_fim_s8.jpg)
 
 [Clique aqui para ver maior](images/Conhecimento_fim_s8.jpg)
