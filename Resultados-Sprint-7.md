@@ -66,6 +66,10 @@ Em relação as apresentações do protótipo das histórias de usuários, ocorr
 
 ## 3.5. Quadro de Conhecimento
 
+![quadro de conhecimentos](images/Conhecimento_fim_s7.jpg)
+
+[Clique aqui para visualizar maior](images/Conhecimento_fim_s7.jpg)
+
 # 4. Retrospectiva
 ## 4.1. Pontos Positivos:
 
