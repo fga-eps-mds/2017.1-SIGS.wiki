@@ -34,6 +34,7 @@ Total de pontos concluídos:42
 [Clique aqui para ver maior](images/velocity_s8.png)
 
 ## 3.5. Quadro de Conhecimento
+[Clique aqui para ver maior](images/Conhecimento_fim_s8.jpg)
 
 # 4. Retrospectiva
 ## 4.1. Pontos Positivos:
