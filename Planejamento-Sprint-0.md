@@ -1,3 +1,7 @@
+| Data       | Responsável   |Versão| Mudança realizada              |  
+|------------|---------------|------|--------------------------------|
+|**23/06/17**| Lucas Andrade    | 1.0  | Atualizando template do documento com os demais |
+
 # Planejamento Sprint 0
 
 ## Papéis
