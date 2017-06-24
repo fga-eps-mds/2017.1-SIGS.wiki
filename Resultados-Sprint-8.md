@@ -115,7 +115,7 @@ A cobertura de testes permaneceu em 100%, indicando que todas as linhas de códi
 |solicitation|17.0|0|
 |user|0|0|
 
-Nessa _Sprint_ a complexidade se manteve dentro dos conformes, contudo as duplicações tiveram uma melhora nas classes onde tiveram alterações devido as histórias desta sprint. Com a histórioa de adicionar o usuário DEG os desenvolvedores presaram pela qualidade reduzindo a 0 (zero) as duplicações desta classe que mantinha um índice de duplicação inaceitável segundo os indicadores.
+Nessa _Sprint_ o nível da complexidade permmaneceu aceitável, abaixo de 25, contudo as duplicações tiveram uma melhora nas classes onde tiveram alterações devido as histórias desta sprint, porém em duas observou-se o aumento da duplicação com inserção de novas funcionalidades na controladora. 
 
 # 5.3. Turbulência (Churn x Complexidade)
 
