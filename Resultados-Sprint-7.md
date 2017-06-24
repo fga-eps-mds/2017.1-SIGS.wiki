@@ -13,6 +13,31 @@
 Total de pontos concluídos:38
 # 2. Histórias Adicionadas
 
+## 2.1. [EP01FE01US04 - Excluir alocação](https://github.com/fga-gpp-mds/2017.1-SIGS/issues/52) (5pt)
+
+### 2.1.1. User Story
+Eu como coordenação ou Prefeitura desejo excluir uma alocação feita por mim antes, a fim de garantir a veracidade das alocações.
+
+### 2.1.2. Critérios de Aceitação
+* O usuário pode escolher qual tipo de exclusão ele pode executar, como excluir alocações de um dia, de uma sala ou uma única alocação específica.
+
+### 2.1.3. Responsáveis
+* [Bruno Matias Casas](https://github.com/Matias0422)
+* [Francisco Wallacy Coutinho Braz](https://github.com/wallacybraz)
+
+## 2.2. [EP01FE04US32 - Adicionar filtros no visualizar sala](https://github.com/fga-gpp-mds/2017.1-SIGS/issues/36) (3pt)
+
+### 2.2.1. User Story
+Eu como Coordenação e PRC desejo filtrar salas com a finalidade de melhorar a facilidade e rapidez da busca das salas.
+
+### 2.2.2. Critérios de Aceitação
+* O usuário deve estar logado
+* O usuário pode filtrar por nome, ala, prédio, vagas, categoria e funcionamento da sala
+
+### 2.2.3. Responsáveis
+* [Vinicius da Silva Carvalho](https://github.com/vinisilvacar)
+* [Ateldy Borges Brasil Filho](https://github.com/ateldyfilho)
+
 # 3. Indicadores do processo
 ## 3.1. Análise do Scrum Master
 

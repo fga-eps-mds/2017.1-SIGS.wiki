@@ -77,48 +77,48 @@ A cobertura de testes permaneceu em 100%, indicando que todas as linhas de códi
 
 # 5.2. Complexidade Ciclomática (Flog) e Duplicações de Código (Flay)
 
-|          Arquivo        |Flog|Flay|
-|-------------------------|:--:|:--:|
-|administrative_assistants_controller|6.3|0|
-|allocation_extension_controller|6.7|0|
-|allocations_controller|14.7|0|
-|application_controller.rb|6.0|0|
-|extensions_controller|6.0|19|
-|parsers_controller|4.6|0|
-|periods_controller|5.5|0|
-|prepare_solicitations_to_save|17.5|0|
-|reports_controller|12.9|0|
-|reports_disciplines_controller|16.2|0|
-|reports_school_rooms_controller|2.8|0|
-|rooms_controller|8.6|0|
-|schedule|5.6|0|
-|school_rooms_controller|10.2|0|
-|sessions_controller|8.5|0|
-|solicitation_controller|14.2|0|
-|table_room|22.3|0|
-|users_controller|14.4|0|
-|application_helper|7.0|0|
-|categories_controller|1.0|0|
-|coordinator_helper|10.0|0|
-|courses_helper|10.0|0|
-|school_rooms_helper|2.9|0|
-|sessions_helper|5.3|0|
-|administrative_assistant|0|0|
-|all_allocation_date|0|0|
-|allocation|0|0|
-|allocation_extension|0|0|
-|application_record|0|0|
-|building|2.5|0|
-|category|0|0|
-|coordinator|0|0|
-|course|0|0|
-|deg|0|0|
-|department|0|0|
-|discipline|0|0|
-|extension|0|0|
-|parser|11.6|0|
-|period|6.0|0|
-|room|0|0|
+|          Arquivo                           |Flog|Flay|
+|--------------------------------------------|:--:|:--:|
+|administrative_assistants_controller        |6.5 |0   |
+|allocation_extension_controller             |6.7 |0   |
+|allocations_controller                      |14.7|0   |
+|application_controller                      |6.0 |0   |
+|extensions_controller                       |6.0 |19  |
+|parsers_controller                          |4.6 |0   |
+|periods_controller                          |5.5 |0   |
+|prepare_solicitations_to_save               |17.5|0   |
+|reports_controller                          |12.9|0   |
+|reports_disciplines_controller              |16.2|0   |
+|reports_school_rooms_controller             |2.8 |0   |
+|rooms_controller                            |9.6 |0   |
+|schedule                                    |5.6 |0   |
+|school_rooms_controller                     |9.9 |0   |
+|sessions_controller                         |8.5 |0   |
+|solicitation_controller                     |14.4|0   |
+|table_room                                  |22.3|0   |
+|users_controller                            |14.9|0   |
+|application_helper                          |7.0 |0   |
+|categories_controller                       |5.1 |19  |
+|coordinator_helper                          |10.0|0   |
+|courses_helper                              |10.0|0   |
+|school_rooms_helper                         |2.9 |0   |
+|sessions_helper                             |5.3 |0   |
+|administrative_assistant                    |0   |0   |
+|all_allocation_date                         |0   |0   |
+|allocation                                  |0   |0   |
+|allocation_extension                        |0   |0   |
+|application_record                          |0   |0   |
+|building                                    |2.5 |0   |
+|category                                    |0   |0   |
+|coordinator                                 |0   |0   |
+|course                                      |0   |0   |
+|deg                                         |0   |0   |
+|department                                  |0   |0   |
+|discipline                                  |0   |0   |
+|extension                                   |0   |0   |
+|parser                                      |11.6|0   |
+|period                                      |6.0 |0   |
+|room                                        |0   |0   |
 |room_solicitation|10.3|0|
 |school_room|17.0|0|
 |solicitation|17.0|0|
