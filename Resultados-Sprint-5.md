@@ -146,7 +146,7 @@ Após a inclusão da ferramenta "RuboCop" na integração contínua, para que as
 
 ![Brakeman 5](images/BrakemanSprint5.png)
 
-A segurança do projeto continua a mesma desde a primeira _release_ do projeto
+A segurança do projeto se manteve comprometida na classe _ReportsDisciplinesController_, mas foi proposto que o problema de sql injection fosse resolvido na última _sprint_.
 
 # 5.6 Smells
 
