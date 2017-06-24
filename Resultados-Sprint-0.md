@@ -21,17 +21,20 @@ A sprint ocorreu relativamente de acordo com o esperado. Foi planejado uma sprin
 
 ## 2. Gráfico do BurnDown
 ![Gráfico Real e Planejado vs Dias](https://raw.githubusercontent.com/wiki/fga-gpp-mds/Grupo---7-GPP-MDS/images/burndown_s0.png)
+
 [Clique aqui para ver maior](https://raw.githubusercontent.com/wiki/fga-gpp-mds/Grupo---7-GPP-MDS/images/burndown_s0.png)
 
 
 ## 3. Velocity
 ![Velocity da sprint 0](https://raw.githubusercontent.com/wiki/fga-gpp-mds/Grupo---7-GPP-MDS/images/velocity_s0.png)
+
 [Clique aqui para ver maior](https://raw.githubusercontent.com/wiki/fga-gpp-mds/Grupo---7-GPP-MDS/images/velocity_s0.png)
 
 
 ## 4. Quadro de conhecimento
 
 ![Quadro de conhecimento no final da sprint 0](https://raw.githubusercontent.com/wiki/fga-gpp-mds/Grupo---7-GPP-MDS/images/conhecimento_fim_s0.jpg)
+
 [Clique aqui para ver maior](https://raw.githubusercontent.com/wiki/fga-gpp-mds/Grupo---7-GPP-MDS/images/conhecimento_fim_s0.jpg)
 
 
@@ -62,6 +65,7 @@ A sprint ocorreu relativamente de acordo com o esperado. Foi planejado uma sprin
 
 ### 6.1 Cobertura de Testes
 ![Cobertura](images/coberturasprint0.png)
+
 [Clique aqui para ver maior](images/coberturasprint0.png)
 
 De acordo com o a cobertura, ainda não conseguimos alcançar a cobertura de testes de 100%, devido a algumas dificuldades de teste em determinados pontos. Foram definidas histórias técnicas para completar os testes unitários e de aceitação, sendo que nesta sprint somente os de aceitação foram concluídos.
@@ -99,6 +103,7 @@ Devido as histórias técnicas definidas para refatoração das models e helpers
 
 ### 6.3 Turbulência (*Churn* x Complexidade)
 ![Turbulência](images/turbulenciasprint0.png)
+
 [Clique aqui para ver maior](images/turbulenciasprint0.png)
 
 De acordo com os apontamentos do gráfico, ainda existem problemas significativos no arquivo "UsersController.rb", o que é justificado pela não conclusão da história técnica de refatoração das controllers.
@@ -116,6 +121,7 @@ A ferramenta rubocop foi configurada para considerar arquivos relevantes ao proj
 Nenhuma falha havia sido identificada na análise das falhas de segurança ao final da primeira release, e o resultado permanece o mesmo.
 
 ![Brakeman](images/brakemansprint0.png)
+
 [Clique aqui para ver maior](images/brakemansprint0.png)
 
 
