@@ -4,15 +4,13 @@
 |:----------:| ----------------------------------------------- | --------- |
 |EP01FE01US26|Permitir Alocação                                |Concluído  |
 |EP01FE04US32|Adicionar filtros no visualizar sala             |Concluído  |
-
 |EP02FE05US21|Gerar relatórios de alocação por departamento API|Concluído  |
 |EP02FE05US22|Gerar relatórios de alocação por disciplina API  |Concluído  |
 |EP02FE05US23|Gerar relatórios de alocação por prédio API      |Concluído  |
 |EP02FE05US24|Gerar relatórios de alocação por sala API        |Concluído  |
 |EP02FE05US29|Gerar relatórios de turmas API                   |Concluído  |
-
-|EP01FE07TS10|Refatorar validação Cadastrar |Concluído|
-|EP01FE01TS11|Refatorar _allocation controller_ |Concluído|
+|EP01FE07TS10|Refatorar validação Cadastrar                    |Concluído  |
+|EP01FE01TS11|Refatorar _allocation controller_                |Concluído  |
 
 Total de pontos concluídos:42
 
