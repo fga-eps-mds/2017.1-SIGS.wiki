@@ -16,13 +16,16 @@ Total de pontos concluídos:38
 # 3. Indicadores do processo
 ## 3.1. Análise do Scrum Master
 
-Nessa sprint foi feita uma adaptação no andamento do projeto em relação a metodologia ágil, em que o scrum master também fez o papel de desenvolvedor, pelo fato de alguns integrantes do grupo de desenvolvimento estarem compromissados durante a semana da sprint e assim não poderem estar 100% envolvidos e responsabilizados pela entrega das historias. 
+Nessa sprint foi feita uma adaptação no andamento do projeto em relação a metodologia ágil, em que o scrum master também fez o papel de desenvolvedor, pelo fato de alguns integrantes do grupo de desenvolvimento estarem compromissados durante a semana da sprint e assim não poderem estar 100% envolvidos e responsabilizados pela entrega das historias.
 
-Houve um maior comprometimento por boa parte dos responsáveis pelas entregas das historias, que foram concluídas em sua maioria, ficando apenas uma como divida para próxima sprint. Também foi notado maior aprofundamento em analises do estado do projeto por parte do tracker. 
+Houve um maior comprometimento por boa parte dos responsáveis pelas entregas das historias, que foram concluídas em sua maioria, ficando apenas uma como divida para próxima sprint. Também foi notado maior aprofundamento em analises do estado do projeto por parte do tracker.
 
 Dessa forma pode ser concluído que a grupo amadureceu muito, mas há ainda problema de comprometimento e comunicação por parte de poucos.
- 
+
 ## 3.3. Análise do Product Owner
+Nessa sprint como foram feitas histórias técnicas para a refatoração da *view*, assim o protótipo teve que ser mudado. As mudanças feitas na sprint teve como propósito adequar o projeto, de maneira visual, ao pedidos do cliente.
+
+Em relação as apresentações do protótipo das histórias de usuários, ocorreu um pequeno imprevisto, pois o membro da equipe responsável por essa avaliação, não pode avaliar, pois houve um problema com sua máquina de trabalho.
 
 ## 3.3. _Burndown_ da _Sprint_
 
@@ -41,9 +44,19 @@ Dessa forma pode ser concluído que a grupo amadureceu muito, mas há ainda prob
 # 4. Retrospectiva
 ## 4.1. Pontos Positivos:
 
+* Maior comprometimento com as histórias.
+* Somente um história não foi concluída do total de oito histórias.
+* Nivelamento de conhecimento entre as duplas de pareamento.
+
 ## 4.2. Pontos Negativos:
 
+* Dificuldade de pareamento entre algumas duplas.
+* Começo tardio da implementação de certas histórias.
+* A história [EP01FE04US32 - Adicionar filtros no visualizar sala](https://github.com/fga-gpp-mds/2017.1-SIGS/issues/36) não foi concluída.
+
 ## 4.3. Melhorias:
+
+* Começar histórias no início da _sprint_.
 
 # 5. Métricas
 
@@ -65,10 +78,13 @@ A cobertura dessa _Sprint_ atingiu os 100% pois um membro do time descobriu como
 
 |          Arquivo        |Flog|Flay|
 |-------------------------|:--:|:--:|
+|apis_controller|8.0|0|
 |administrative_assistants_controller|6.3|0|
 |allocation_extension_controller|6.7|0|
 |allocations_controller|14.7|0|
+|api_users_controller|8.3|0|
 |application_controller.rb|6.0|0|
+|categories_controller.rb|5.1|19|
 |extensions_controller|6.0|19|
 |parsers_controller|4.6|0|
 |periods_controller|5.5|0|
@@ -83,8 +99,9 @@ A cobertura dessa _Sprint_ atingiu os 100% pois um membro do time descobriu como
 |solicitation_controller|14.2|0|
 |table_room|22.3|0|
 |users_controller|14.4|0|
+|apis_helper|0.0|0|
 |application_helper|7.0|0|
-|categories_controller|1.0|0|
+|categories_helper|1.0|0|
 |coordinator_helper|10.0|0|
 |courses_helper|10.0|0|
 |school_rooms_helper|2.9|0|
@@ -93,6 +110,7 @@ A cobertura dessa _Sprint_ atingiu os 100% pois um membro do time descobriu como
 |all_allocation_date|0|0|
 |allocation|0|0|
 |allocation_extension|0|0|
+|api_user|0|0|
 |application_record|0|0|
 |building|2.5|0|
 |category|0|0|

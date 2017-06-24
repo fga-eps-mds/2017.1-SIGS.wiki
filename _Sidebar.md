@@ -47,7 +47,11 @@
 
 ### Sprint 8
 * [[Planejamento]]
-* [[Resultados]]
+* [Resultados](Resultados-Sprint-8)
+
+#### Encerramento _Release_ 2
+* [_Postmortem_](https://github.com/fga-gpp-mds/2017.1-SIGS/wiki/postmortem2)
+
 
 
 ## Release 1
@@ -90,6 +94,6 @@
 * [Relatório de Casos de Teste](https://github.com/fga-gpp-mds/Grupo---7-GPP-MDS/wiki/Relatório-de-Casos-de-Teste)
 
 #### Encerramento _Release_ 1
-* [_Postmordem_](https://github.com/fga-gpp-mds/2017.1-SIGS/wiki/Postmortem)
+* [_Postmortem_](https://github.com/fga-gpp-mds/2017.1-SIGS/wiki/Postmortem)
 * [Release Notes](https://github.com/fga-gpp-mds/2017.1-SIGS/releases)
 * [Slide da Apresentação](apresentacao.pdf)

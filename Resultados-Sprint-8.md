@@ -12,9 +12,10 @@
 |EP01FE07TS10|Refatorar validação Cadastrar                    |Concluído  |
 |EP01FE01TS11|Refatorar _allocation controller_                |Concluído  |
 
-Total de pontos concluídos:42
+Total de pontos concluídos:**42**
 
 # 2. Histórias Adicionadas
+Não houve histórias adicionadas nessa _Sprint_.
 
 # 3. Indicadores do processo
 ## 3.1. Análise do Scrum Master
@@ -22,18 +23,22 @@ Total de pontos concluídos:42
 ## 3.3. Análise do Product Owner
 
 ## 3.3. _Burndown_ da _Sprint_
-
+Nesta _Sprint_ foram concluídas todas as histórias planejadas.
 ![burndown](images/burndown/BurnDownSprint8.png)
 
 [Clique aqui para ver maior](images/burndown/BurnDownSprint8.png)
 
 ## 3.4. _Velocity_ da _Sprint_
-
+Nessa _Sprint_ foram concluídos 42 pontos. O _velocity_ do time pode ser visto no gráfico abaixo.
 ![velocity](images/velocity_s8.png)
 
 [Clique aqui para ver maior](images/velocity_s8.png)
 
 ## 3.5. Quadro de Conhecimento
+Ao final dessa _Sprint_ obteve-se o seguinte quadro de conhecimentos da equipe. 
+![quadro de conhecimentos](images/Conhecimento_fim_s8.jpg)
+
+[Clique aqui para ver maior](images/Conhecimento_fim_s8.jpg)
 
 # 4. Retrospectiva
 ## 4.1. Pontos Positivos:
@@ -56,7 +61,7 @@ Total de pontos concluídos:42
 
 [Clique aqui para aumentar a imagem 3](images/CoberturaSprint8_3.png)
 
-A cobertura dessa _Sprint_ atingiu os 100% pois um membro do time descobriu como cobrir as linhas que aplicavam o render de dentro das _helpers_.
+A cobertura de testes permaneceu em 100%, indicando que todas as linhas de código do sistema são exercitadas.
 
 # 5.2. Complexidade Ciclomática (Flog) e Duplicações de Código (Flay)
 
