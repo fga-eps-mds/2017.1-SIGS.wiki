@@ -11,8 +11,8 @@
 
 ### Sprint 0
 
-* [Planejamento Sprint 0](Planejamento-Sprint-0)
-* [Resultados Sprint 0](Resultados-Sprint-0)
+* [Planejamento](Planejamento-Sprint-0)
+* [Resultados](Resultados-Sprint-0)
 
 ### Sprint 1
 * [Planejamento](Planejamento-Sprint-1)
