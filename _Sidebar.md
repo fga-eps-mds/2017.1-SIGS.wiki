@@ -51,8 +51,6 @@
 
 #### Encerramento _Release_ 2
 * [_Postmortem_](https://github.com/fga-gpp-mds/2017.1-SIGS/wiki/postmortem2)
-* [Release Notes]()
-* [Slide da Apresentação]()
 
 
 
