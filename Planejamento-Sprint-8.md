@@ -44,9 +44,12 @@
 ## 3.1. [EP01FE01US26 - Permitir Alocação](https://github.com/fga-gpp-mds/2017.1-SIGS/issues/88) (13pt)
 
 ### 3.1.1. User Story
-Eu, como assistente administrativo, desejo permitir uma alocação solicitada.
+Eu, como assistente administrativo ou coordenandor, desejo permitir uma alocação solicitada.
 
 ### 3.1.2. Critérios de Aceitação
+* No período de alocação, o usuário selecionará a sala desejada;
+* No período de ajuste, a sala já vem pré-selecionada;
+* Ao recusar a solicitação, o usuário deverá apresentar justificativa.
 
 ### 3.1.3. Responsáveis
 * [Bruno Matias Casas](https://github.com/Matias0422)
@@ -68,6 +71,7 @@ Eu como desenvolvedor, desejo refatorar as views do projeto, para que esse seja 
 Eu, como usuário externo ao sistema, desejo saber quais turmas foram alocadas por departamento, para fim de utilizar as informações para divulgar em outro meio.
 
 ### 3.3.2. Critérios de Aceitação
+* O usuário deve pesquisar departamento por código no respectivo Endpoint..
 
 ### 3.3.3. Responsáveis
 * [Daniel Marques Rangel](https://github.com/danielmarques28)
@@ -79,6 +83,7 @@ Eu, como usuário externo ao sistema, desejo saber quais turmas foram alocadas p
 Eu, como usuário externo ao sistema, desejo saber quais turmas foram alocadas por disciplina, para fim de utilizar as informações para divulgar em outro meio.
 
 ### 3.3.2. Critérios de Aceitação
+* O usuário deve pesquisar disciplina por código no respectivo Endpoint.
 
 ### 3.4.3. Responsáveis
 * [Daniel Marques Rangel](https://github.com/danielmarques28)
@@ -90,6 +95,8 @@ Eu, como usuário externo ao sistema, desejo saber quais turmas foram alocadas p
 Eu, como usuário externo ao sistema, desejo saber quais turmas foram alocadas por prédio, para fim de utilizar as informações para divulgar em outro meio.
 
 ### 3.5.2. Critérios de Aceitação
+* O usuário deve fazer a requisição colocando o código do prédio;
+* A API retorna todas as alocações do prédio em formato JSON.
 
 ### 3.5.3. Responsáveis
 * [Ateldy Borges Brasil Filho](https://github.com/ateldyfilho)
@@ -101,6 +108,7 @@ Eu, como usuário externo ao sistema, desejo saber quais turmas foram alocadas p
 Eu, como usuário externo ao sistema, desejo saber quais turmas foram alocadas por sala, para fim de utilizar as informações para divulgar em outro meio.
 
 ### 3.6.2. Critérios de Aceitação
+* O usuário deve pesquisar sala por código no respectivo Endpoint.
 
 ### 3.6.3. Responsáveis
 * [Ateldy Borges Brasil Filho](https://github.com/ateldyfilho)
