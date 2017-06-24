@@ -68,24 +68,24 @@ A cobertura de testes permaneceu em 100%, indicando que todas as linhas de códi
 
 # 5.2. Complexidade Ciclomática (Flog) e Duplicações de Código (Flay)
 
-|          Arquivo        |Flog|Flay|
-|-------------------------|:--:|:--:|
-|administrative_assistants_controller|6.3|0|
-|allocation_extension_controller|6.7|0|
-|allocations_controller|14.7|0|
-|application_controller.rb|6.0|0|
-|extensions_controller|6.0|19|
-|parsers_controller|4.6|0|
-|periods_controller|5.5|0|
-|prepare_solicitations_to_save|17.5|0|
-|reports_controller|12.9|0|
-|reports_disciplines_controller|16.2|0|
-|reports_school_rooms_controller|2.8|0|
-|rooms_controller|8.6|0|
-|schedule|5.6|0|
-|school_rooms_controller|10.2|0|
-|sessions_controller|8.5|0|
-|solicitation_controller|14.2|0|
+|          Arquivo                           |Flog|Flay|
+|--------------------------------------------|:--:|:--:|
+|administrative_assistants_controller        |6.5 |0   |
+|allocation_extension_controller             |6.7 |0   |
+|allocations_controller                      |14.7|0   |
+|application_controller                      |6.0 |0   |
+|extensions_controller                       |6.0 |19  |
+|parsers_controller                          |4.6 |0   |
+|periods_controller                          |5.5 |0   |
+|prepare_solicitations_to_save               |17.5|0   |
+|reports_controller                          |12.9|0   |
+|reports_disciplines_controller              |16.2|0   |
+|reports_school_rooms_controller             |2.8 |0   |
+|rooms_controller                            |9.6 |0   |
+|schedule                                    |5.6 |0   |
+|school_rooms_controller                     |9.9 |0   |
+|sessions_controller                         |8.5 |0   |
+|solicitation_controller                     |14.4|0   |
 |table_room|22.3|0|
 |users_controller|14.4|0|
 |application_helper|7.0|0|
