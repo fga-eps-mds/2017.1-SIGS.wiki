@@ -1,0 +1,130 @@
+# 1 Resultados da _Sprint_
+
+|ID          |História                                         |Status     |
+|:----------:| ----------------------------------------------- | --------- |
+|EP01FE01US26|Permitir Alocação                                |Concluído  |
+|EP01FE04US32|Adicionar filtros no visualizar sala             |Concluído  |
+
+|EP02FE05US21|Gerar relatórios de alocação por departamento API|Concluído  |
+|EP02FE05US22|Gerar relatórios de alocação por disciplina API  |Concluído  |
+|EP02FE05US23|Gerar relatórios de alocação por prédio API      |Concluído  |
+|EP02FE05US24|Gerar relatórios de alocação por sala API        |Concluído  |
+|EP02FE05US29|Gerar relatórios de turmas API                   |Concluído  |
+
+|EP01FE07TS10|Refatorar validação Cadastrar |Concluído|
+|EP01FE01TS11|Refatorar _allocation controller_ |Concluído|
+
+Total de pontos concluídos:42
+
+# 2. Histórias Adicionadas
+
+# 3. Indicadores do processo
+## 3.1. Análise do Scrum Master
+ 
+## 3.3. Análise do Product Owner
+
+## 3.3. _Burndown_ da _Sprint_
+
+![burndown](images/burndown/BurnDownSprint8.png)
+
+[Clique aqui para ver maior](images/burndown/BurnDownSprint8.png)
+
+## 3.4. _Velocity_ da _Sprint_
+
+![velocity](images/velocity_s8.png)
+
+[Clique aqui para ver maior](images/velocity_s8.png)
+
+## 3.5. Quadro de Conhecimento
+
+# 4. Retrospectiva
+## 4.1. Pontos Positivos:
+
+## 4.2. Pontos Negativos:
+
+## 4.3. Melhorias:
+
+# 5. Métricas
+
+# 5.1. Cobertura de Testes
+
+![Coverage 8 Parte 1](images/CoberturaSprint8_1.png)
+![Coverage 8 Parte 2](images/CoberturaSprint8_2.png)
+![Coverage 8 Parte 3](images/CoberturaSprint8_3.png)
+
+[Clique aqui para aumentar a imagem 1](images/CoberturaSprint8_1.png)
+
+[Clique aqui para aumentar a imagem 2](images/CoberturaSprint8_2.png)
+
+[Clique aqui para aumentar a imagem 3](images/CoberturaSprint8_3.png)
+
+A cobertura dessa _Sprint_ atingiu os 100% pois um membro do time descobriu como cobrir as linhas que aplicavam o render de dentro das _helpers_.
+
+# 5.2. Complexidade Ciclomática (Flog) e Duplicações de Código (Flay)
+
+|          Arquivo        |Flog|Flay|
+|-------------------------|:--:|:--:|
+|administrative_assistants_controller|6.3|0|
+|allocation_extension_controller|6.7|0|
+|allocations_controller|14.7|0|
+|application_controller.rb|6.0|0|
+|extensions_controller|6.0|19|
+|parsers_controller|4.6|0|
+|periods_controller|5.5|0|
+|prepare_solicitations_to_save|17.5|0|
+|reports_controller|12.9|0|
+|reports_disciplines_controller|16.2|0|
+|reports_school_rooms_controller|2.8|0|
+|rooms_controller|8.6|0|
+|schedule|5.6|0|
+|school_rooms_controller|10.2|0|
+|sessions_controller|8.5|0|
+|solicitation_controller|14.2|0|
+|table_room|22.3|0|
+|users_controller|14.4|0|
+|application_helper|7.0|0|
+|categories_controller|1.0|0|
+|coordinator_helper|10.0|0|
+|courses_helper|10.0|0|
+|school_rooms_helper|2.9|0|
+|sessions_helper|5.3|0|
+|administrative_assistant|0|0|
+|all_allocation_date|0|0|
+|allocation|0|0|
+|allocation_extension|0|0|
+|application_record|0|0|
+|building|2.5|0|
+|category|0|0|
+|coordinator|0|0|
+|course|0|0|
+|deg|0|0|
+|department|0|0|
+|discipline|0|0|
+|extension|0|0|
+|parser|11.6|0|
+|period|6.0|0|
+|room|0|0|
+|room_solicitation|10.3|0|
+|school_room|17.0|0|
+|solicitation|17.0|0|
+|user|0|0|
+
+Nessa _Sprint_ a complexidade se manteve dentro dos conformes, contudo as duplicações tiveram uma melhora nas classes onde tiveram alterações devido as histórias desta sprint. Com a histórioa de adicionar o usuário DEG os desenvolvedores presaram pela qualidade reduzindo a 0 (zero) as duplicações desta classe que mantinha um índice de duplicação inaceitável segundo os indicadores.
+
+# 5.3. Turbulência (Churn x Complexidade)
+
+![Turbulencia 8](images/TurbulenciaSprint8.png)
+
+[Clique aqui para aumentar a imagem](images/TurbulenciaSprint8.png)
+
+Como pode-se ver em relação a _Sprint_ anterior houve uma melhora em alguns arquivos principalmente que partiram de "D" para "C". O aumento na quantidade de "F" ocorreu por causa dos arquivos de teste, tanto unitário quanto de aceitação.
+
+# 5.4. Checkstyles
+
+![Checkstyles 8](images/CheckstyleSprint8.png)
+
+# 5.5. Falhas de Segurança
+
+![Brakeman 8](images/BrakemanSprint8.png)
+
+# 5.6 Smells
