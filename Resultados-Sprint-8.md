@@ -19,8 +19,11 @@ Não houve histórias adicionadas nessa _Sprint_.
 
 # 3. Indicadores do processo
 ## 3.1. Análise do Scrum Master
- 
+
 ## 3.3. Análise do Product Owner
+Nessa última sprint foi planejado o desenvolvimento de seis histórias de usuário, sendo uma delas dívida, e duas histórias técnicas, sendo uma delas dívida também. Dessas histórias, quatro são de desenvolvimento de API que não necessitam de protótipo, assim como as histórias técnicas. A história [EP01FE04US32 - Adicionar filtros no visualizar sala](https://github.com/fga-gpp-mds/2017.1-SIGS/issues/36), por ser dívida, já possuia protótipo desenvolvido. Dessa forma, o único protótipo apresentado para aprovação foi o da história [EP01FE01US26 - Permitir Alocação](https://github.com/fga-gpp-mds/2017.1-SIGS/issues/88).
+
+De forma geral, foi uma sprint produtiva e satisfatória com a equipe empenhada em entregar suas histórias. Não houveram problemas nos pareamentos e todos mostraram dedicação e empenho nessa reta final. O projeto, a pedido do cliente, continuará no próximo semestre com parte dos integrantes da equipe como bolsistas. As histórias referentes a alocação por parte da extensão ficaram para essa próxima etapa.
 
 ## 3.3. _Burndown_ da _Sprint_
 Nesta _Sprint_ foram concluídas todas as histórias planejadas.
@@ -35,7 +38,7 @@ Nessa _Sprint_ foram concluídos 42 pontos. O _velocity_ do time pode ser visto 
 [Clique aqui para ver maior](images/velocity_s8.png)
 
 ## 3.5. Quadro de Conhecimento
-Ao final dessa _Sprint_ obteve-se o seguinte quadro de conhecimentos da equipe. 
+Ao final dessa _Sprint_ obteve-se o seguinte quadro de conhecimentos da equipe.
 ![quadro de conhecimentos](images/Conhecimento_fim_s8.jpg)
 
 [Clique aqui para ver maior](images/Conhecimento_fim_s8.jpg)

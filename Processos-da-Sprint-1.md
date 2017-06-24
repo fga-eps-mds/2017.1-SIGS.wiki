@@ -8,7 +8,7 @@
 
 ### 1.1 Descrição das Atividades
 
-** Logar no SIGS**<br>
+**Logar no SIGS**<br>
 **Papel responsável:** Coordenadores e Assistente da Coordenação para criar turma<br>
 **Descrição:** Atividade designada para poder usar o SIGS.<br>
 **Entrada:** Email, Senha e perfil de usuário.<br>
@@ -90,7 +90,7 @@
 
 ### 2.1 Descrição das Atividades
 
-** Logar no SIGS**<br>
+**Logar no SIGS**<br>
 **Papel responsável:** Coordenadores e Assistente da Coordenação para criar turma<br>
 **Descrição:** Atividade designada para poder usar o SIGS.<br>
 **Entrada:** Email, Senha e perfil de usuário.<br>
@@ -137,7 +137,7 @@
 
 ### 2.1 Descrição das Atividades
 
-** Logar no SIGS**<br>
+**Logar no SIGS**<br>
 **Papel responsável:** Coordenadores e Assistente da Coordenação para criar turma<br>
 **Descrição:** Atividade designada para poder usar o SIGS.<br>
 **Entrada:** Email, Senha e perfil de usuário.<br>

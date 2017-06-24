@@ -16,7 +16,7 @@
 
 ### Sprint 1
 * [Planejamento](Planejamento-Sprint-1)
-* [[Processos]]
+* [Processos](Processos-da-Sprint-1)
 * [Resultados](Resultados-Sprint-1)
 
 ### Sprint 2
@@ -46,11 +46,11 @@
 * [Resultados](Resultados-Sprint-7)
 
 ### Sprint 8
-* [[Planejamento]]
+* [Planejamento](Planejamento-Sprint-8)
 * [Resultados](Resultados-Sprint-8)
 
 #### Encerramento _Release_ 2
-* [_Postmortem_](https://github.com/fga-gpp-mds/2017.1-SIGS/wiki/postmortem2)
+* [_Postmortem_](https://github.com/fga-gpp-mds/2017.1-SIGS/wiki/postmortem-release-2)
 
 
 
