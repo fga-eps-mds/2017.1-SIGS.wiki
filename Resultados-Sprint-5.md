@@ -21,6 +21,7 @@ Nessa _sprint_ foi possivel visualizar uma maior integração entre a equipe, is
 * Histórias ainda estão virando dívidas.
 
 ## 3.3. Análise do Product Owner
+Na sprint houve um certo atraso para a conclusão das US planejadas porém ao final da sprint o time de desenvolvimento acançou um burndown aceitável. Foi possível observar também que a equipe estava empenhada em seguir o planejamento da sprint para entregar o máximo possível ao final, isso se comprova pela maior combrança entre os membros durante os stand ups e pelo grupo no wpp.
 
 ## 3.3. _Burndown_ da _Sprint_
 ![burndown](images/burndown_s5.png)
