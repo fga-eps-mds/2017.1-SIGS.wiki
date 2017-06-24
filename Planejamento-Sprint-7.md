@@ -110,7 +110,7 @@ Eu como coordenação ou Prefeitura desejo excluir uma alocação feita por mim 
 * [Bruno Matias Casas](https://github.com/Matias0422)
 * [Francisco Wallacy Coutinho Braz](https://github.com/wallacybraz)
 
-## 4.2. [EP01FE04US32 - Adicionar filtros no visualizar sala](https://github.com/fga-gpp-mds/2017.1-SIGS/issues/72) (3pt)
+## 4.2. [EP01FE04US32 - Adicionar filtros no visualizar sala](https://github.com/fga-gpp-mds/2017.1-SIGS/issues/36) (3pt)
 
 ### 4.2.1. User Story
 Eu como Coordenação e PRC desejo filtrar salas com a finalidade de melhorar a facilidade e rapidez da busca das salas.
