@@ -58,3 +58,5 @@ As últimas sprints planejadas tem uma carga menor, tendo em vista a possibilida
 [Clique aqui para visualizar maior](images/conhecimento_R1.jpg)
 
 ### 4.2. Quadro de conhecimento final
+![quadro de conhecimentos](images/conhecimento_R2.jpg)
+[Clique aqui para visualizar maior](images/conhecimento_R2.jpg)
