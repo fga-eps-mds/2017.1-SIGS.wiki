@@ -11,8 +11,8 @@
 
 ### Sprint 0
 
-* [Planejamento e Execução da Sprint0](https://github.com/fga-gpp-mds/2017.1-SIGS/wiki/sprint0_Planejamento-e-Execução)
-* [Resultados](https://github.com/fga-gpp-mds/2017.1-SIGS/wiki/Resultados-da-sprint-0)
+* [Planejamento Sprint 0](Planejamento-Sprint-0)
+* [Resultados Sprint 0](Resultados-Sprint-0)
 
 ### Sprint 1
 * [Planejamento](Planejamento-Sprint-1)
