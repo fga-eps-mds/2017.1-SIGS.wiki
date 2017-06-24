@@ -23,6 +23,9 @@ Houve um maior comprometimento por boa parte dos responsáveis pelas entregas da
 Dessa forma pode ser concluído que a grupo amadureceu muito, mas há ainda problema de comprometimento e comunicação por parte de poucos.
 
 ## 3.3. Análise do Product Owner
+Nessa sprint como foram feitas histórias técnicas para a refatoração da *view*, assim o protótipo teve que ser mudado. As mudanças feitas na sprint teve como propósito adequar o projeto, de maneira visual, ao pedidos do cliente.
+
+Em relação as apresentações do protótipo das histórias de usuários, ocorreu um pequeno imprevisto, pois o membro da equipe responsável por essa avaliação, não pode avaliar, pois houve um problema com sua máquina de trabalho.
 
 ## 3.3. _Burndown_ da _Sprint_
 
