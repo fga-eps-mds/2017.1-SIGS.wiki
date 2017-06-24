@@ -49,7 +49,7 @@ Dessa forma pode ser concluído que a grupo amadureceu muito, mas há ainda prob
 
 * Dificuldade de pareamento entre algumas duplas.
 * Começo tardio da implementação de certas histórias.
-* A história [EP01FE04US32 - Adicionar filtros no visualizar sala](https://github.com/fga-gpp-mds/2017.1-SIGS/issues/36).
+* A história [EP01FE04US32 - Adicionar filtros no visualizar sala](https://github.com/fga-gpp-mds/2017.1-SIGS/issues/36) não foi concluída.
 
 ## 4.3. Melhorias:
 
