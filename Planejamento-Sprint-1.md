@@ -111,6 +111,23 @@ Eu, como desenvolvedor, desejo reduzir as duplicações de código das controlle
 2. Busche
 3. Carlos
 
+# 5. Planilha de presença na reunião de planejamento
+|Presente|Membro|
+|---|---|
+|![presente](images/presente.png)|[Ateldy Borges Brasil Filho](https://github.com/ateldyfilho)|
+|![presente](images/presente.png)|[Bruno Matias Casas](https://github.com/Matias0422)|
+|![presente](images/presente.png)|[Caio Felipe Dias Nunes](https://github.com/CaioNunes)|
+|![presente](images/presente.png)|[Carlos Enrique Rodrigues Aragon](https://github.com/carlosaragon)|
+|![presente](images/presente.png)|[Daniel Marques Rangel](https://github.com/danielmarques28)|
+|![presente](images/presente.png)|[Francisco Wallacy Coutinho Braz](https://github.com/wallacybraz)|
+|![presente](images/presente.png)|[Gesiel dos Santos Freitas](https://github.com/GesielFreitas)|
+|![presente](images/presente.png)|[Iasmin Santos Mendes](https://github.com/mendesiasmin)|
+|![presente](images/presente.png)|[João Paulo Busche da Cruz](https://github.com/jpbusche)|
+|![presente](images/presente.png)|[Lucas Andrade Oliveira](https://github.com/lucasandrad)|
+|![presente](images/presente.png)|[Rodrigo Dadamos Lopes da Silva](https://github.com/Rdadamos)|
+|![presente](images/presente.png)|[Vinícius da Silva Carvalho](https://github.com/vinisilvacar)|
+|![presente](images/presente.png)|[Vinicius Pinheiro da Silva Correa](https://github.com/vinypinheiro)|
+
 # Quadro de conhecimento do Início da Sprint
 ![quadro de conhecimentos](images/Conhecimento_inicio_s1.jpg)
 [Clique aqui para visualizar maior](images/Conhecimento_inicio_s1.jpg)

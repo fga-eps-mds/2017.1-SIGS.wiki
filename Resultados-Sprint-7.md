@@ -13,6 +13,31 @@
 Total de pontos concluídos:38
 # 2. Histórias Adicionadas
 
+## 2.1. [EP01FE01US04 - Excluir alocação](https://github.com/fga-gpp-mds/2017.1-SIGS/issues/52) (5pt)
+
+### 2.1.1. User Story
+Eu como coordenação ou Prefeitura desejo excluir uma alocação feita por mim antes, a fim de garantir a veracidade das alocações.
+
+### 2.1.2. Critérios de Aceitação
+* O usuário pode escolher qual tipo de exclusão ele pode executar, como excluir alocações de um dia, de uma sala ou uma única alocação específica.
+
+### 2.1.3. Responsáveis
+* [Bruno Matias Casas](https://github.com/Matias0422)
+* [Francisco Wallacy Coutinho Braz](https://github.com/wallacybraz)
+
+## 2.2. [EP01FE04US32 - Adicionar filtros no visualizar sala](https://github.com/fga-gpp-mds/2017.1-SIGS/issues/36) (3pt)
+
+### 2.2.1. User Story
+Eu como Coordenação e PRC desejo filtrar salas com a finalidade de melhorar a facilidade e rapidez da busca das salas.
+
+### 2.2.2. Critérios de Aceitação
+* O usuário deve estar logado
+* O usuário pode filtrar por nome, ala, prédio, vagas, categoria e funcionamento da sala
+
+### 2.2.3. Responsáveis
+* [Vinicius da Silva Carvalho](https://github.com/vinisilvacar)
+* [Ateldy Borges Brasil Filho](https://github.com/ateldyfilho)
+
 # 3. Indicadores do processo
 ## 3.1. Análise do Scrum Master
 
@@ -23,6 +48,9 @@ Houve um maior comprometimento por boa parte dos responsáveis pelas entregas da
 Dessa forma pode ser concluído que a grupo amadureceu muito, mas há ainda problema de comprometimento e comunicação por parte de poucos.
 
 ## 3.3. Análise do Product Owner
+Nessa sprint como foram feitas histórias técnicas para a refatoração da *view*, assim o protótipo teve que ser mudado. As mudanças feitas na sprint teve como propósito adequar o projeto, de maneira visual, ao pedidos do cliente.
+
+Em relação as apresentações do protótipo das histórias de usuários, ocorreu um pequeno imprevisto, pois o membro da equipe responsável por essa avaliação, não pode avaliar, pois houve um problema com sua máquina de trabalho.
 
 ## 3.3. _Burndown_ da _Sprint_
 
@@ -41,9 +69,19 @@ Dessa forma pode ser concluído que a grupo amadureceu muito, mas há ainda prob
 # 4. Retrospectiva
 ## 4.1. Pontos Positivos:
 
+* Maior comprometimento com as histórias.
+* Somente um história não foi concluída do total de oito histórias.
+* Nivelamento de conhecimento entre as duplas de pareamento.
+
 ## 4.2. Pontos Negativos:
 
+* Dificuldade de pareamento entre algumas duplas.
+* Começo tardio da implementação de certas histórias.
+* A história [EP01FE04US32 - Adicionar filtros no visualizar sala](https://github.com/fga-gpp-mds/2017.1-SIGS/issues/36) não foi concluída.
+
 ## 4.3. Melhorias:
+
+* Começar histórias no início da _sprint_.
 
 # 5. Métricas
 

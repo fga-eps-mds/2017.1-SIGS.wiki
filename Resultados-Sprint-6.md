@@ -105,7 +105,7 @@ A cobertura dessa _Sprint_ 6 aumentou de 99.61% para 99.68% em relação a _Spri
 |extensions_controller.rb |6.0 |0 |
 |reports_school_rooms_controller.rb |2.8 |0 |
 |reports_disciplines_controller.rb |16.2 |0 |
-|reports_controller.rb |14.6 |0  |
+|reports_controller.rb |12.9 |0  |
 |allocations_controller.rb |14.6 |0  |
 |users_controller.rb      |13.8|32 |
 |periods_controller.rb    |5.5 |0  |
@@ -117,7 +117,7 @@ A cobertura dessa _Sprint_ 6 aumentou de 99.61% para 99.68% em relação a _Spri
 |coordinators_controller.rb|0  |0  |
 |administrative_assistants_controller.rb|6.3|0|
 |courses_controller.rb    |0   |0  |
-|rooms_controller.rb      |8.1 |0  |
+|rooms_controller.rb      |8.6 |0  |
 |school_rooms_controller.rb|9.5  |0  |
 |sessions_helper.rb       |5.9 |0  |
 |department_assistant_helper.rb|0|0|
@@ -141,15 +141,26 @@ A cobertura dessa _Sprint_ 6 aumentou de 99.61% para 99.68% em relação a _Spri
 |room.rb                  |0   | 0 |
 |coordinator.rb           |0   | 0 |
 |category.rb              |0   | 0 |
-|period.rb                |0   | 0 |
-|building.rb              |4.0 | 0 |
-|school_room.rb           |0   | 0 |
+|period.rb                |6.0   | 0 |
+|building.rb              |2.5 | 0 |
+|school_room.rb           |17.0   | 0 |
 |application_record.rb    |0   | 0 |
 |allocation.rb            |0   | 0 |
 |extension.rb             |0   | 0 |
+|solicitations_controller.rb|13.3  | 0 |
+|allocation_extensions_controller.rb|6.7  | 0 |
+|administrative_assistants_controller.rb|6.3  | 0 |
+|prepare_solicitations_to_save.rb|17.5  | 0 |
+|schedule.rb              |5.6   | 0 |
+|table_room.rb            |22.3   | 0 |
+|allocation_extension.rb  |0  | 0 |
+|all_allocation_date.rb|0 |0  |
+|solicitation.rb          |17.0 | 0 |
+|room_solicitation.rb|10.3| 0 |
+|sprint.rb                |   | 0 |
 
-Nessa _Sprint_ a complexidade de alguns arquivos foram mais altas, tal como por exemplo o arquivo "allocations_controller.rb" que era parte da  história de Realizar Alocação a qual era composta por várias particularidades. A complexidade ciclomática desse arquivo teve que ser alta por ter vários caminhos e tratamentos no código, assim como o arquivo "reports_disciplines_controller.rb" e o "reports_controller.rb" das histórias de gerar relatórios, pois como as controllers de ambos deveriam gerar um pdf com várias características para cada caso e ainda tratar cada caso, a complexidade foi alta em ambos. Mas mesmo assim foi mantido o limite de complexidade.
 
+Nessa _Sprint_ a complexidade de alguns arquivos foram diminuiram a complexidade e outros aumentaram, os que aumentaram a complexidade, esse fato se deu pelo fato de algumas funcionalidades que não estavam implementas e vinham como dividas terem sido concluídas, porém os arquivos que aumentaram a complexidade não ultrapassaram o limite estabelecido no plano de qualidade. Sobre a duplicação de código nada mudou desde a primeira sprint.
 # 5.3. Turbulência (Churn x Complexidade)
 
 ![Turbulencia 6](images/rubycritic_06.png)
