@@ -41,9 +41,19 @@ Dessa forma pode ser concluído que a grupo amadureceu muito, mas há ainda prob
 # 4. Retrospectiva
 ## 4.1. Pontos Positivos:
 
+* Maior comprometimento com as histórias.
+* Somente um história não foi concluída do total de oito histórias.
+* Nivelamento de conhecimento entre as duplas de pareamento.
+
 ## 4.2. Pontos Negativos:
 
+* Dificuldade de pareamento entre algumas duplas.
+* Começo tardio da implementação de certas histórias.
+* A história [EP01FE04US32 - Adicionar filtros no visualizar sala](https://github.com/fga-gpp-mds/2017.1-SIGS/issues/36).
+
 ## 4.3. Melhorias:
+
+* Começar histórias no início da _sprint_.
 
 # 5. Métricas
 
