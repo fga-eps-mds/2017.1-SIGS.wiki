@@ -16,12 +16,12 @@ Total de pontos concluídos:38
 # 3. Indicadores do processo
 ## 3.1. Análise do Scrum Master
 
-Nessa sprint foi feita uma adaptação no andamento do projeto em relação a metodologia ágil, em que o scrum master também fez o papel de desenvolvedor, pelo fato de alguns integrantes do grupo de desenvolvimento estarem compromissados durante a semana da sprint e assim não poderem estar 100% envolvidos e responsabilizados pela entrega das historias. 
+Nessa sprint foi feita uma adaptação no andamento do projeto em relação a metodologia ágil, em que o scrum master também fez o papel de desenvolvedor, pelo fato de alguns integrantes do grupo de desenvolvimento estarem compromissados durante a semana da sprint e assim não poderem estar 100% envolvidos e responsabilizados pela entrega das historias.
 
-Houve um maior comprometimento por boa parte dos responsáveis pelas entregas das historias, que foram concluídas em sua maioria, ficando apenas uma como divida para próxima sprint. Também foi notado maior aprofundamento em analises do estado do projeto por parte do tracker. 
+Houve um maior comprometimento por boa parte dos responsáveis pelas entregas das historias, que foram concluídas em sua maioria, ficando apenas uma como divida para próxima sprint. Também foi notado maior aprofundamento em analises do estado do projeto por parte do tracker.
 
 Dessa forma pode ser concluído que a grupo amadureceu muito, mas há ainda problema de comprometimento e comunicação por parte de poucos.
- 
+
 ## 3.3. Análise do Product Owner
 
 ## 3.3. _Burndown_ da _Sprint_
@@ -65,10 +65,13 @@ A cobertura dessa _Sprint_ atingiu os 100% pois um membro do time descobriu como
 
 |          Arquivo        |Flog|Flay|
 |-------------------------|:--:|:--:|
+|apis_controller|8.0|0|
 |administrative_assistants_controller|6.3|0|
 |allocation_extension_controller|6.7|0|
 |allocations_controller|14.7|0|
+|api_users_controller|8.3|0|
 |application_controller.rb|6.0|0|
+|categories_controller.rb|5.1|19|
 |extensions_controller|6.0|19|
 |parsers_controller|4.6|0|
 |periods_controller|5.5|0|
@@ -83,8 +86,9 @@ A cobertura dessa _Sprint_ atingiu os 100% pois um membro do time descobriu como
 |solicitation_controller|14.2|0|
 |table_room|22.3|0|
 |users_controller|14.4|0|
+|apis_helper|0.0|0|
 |application_helper|7.0|0|
-|categories_controller|1.0|0|
+|categories_helper|1.0|0|
 |coordinator_helper|10.0|0|
 |courses_helper|10.0|0|
 |school_rooms_helper|2.9|0|
@@ -93,6 +97,7 @@ A cobertura dessa _Sprint_ atingiu os 100% pois um membro do time descobriu como
 |all_allocation_date|0|0|
 |allocation|0|0|
 |allocation_extension|0|0|
+|api_user|0|0|
 |application_record|0|0|
 |building|2.5|0|
 |category|0|0|
