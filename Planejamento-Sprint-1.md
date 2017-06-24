@@ -29,6 +29,7 @@
 * [Carlos Enrique Rodrigues Aragon](https://github.com/carlosaragon)
 * [Daniel Marques Rangel](https://github.com/danielmarques28)
 * [Francisco Wallacy Coutinho Braz](https://github.com/wallacybraz)
+* [Gesiel dos Santos Freitas](https://github.com/GesielFreitas)
 * [Iasmin Santos Mendes](https://github.com/mendesiasmin)
 * [João Paulo Busche da Cruz](https://github.com/jpbusche)
 * [Rodrigo Dadamos Lopes da Silva](https://github.com/Rdadamos)
@@ -47,10 +48,10 @@ Eu, como coordenador(a) e assistente de departamento desejo criar uma turma no s
 * O Assistente de departamento pode criar turmas para qualquer disciplina que seja do seu departamento.
 
 ### 3.1.3 Responsáveis
-1. Bruno
-2. Iasmin
-3. Rodrigo
-4. Ateldy
+1. [Bruno Matias Casas](https://github.com/Matias0422)
+2. [Iasmin Santos Mendes](https://github.com/mendesiasmin)
+3. [Rodrigo Dadamos Lopes da Silva](https://github.com/Rdadamos)
+4. [Ateldy Borges Brasil Filho](https://github.com/ateldyfilho)
 
 ## 3.2 EP01FE02US17 - Visualizar Sala (2 pontos)
 
@@ -62,8 +63,8 @@ Eu, como coordenador(a), Assistente de departamento[coordenação] e assistente 
 2. As informações apresentadas devem ser todas disponíveis para determinada sala desejada, a fim de não prejudicar o usuário quanto às informações que lhe podem ser úteis.  
 
 ### 3.2.3 Responsáveis
-1. Vinícius Pinheiro
-2. Daniel  
+1. [Vinicius Pinheiro da Silva Correa](https://github.com/vinypinheiro)
+2. [Daniel Marques Rangel](https://github.com/danielmarques28)
 
 ## 3.3 EP01FE02US18 - Alterar sala (3 pontos)
 
@@ -76,8 +77,8 @@ Eu, como coordenador(a), Assistente de departamento e assistente administrativo 
 3. As informações que podem ser alteradas são as constantes e/ou acrescentadas são as constantes no formulário de alterações, e somente estas podem sofrer alterações.      
 
 ### 3.3.3 Responsáveis
-1. Vinícius Pinheiro  
-2. Daniel   
+1. [Vinicius Pinheiro da Silva Correa](https://github.com/vinypinheiro)
+2. [Daniel Marques Rangel](https://github.com/danielmarques28)
 
 ## 4.2 TS05 - Refatorar "Smells" (13 pontos)
 
@@ -85,10 +86,10 @@ Eu, como coordenador(a), Assistente de departamento e assistente administrativo 
 Eu, como desenvolvedor,    desejo reduzir as duplicações de código das controllers, para garantir a qualidade do código.        
 
 ### 4.2.2 Responsáveis
-1. Busche  
-2. Carlos  
-3. Vinícius Carvalho  
-4. Wallacy  
+1. [João Paulo Busche da Cruz](https://github.com/jpbusche)
+2. [Carlos Enrique Rodrigues Aragon](https://github.com/carlosaragon)
+3. [Vinícius da Silva Carvalho](https://github.com/vinisilvacar)
+4. [Francisco Wallacy Coutinho Braz](https://github.com/wallacybraz)
 
 # 4. Histórias Adicionadas
 
@@ -98,8 +99,8 @@ Eu, como desenvolvedor,    desejo reduzir as duplicações de código das contro
 Eu, como desenvolvedor, desejo concluir os testes unitários, para garantir a qualidade do código.
 
 ### 4.1.2 Responsáveis
-1. Bruno Matias
-2. Iasmin  
+1. [Bruno Matias Casas](https://github.com/Matias0422)
+2. [Iasmin Santos Mendes](https://github.com/mendesiasmin)
 
 ## 4.3 TS06 - Refatorar duplicações de código das controllers (3 pontos)
 
@@ -107,9 +108,9 @@ Eu, como desenvolvedor, desejo concluir os testes unitários, para garantir a qu
 Eu, como desenvolvedor, desejo reduzir as duplicações de código das controllers, para garantir a qualidade do código.        
 
 ### 4.3.2 Responsáveis
-1. Gesiel
-2. Busche
-3. Carlos
+1. [Gesiel dos Santos Freitas](https://github.com/GesielFreitas)
+2. [João Paulo Busche da Cruz](https://github.com/jpbusche)
+3. [Carlos Enrique Rodrigues Aragon](https://github.com/carlosaragon)
 
 # 5. Planilha de presença na reunião de planejamento
 |Presente|Membro|
