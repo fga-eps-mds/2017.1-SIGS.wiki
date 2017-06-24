@@ -47,7 +47,7 @@
 
 ### Sprint 8
 * [[Planejamento]]
-* [Resultados](Resultados-Sprint-)
+* [Resultados](Resultados-Sprint-8)
 
 
 ## Release 1
