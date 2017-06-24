@@ -140,3 +140,9 @@ Eu como Coordenação e PRC desejo filtrar salas com a finalidade de melhorar a 
 |![presente](images/presente.png)|[Rodrigo Dadamos Lopes da Silva](https://github.com/Rdadamos)|
 |![presente](images/presente.png)|[Vinícius da Silva Carvalho](https://github.com/vinisilvacar)|
 |![presente](images/presente.png)|[Vinicius Pinheiro da Silva Correa](https://github.com/vinypinheiro)|
+
+# 6. Quadro de conhecimento do Inicio da Sprint
+
+![quadro de conhecimentos](images/Conhecimento_inicio_s7.jpg)
+
+[Clique aqui para visualizar maior](images/Conhecimento_inicio_s7.jpg)
