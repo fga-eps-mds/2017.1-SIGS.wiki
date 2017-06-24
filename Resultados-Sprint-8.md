@@ -19,6 +19,7 @@ Não houve histórias adicionadas nessa _Sprint_.
 
 # 3. Indicadores do processo
 ## 3.1. Análise do Scrum Master
+Devido ao pouco tempo de realização da sprint, notou-se uma sobrecarga ao membros do time pelo fato da sprint ser menor, alinhado com provas e trabalhos finais de outras disciplinas. Apesar de todos os empecilhos, foi acordado entre o time um maior comprometimento para a finalização do projeto. Assim, todas as histórias planejadas para a sprint foram entregues. 
 
 ## 3.3. Análise do Product Owner
 Nessa última sprint foi planejado o desenvolvimento de seis histórias de usuário, sendo uma delas dívida, e duas histórias técnicas, sendo uma delas dívida também. Dessas histórias, quatro são de desenvolvimento de API que não necessitam de protótipo, assim como as histórias técnicas. A história [EP01FE04US32 - Adicionar filtros no visualizar sala](https://github.com/fga-gpp-mds/2017.1-SIGS/issues/36), por ser dívida, já possuia protótipo desenvolvido. Dessa forma, o único protótipo apresentado para aprovação foi o da história [EP01FE01US26 - Permitir Alocação](https://github.com/fga-gpp-mds/2017.1-SIGS/issues/88).
@@ -46,9 +47,17 @@ Ao final dessa _Sprint_ obteve-se o seguinte quadro de conhecimentos da equipe.
 # 4. Retrospectiva
 ## 4.1. Pontos Positivos:
 
+*	Cliente aprovou a última versão do projeto.
+* Maior comprometimento da equipe pela finalização do projeto à disciplina.
+
 ## 4.2. Pontos Negativos:
 
+* Menor tempo para realização das atividades planejadas para a sprint. 
+* Sobrecarga do time pelas atividades acadêmicas paralelas.
+
 ## 4.3. Melhorias:
+
+* Melhor planejamento da sprint.
 
 # 5. Métricas
 
