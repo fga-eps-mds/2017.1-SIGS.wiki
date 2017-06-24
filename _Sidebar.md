@@ -46,7 +46,7 @@
 * [Resultados](Resultados-Sprint-7)
 
 ### Sprint 8
-* [[Planejamento]]
+* [Planejamento](Planejamento-Sprint-8)
 * [Resultados](Resultados-Sprint-8)
 
 #### Encerramento _Release_ 2
