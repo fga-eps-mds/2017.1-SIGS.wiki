@@ -1,71 +1,87 @@
-| Data       | Responsável   |Versão| Mudança realizada              |  
-|------------|---------------|------|--------------------------------|
-|**23/06/17**| Lucas Andrade    | 1.0  | Atualizando template do documento com os demais |
-
 # Planejamento Sprint 0
+**Número da _Sprint_**: 0
 
-## Papéis
+**Data de Início**: 24/04/2017
 
-| Papel | Responsável |
-|--------|-------------|
-| Scrum Master| Lucas Andrade|
-| Tracker      | Caio |
-| Desenvolvedor | Gesiel |
-| Desenvolvedor | Vinícius Carvalho |
-| Desenvolvedor | Vinícius Pinheiro |
-| Desenvolvedor | Carlos |
-| Desenvolvedor | Iasmin |
-| Desenvolvedor | Ateldy |
-| Desenvolvedor | Daniel |
-| Desenvolvedor | Bruno |
-| Desenvolvedor | Rodrigo |
-| Desenvolvedor | Wallacy |
+**Data de Término**: 29/06/2017
 
-## Quadro de conhecimento
-![Quadro de conhecimento no início da sprint 0](https://raw.githubusercontent.com/wiki/fga-gpp-mds/Grupo---7-GPP-MDS/images/conhecimento_inicio_s0.jpg)
+**Duração**: Uma semana
 
-## User Stories (Technics Stories)
-Devido ao resultado da coleta de métricas (link) as User Stories foram atacas nas sprint 0 são apenas técnicas, como refatoração e conclusão de testes.
+**Pontos Planejados**: 21
 
-### TS01 - Concluir os testes de aceitação
-5 pontos <br>
-Ateldy/Daniel <br>
+**Pontos Adicionados (Dívida)**: 0
+
+# 2. Papéis
+**Scrum Master:**
+* [Lucas Andrade Oliveira](https://github.com/lucasandrad)
+
+**Tracker:**
+* [Caio Felipe Dias Nunes](https://github.com/CaioNunes)
+
+**Desenvolvedores**
+* [Ateldy Borges Brasil Filho](https://github.com/ateldyfilho)
+* [Bruno Matias Casas](https://github.com/Matias0422)
+* [Carlos Enrique Rodrigues Aragon](https://github.com/carlosaragon)
+* [Daniel Marques Rangel](https://github.com/danielmarques28)
+* [Gesiel dos Santos Freitas](https://github.com/GesielFreitas)
+* [Francisco Wallacy Coutinho Braz](https://github.com/wallacybraz)
+* [Iasmin Santos Mendes](https://github.com/mendesiasmin)
+* [João Paulo Busche da Cruz](https://github.com/jpbusche)
+* [Rodrigo Dadamos Lopes da Silva](https://github.com/Rdadamos)
+* [Vinícius da Silva Carvalho](https://github.com/vinisilvacar)
+* [Vinicius Pinheiro da Silva Correa](https://github.com/vinypinheiro)
+
+# 3. Histórias planejadas
+## 3.1. TS01 - Concluir os testes de aceitação (5pt)
+
+### 3.1.1.Technical Story
 Eu, como desenvolvedor, desejo concluir os testes de aceitação, para garantir a qualidade do código.
-<br><br>
-### TS02 - Fazer Testes Unitários
-8 pontos <br>
-Bruno Matias/Iasmin <br>
-Eu, como desenvolvedor, desejo concluir os testes unitários, para garantir a qualidade do código.
-<br><br>
-### TS03 - Refatorar Docs
-2 pontos <br>
-Rodrigo/Carvalho <br>
+
+### 3.1.3. Responsáveis
+* [Ateldy Borges Brasil Filho](https://github.com/ateldyfilho)
+* [Daniel Marques Rangel](https://github.com/danielmarques28)
+
+## 3.2. TS02 - Fazer Testes Unitários (8pt)
+
+### 3.2.1.Technical Story
+Eu, como desenvolvedor, desejo concluir os testes de aceitação, para garantir a qualidade do código.
+
+### 3.2.3. Responsáveis
+* [Bruno Matias Casas](https://github.com/Matias0422)
+* [Iasmin Santos Mendes](https://github.com/mendesiasmin)
+
+## 3.3. [TS03 - Refatorar Docs](https://github.com/fga-gpp-mds/2017.1-SIGS/issues/24) (2pt)
+
+### 3.3.1.Technical Story
 Eu, como desenvolvedor, desejo corrigir os documentos, para manter a visão alinhada do projeto.
-<br><br>
-### TS06 - Refatorar duplicações de código das controllers
-3 pontos <br>
-Gesiel/Busche/Carlos <br>
+
+### 3.3.3. Responsáveis
+* [Rodrigo Dadamos Lopes da Silva](https://github.com/Rdadamos)
+* [Carlos Enrique Rodrigues Aragon](https://github.com/carlosaragon)
+
+## 3.4. TS06 - Refatorar duplicações de código das controllers (3pt)
+
+### 3.4.1.Technical Story
 Eu, como desenvolvedor,    desejo reduzir as duplicações de código das controllers, para garantir a qualidade do código.        
-<br><br>
-### TS07 - Refatorar duplicações de código das models/helpers
-3 pontos <br>
-Wallacy/Vinicius Pinheiro <br>
-Eu, como desenvolvedor,    desejo reduzir as duplicações de código das models/helpers, para garantir a qualidade do código.
 
-#### Total de pontos = 21 pontos
+### 3.4.3. Responsáveis
+* [Carlos Enrique Rodrigues Aragon](https://github.com/carlosaragon)
+* [Gesiel dos Santos Freitas](https://github.com/GesielFreitas)
+* [João Paulo Busche da Cruz](https://github.com/jpbusche)
 
 
-## Pontos Planejados vs Realizados
-|Atividade |Responsáveis |Planejados|
-|----------|-------------|----------|
-|TS01| Ateldy e Daniel   |5         |
-|TS02| Bruna Matias e Iasmin|8      |
-|TS03| Rodrigo e Vinícius Carvalho|2|
-|TS06| Gesiel, Busche e Carlos |3   |
-|TS07| Wallacy e Vinicius Pinheiro |3|
+## 3.5. TS07 - Refatorar duplicações de código das models/helpers(3pt)
+
+### 3.5.1.Technical Story
+Eu, como desenvolvedor,    desejo reduzir as duplicações de código das controllers, para garantir a qualidade do código.        
+
+### 3.5.3. Responsáveis
+* [Francisco Wallacy Coutinho Braz](https://github.com/wallacybraz)
+* [Vinicius Pinheiro da Silva Correa](https://github.com/vinypinheiro)
 
 # Planilha de presença nas reuniões de Planejamento|Presente|Membro|
-|---|---|
+|Presente|Membro|
+|:------:|------|
 |![presente](images/presente.png)|[Ateldy Borges Brasil Filho](https://github.com/ateldyfilho)|
 |![presente](images/presente.png)|[Bruno Matias Casas](https://github.com/Matias0422)|
 |![presente](images/presente.png)|[Caio Felipe Dias Nunes](https://github.com/CaioNunes)|
