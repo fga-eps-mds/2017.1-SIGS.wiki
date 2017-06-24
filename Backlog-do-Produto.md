@@ -41,14 +41,14 @@ A coluna prioridade varia de 1 (Extremamente importante) até 29 (Não tão impo
   <td rowspan="16">FE01 - Gerenciar alocações</td>
   <td>US01 - Realizar alocação de Turma (Graduação)</td>
   <td>21</td>
-  <td>Pendente</td>
+  <td>Concluída</td>
   <td>1</td>
 </tr>
 <tr>
   <td>US37 - Realizar Alocação de Extensão</td>
   <td>21</td>
   <td>Adicionada</td>
-  <td></td>
+  <td>1</td>
 </tr>
 
 <tr>
@@ -81,7 +81,7 @@ A coluna prioridade varia de 1 (Extremamente importante) até 29 (Não tão impo
 <tr>
   <td>US04 - Excluir alocação</td>
   <td>5</td>
-  <td>Pendente</td>
+  <td>Concluída</td>
   <td>7</td>
 </tr>
 
@@ -96,7 +96,7 @@ A coluna prioridade varia de 1 (Extremamente importante) até 29 (Não tão impo
 <tr>
   <td>US05 - Solicitar alocação de sala</td>
   <td>8</td>
-  <td>Pendente</td>
+  <td>Concluída</td>
   <td>2</td>
 </tr>
 <tr>
@@ -121,28 +121,28 @@ A coluna prioridade varia de 1 (Extremamente importante) até 29 (Não tão impo
 <tr>
   <td>US26 - Permitir Alocação</td>
   <td>13</td>
-  <td>Adicionada</td>
+  <td>Concluída</td>
   <td>4</td>
 </tr>
 
 <tr>
   <td>US27 - Registrar Periodo de Alocação</td>
   <td>3</td>
-  <td>Adicionada</td>
+  <td>Concluída</td>
   <td>6</td>
 </tr>
 
 <tr>
-  <td>US27 - Registrar Periodo de Alocação</td>
+  <td>US42 - Visualizar solicitações de Extensão</td>
   <td>3</td>
   <td>Adicionada</td>
-  <td>6</td>
+  <td></td>
 </tr>
 
 <tr>
   <td>US08 - Visualizar solicitações de alocação</td>
   <td>2</td>
-  <td>Pendente</td>
+  <td>Concluída</td>
   <td>3</td>
 </tr>
 <tr>
@@ -155,26 +155,26 @@ A coluna prioridade varia de 1 (Extremamente importante) até 29 (Não tão impo
 <tr>
   <td>US10 - Visualizar turma</td>
   <td>2</td>
-  <td>Pendente</td>
+  <td>Concluída</td>
   <td>23</td>
 </tr>
 <tr>
   <td>US11 - Alterar turma</td>
   <td>3</td>
-  <td>Pendente</td>
+  <td>Concluída</td>
   <td>24</td>
 </tr>
 <tr>
   <td>US12 - Excluir turma</td>
   <td>1</td>
-  <td>Pendente</td>
+  <td>Concluída</td>
   <td>9</td>
 </tr>
 <tr>
   <td>US33 - Refatorar turma</td>
   <td>5</td>
-  <td>Adicionada</td>
-  <td></td>
+  <td>Concluída</td>
+  <td>10</td>
 </tr>
 <tr>
   <td>US43 - Consumir API de Cursos</td>
@@ -185,38 +185,38 @@ A coluna prioridade varia de 1 (Extremamente importante) até 29 (Não tão impo
 <tr>
   <td>US35 - Alterar Regra de Negócio</td>
   <td>5</td>
-  <td>Adicionada</td>
+  <td>Concluída</td>
   <td></td>
 </tr>
 <tr>
 <td rowspan="6">FE03 - Gerar relatório</td>
 <td>US13 - Gerar relatórios de alocação por departamento</td>
   <td>5</td>
-  <td>Pendente</td>
+  <td>Concluída</td>
   <td>16</td>
 </tr>
 <tr>
 <td>US14 - Gerar relatórios de alocação por disciplina</td>
   <td>5</td>
-  <td>Pendente</td>
+  <td>Concluída</td>
   <td>25</td>
 </tr>
 <tr>
   <td>US15 - Gerar relatórios de alocação por prédio</td>
   <td>5</td>
-  <td>Pendente</td>
+  <td>Concluída</td>
   <td>26</td>
 </tr>
 <tr>
   <td>US28 - Gerar relatório de turmas</td>
   <td>5</td>
-  <td>Adicionada</td>
+  <td>Concluída</td>
   <td>13</td>
 </tr>
 <tr>
   <td>US16 - Gerar relatórios de alocação por sala</td>
   <td>5</td>
-  <td>Pendente</td>
+  <td>Concluída</td>
   <td>15</td>
 </tr>
 
@@ -224,7 +224,7 @@ A coluna prioridade varia de 1 (Extremamente importante) até 29 (Não tão impo
   <td>US44 - Gerar relatórios de alocação de extensão e turmas</td>
   <td>21</td>
   <td>Adicionada</td>
-  <td>15</td>
+  <td></td>
 </tr>
 
 <tr>
@@ -251,27 +251,27 @@ A coluna prioridade varia de 1 (Extremamente importante) até 29 (Não tão impo
   <td>US34 - Refatorar sala</td>
   <td>5</td>
   <td>Concluída</td>
-  <td>14</td>
+  <td>20</td>
 </tr>
 
 <tr>
   <td>US19 - Excluir sala</td>
   <td>2</td>
-  <td>Pendente</td>
+  <td>Concluída</td>
   <td>22</td>
 </tr>
 <tr>
   <td>US31 - Manter Categoria</td>
   <td>3</td>
-  <td>Adicionada</td>
+  <td>Concluída</td>
   <td>19</td>
 </tr>
 
 <tr>
   <td>US32 - Adicionar filtros no visualizar sala</td>
   <td>3</td>
-  <td>Removida</td>
-  <td>-</td>
+  <td>Concluída</td>
+  <td>21</td>
 </tr>
 
 <tr>
@@ -286,45 +286,45 @@ A coluna prioridade varia de 1 (Extremamente importante) até 29 (Não tão impo
 <td rowspan="7">FE05 - Fazer API</td>
   <td>US20 - Autenticar (tokens) para API</td>
   <td>5</td>
-  <td>Pendente</td>
+  <td>Concluída</td>
   <td>18</td>
 </tr>
 <tr>
 <td>US21 - Gerar relatórios de alocação por departamento API</td>
   <td>3</td>
-  <td>Pendente</td>
+  <td>Concluída</td>
   <td>27</td>
 </tr>
 <tr>
 <td>US22 - Gerar relatórios de alocação por disciplina API</td>
   <td>3</td>
-  <td>Pendente</td>
+  <td>Concluída</td>
   <td>29</td>
 </tr>
 <tr>
 <td>US23 - Gerar relatórios de alocação por prédio API</td>
   <td>3</td>
-  <td>Pendente</td>
+  <td>Concluída</td>
   <td>28</td>
 </tr>
 <tr>
   <td>US29 - Gerar relatório de turmas API</td>
   <td>3</td>
-  <td>Adicionada</td>
+  <td>Concluída</td>
   <td>17</td>
 </tr>
 <tr>
 <td>US24 - Gerar relatórios de alocação por sala API</td>
   <td>3</td>
-  <td>Pendente</td>
+  <td>Concluída</td>
   <td>23</td>
 </tr>
 
 <tr>
 <td>US45 - Gerar relatórios de alocação de extensão e turmas API</td>
   <td>3</td>
-  <td>Pendente</td>
-  <td>23</td>
+  <td>Adicionada</td>
+  <td></td>
 </tr>
 
 <tr>
@@ -395,27 +395,27 @@ A coluna prioridade varia de 1 (Extremamente importante) até 29 (Não tão impo
     <td>TS10 - Refatorar validação Cadastrar</td>
     <td>Eu, como desenvolvedor, desejo melhorar as validações no formulário de cadastro para garantir que o usuário não tenha dificuldades para se cadastrar caso os campos sejam preenchidos de forma errada ou deixados em branco.</td>
     <td>3</td>
-    <td>Adicionada</td>
+    <td>Concluída</td>
 </tr>
 <tr>
   <td rowspan="2">FE08 - Layout</td>
   <td>TS09 - Alterar view de Turma</td>
   <td>Eu como desenvolvedor, desejo adequar a view de turma, para que essa cumpra todos seus critérios de aceitação.</td>
   <td>5</td>
-  <td>Adicionada</td>
+  <td>Concluída</td>
 </tr>
 <tr>
   <td>TS08 - Refatorar Views</td>
   <td>Eu como desenvolvedor, desejo refatorar as views do projeto, para que esse seja adequado ao pedido do cliente.</td>
   <td>8</td>
-  <td>Adicionada</td>
+  <td>Concluída</td>
 </tr>
 <tr>
   <td>FE01 - Gerenciar Alocações</td>
   <td>TS11 - Refatorar allocation controller</td>
   <td>Eu como desenvolvedor, desejo refatorar a  allocation controller com a finalidade de melhorar a qualidade de código</td>
   <td>8</td>
-  <td>Adicionada</td>
+  <td>Concluída</td>
   <td></td>
 </tr>
 <tr>
