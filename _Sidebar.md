@@ -52,7 +52,7 @@
 #### Encerramento _Release_ 2
 * [_Postmortem_](https://github.com/fga-gpp-mds/2017.1-SIGS/wiki/postmortem-release-2)
 * [Release Notes](https://github.com/fga-gpp-mds/2017.1-SIGS/releases)
-
+* [Slide da Apresentação](apresentacao2.pdf)
 
 
 ## Release 1
